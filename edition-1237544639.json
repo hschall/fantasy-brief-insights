@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "edition": {
-  "id": "1237544639-w12-20261128T1317Z",
+  "id": "1237544639-w12-20261128T2226Z",
   "leagueId": "1237544639",
   "leagueName": "Chem",
   "teamName": "AVIATO",
@@ -9,9 +9,9 @@
   "week": 12,
   "record": "4–7",
   "dateline": "SATURDAY, NOVEMBER 28, 2026",
-  "time": "07:17",
+  "time": "16:26",
   "state": "GAMES UNDER WAY",
-  "generatedAt": "2026-11-28T13:17:29Z",
+  "generatedAt": "2026-11-28T22:26:16Z",
   "dryRun": false
  },
  "chart": {
@@ -22,11 +22,11 @@
  "front": {
   "lead": {
    "kicker": "MIDWEEK",
-   "headline": "Tuten still in the lineup; one swap left",
-   "deck": "Ruled out Friday and still sitting in your RB slot. Gordon to RB, Diggs to FLEX before Sunday noon.",
-   "byline": "Fantasy Brief · Saturday 07:00 CDMX",
+   "headline": "Tuten still in the lineup at 16:05",
+   "deck": "Ruled out Friday and still in your RB slot. Gordon to RB, Diggs to FLEX before Sunday noon.",
+   "byline": "Fantasy Brief · Saturday 16:00 CDMX",
    "dateline": "MEXICO CITY, Sat 28 Nov —",
-   "body": "Bad news first. Bhayshul Tuten is ruled out with the ankle and foot, and at 06:50 he was still in your RB slot. ESPN has now zeroed him, so the lineup as set projects 111.3. Move Ollie Gordon II to RB and start Stefon Diggs in FLEX before 12:00 Sunday: it is worth 12.7. Friday night was no better. Jaylen Warren carried 20 times for 46 yards in Pittsburgh's 27-5 win, and the Steelers D/ST you dropped on Wednesday scored 27. Metcalf scored a touchdown on your bench. The rest of the week's news holds: Likely was cleared Friday, Diggs is off the report, and the Chargers D/ST face Tommy DeVito as FantasyPros' top streaming defence. You trail Footballers 9.1 to 61.4.",
+   "body": "Bad news first. Bhayshul Tuten is ruled out with the ankle and foot, and at 16:05 he was still in your RB slot, nine hours after the morning paper flagged it. Move Ollie Gordon II to RB and start Stefon Diggs in FLEX before 12:00 Sunday: it is worth 12.7. Josh Allen's 3.5 and Jaylen Warren's 5.6 are final, and the Steelers D/ST you dropped scored 27. Saturday's news touched none of your Sunday players: every one is off the final injury report. Footballers moved Chris Rodriguez Jr. into their lineup, and Brock Bowers is questionable for Sunday night.",
    "players": [
     {
      "playerId": 4882093,
@@ -46,14 +46,14 @@
    "me": {
     "name": "AVIATO",
     "live": 9.14,
-    "proj": 87.4
+    "proj": 87.3
    },
    "them": {
     "name": "Footballers",
     "live": 61.4,
-    "proj": 143.9
+    "proj": 146.9
    },
-   "winProb": 0.15,
+   "winProb": 0.13,
    "slots": [
     {
      "slot": "QB",
@@ -83,10 +83,10 @@
       "final": false
      },
      "theirs": {
-      "id": 4685382,
-      "name": "Hampton",
-      "value": 12.8,
-      "final": false
+      "id": 4832955,
+      "name": "Johnson",
+      "value": 19.6,
+      "final": true
      }
     },
     {
@@ -100,10 +100,10 @@
       "final": true
      },
      "theirs": {
-      "id": 4832955,
-      "name": "Johnson",
-      "value": 19.6,
-      "final": true
+      "id": 4362619,
+      "name": "Rodriguez",
+      "value": 15.7,
+      "final": false
      }
     },
     {
@@ -180,8 +180,8 @@
       "id": -16024,
       "name": "Chargers D/ST",
       "pos": "DST",
-      "proj": 8.1,
-      "value": 8.1,
+      "proj": 8,
+      "value": 8,
       "final": false
      },
      "theirs": {
@@ -299,13 +299,13 @@
     }
    }
   ],
-  "note": "Still not made at 06:50 CDMX. Make the swap before Gordon's 12:00 kickoff. Nothing else on the roster needs touching.",
+  "note": "Still not made at 16:05 CDMX. Make the swap before the 12:00 Sunday kickoff. Nothing else on the roster needs touching.",
   "empty": null
  },
  "roster": {
-  "deck": "Tuten is out: Gordon to RB and Diggs to FLEX gains 12.7. The lineup as set projects 111.3, the projection lineup 124.0.",
-  "asSet": 111.3,
-  "best": 124.0,
+  "deck": "Tuten is out: Gordon to RB and Diggs to FLEX gains 12.7 — still not made at 16:05 CDMX.",
+  "asSet": 111.2,
+  "best": 123.9,
   "lines": [
    {
     "playerId": 3918298,
@@ -501,7 +501,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "07:00 CDMX Sat: archive Week 12 (3.5, final); Bills-Chiefs recaps (Yahoo: Bass 57-yard field goal at the buzzer). No post-game injury",
+       "value": "16:10 CDMX Sat: archive (3.5, final); Saturday news — no post-game injury report found",
        "style": "italic"
       }
      ],
@@ -511,10 +511,10 @@
       "rows": [
        {
         "where": "FREE AGENT",
-        "playerId": 3122840,
-        "name": "Deshaun Watson",
-        "proj": 20.2,
-        "gap": -1.9,
+        "playerId": 14880,
+        "name": "Kirk Cousins",
+        "proj": 17.6,
+        "gap": 0.7,
         "gapLabel": "coin flip"
        }
       ]
@@ -555,15 +555,11 @@
       "OWN_OUT"
      ],
      "figures": {
-      "experts": "RB4 (3–4)",
+      "experts": null,
       "projMove": "17.0 → 0.0",
       "matchup": "AVERAGE · allows 14th-most PPR pts to RB"
      },
-     "range": {
-      "rank": 4,
-      "best": 3,
-      "worst": 4
-     },
+     "range": null,
      "weeks": [
       {
        "week": 1,
@@ -713,7 +709,7 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "OUT. Ruled out Friday after missing Wednesday, Thursday and Friday practice (NFL.com Week 12 report; CBS 27 Nov 22:11Z). ESPN has now zeroed his projection (0.0 in the 12:50Z file)",
+       "value": "OUT. Ruled out Friday after missing all three practices; Out on NFL.com's final Week 12 report. ESPN has zeroed his projection",
        "style": "plain"
       },
       {
@@ -738,7 +734,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "07:00 CDMX Sat: NFL.com Week 12 report; CBS Rodriguez note 27 Nov 22:11Z; Yahoo 'Jaguars rule out Tuten'",
+       "value": "16:10 CDMX Sat: NFL.com final Week 12 report (Out); NBC 27 Nov (\"hopefully\" Week 13)",
        "style": "italic"
       }
      ],
@@ -790,15 +786,11 @@
      },
      "flags": [],
      "figures": {
-      "experts": "RB12",
+      "experts": null,
       "projMove": "15.7 → 14.8",
       "matchup": "GOOD · allows 7th-most PPR pts to RB"
      },
-     "range": {
-      "rank": 12,
-      "best": 12,
-      "worst": 12
-     },
+     "range": null,
      "weeks": [
       {
        "week": 1,
@@ -975,7 +967,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "07:00 CDMX Sat: ESPN Steelers-Broncos recap 27 Nov; archive Week 12 final. Pittsburgh host Houston on 6 Dec",
+       "value": "16:10 CDMX Sat: archive (5.6, final); NBC Week 13 notes on Pittsburgh (Dowdle, Pittman) — no Warren injury",
        "style": "italic"
       }
      ],
@@ -1030,14 +1022,14 @@
       "QB_CHANGE"
      ],
      "figures": {
-      "experts": "WR3 (3–5)",
+      "experts": "WR3 (3–4)",
       "projMove": "20.0 → 20.2",
       "matchup": "GOOD · allows 7th-most PPR pts to WR"
      },
      "range": {
       "rank": 3,
       "best": 3,
-      "worst": 5
+      "worst": 4
      },
      "weeks": [
       {
@@ -1197,7 +1189,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "07:00 CDMX Sat: NFL.com Week 12 report (Falcons-Vikings); AtoZ Sports Vikings final report 27 Nov, carried. No Saturday change found",
+       "value": "16:10 CDMX Sat: NFL.com final report (only Addison, Darrisaw, Rodgers out for MIN); FOX game page (Cousins, MIN -6.5)",
        "style": "italic"
       }
      ],
@@ -1251,14 +1243,14 @@
       "RIVAL_QUESTIONABLE"
      ],
      "figures": {
-      "experts": "WR10 (8–12)",
+      "experts": "WR10 (8–11)",
       "projMove": "14.1 → 14.3",
       "matchup": "POOR · allows 29th-most PPR pts to WR"
      },
      "range": {
       "rank": 10,
       "best": 8,
-      "worst": 12
+      "worst": 11
      },
      "weeks": [
       {
@@ -1429,7 +1421,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "07:00 CDMX Sat: NFL.com Week 12 report; NBC Cooper ruled out 27 Nov; NFL.com Friday roundup",
+       "value": "16:10 CDMX Sat: NFL.com final report (Cooper out); FOX game page (Glenn: Cooper will not play; Geno Smith starts)",
        "style": "italic"
       }
      ],
@@ -1447,7 +1439,7 @@
        }
       ]
      },
-     "logic": "14.2 projected; Diggs 12.7 behind him is 1.5 — a coin flip, so the projection keeps Wilson and there is no thesis. Cooper ruled out would add to his share.",
+     "logic": "14.3 projected; Diggs 12.7 behind him is 1.6 — a coin flip, so the projection keeps Wilson and there is no thesis. Cooper ruled out would add to his share.",
      "next": {
       "playerId": 4361050,
       "surname": "Likely"
@@ -1657,7 +1649,7 @@
       },
       {
        "label": "PASSER",
-       "value": "J.J. McCarthy, the starter since Week 7; Jaxson Dart out (Footballguys)",
+       "value": "J.J. McCarthy, active; Giants 5.5-point favourites at Indianapolis (FOX)",
        "style": "plain"
       },
       {
@@ -1667,7 +1659,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "07:00 CDMX Sat: NBC 'Likely upgrades to full, cleared' 27 Nov; FantasyPros 'off injury report'; NFL.com Week 12 report",
+       "value": "16:10 CDMX Sat: NFL.com final report (only Shelby Harris out for NYG); FOX game page (no designation)",
        "style": "italic"
       }
      ],
@@ -1722,14 +1714,14 @@
       "QB_CHANGE"
      ],
      "figures": {
-      "experts": "RB13 (12–16)",
+      "experts": "RB13 (12–15)",
       "projMove": "13.9 → 14.0",
       "matchup": "GOOD · allows 11th-most PPR pts to RB"
      },
      "range": {
       "rank": 13,
       "best": 12,
-      "worst": 16
+      "worst": 15
      },
      "weeks": [
       null,
@@ -1889,7 +1881,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "07:00 CDMX Sat: NFL.com Week 12 report; Florida Press Jets-Dolphins preview 25 Nov; NFL.com Friday roundup (Austin Jackson expected to play)",
+       "value": "16:10 CDMX Sat: NFL.com final report (no Miami back listed); FOX game page (McCord starts); NBC RB rankings",
        "style": "italic"
       }
      ],
@@ -1924,10 +1916,10 @@
     "slotLine": "D/ST · LAC",
     "starting": true,
     "questionable": false,
-    "proj": 8.1,
+    "proj": 8,
     "normal": 8.0,
     "normalEstimated": false,
-    "pct": 1,
+    "pct": 0,
     "tag": "NEUTRAL",
     "reason": "FantasyPros' top stream vs DeVito; Herbert out on the other side",
     "sheet": {
@@ -1941,14 +1933,14 @@
      },
      "flags": [],
      "figures": {
-      "experts": "D/ST4 (2–12)",
-      "projMove": "8.0 → 8.1",
+      "experts": "D/ST4 (2–10)",
+      "projMove": "8.0 → 8.0",
       "matchup": null
      },
      "range": {
       "rank": 4,
       "best": 2,
-      "worst": 12
+      "worst": 10
      },
      "weeks": [
       {
@@ -1970,7 +1962,7 @@
      ],
      "current": {
       "week": 12,
-      "proj": 8.1
+      "proj": 8
      },
      "shareKey": null,
      "series": {
@@ -1993,19 +1985,19 @@
      ],
      "challengers": {
       "title": "CLOSEST CHALLENGER",
-      "self": 8.1,
+      "self": 8,
       "rows": [
        {
         "where": "FREE AGENT",
         "playerId": -16006,
         "name": "Cowboys D/ST",
         "proj": 8.5,
-        "gap": -0.4,
+        "gap": -0.5,
         "gapLabel": "coin flip"
        }
       ]
      },
-     "logic": "8.1 against the Bengals' 8.0 on the wire: 0.1, hold. The Steelers D/ST you dropped scored 27, and the Chargers need 28 to save the add-thesis.",
+     "logic": "8.0 against the Bengals' 8.0 on the wire: no gap, hold. The Steelers D/ST you dropped scored 27, and the Chargers need 28 to save the add-thesis.",
      "next": {
       "playerId": 2971573,
       "surname": "Fairbairn"
@@ -2130,7 +2122,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "07:00 CDMX Sat: NFL.com Week 12 report (Texans: Boutte, Jordan, Rutledge, Hunter out); Houston Press preview 27 Nov",
+       "value": "16:10 CDMX Sat: NFL.com final report (no Houston kicker listed); FOX game page (Houston, indoors)",
        "style": "italic"
       }
      ],
@@ -2345,7 +2337,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "07:00 CDMX Sat: SI Commanders final report 27 Nov; NFL.com Week 12 report; Arizona Sports Friday report, carried",
+       "value": "16:10 CDMX Sat: NFL.com final report (only Robertson out for WSH); NBC 27 Nov (Aiyuk not elevated)",
        "style": "italic"
       }
      ],
@@ -2536,7 +2528,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "07:00 CDMX Sat: NFL.com Week 12 report; FantasyPros Etienne Week 12 outlook 26 Nov",
+       "value": "16:10 CDMX Sat: NFL.com final report (Juwan Johnson, Fant listed; no back); FOX game page; NBC RB rankings",
        "style": "italic"
       }
      ],
@@ -2604,15 +2596,11 @@
      },
      "flags": [],
      "figures": {
-      "experts": "WR24",
+      "experts": null,
       "projMove": "12.6 → 10.2",
       "matchup": "SHAKY · allows 21st-most PPR pts to WR"
      },
-     "range": {
-      "rank": 24,
-      "best": 24,
-      "worst": 24
-     },
+     "range": null,
      "weeks": [
       {
        "week": 1,
@@ -2789,7 +2777,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "07:00 CDMX Sat: Yahoo Broncos-Steelers takeaways 27 Nov; ESPN 'Nix let the team down'; archive final",
+       "value": "16:10 CDMX Sat: archive (10.3, final); NBC Week 13 Denver notes — no Waddle injury",
        "style": "italic"
       }
      ],
@@ -2859,15 +2847,11 @@
       "ROLE_DOWN"
      ],
      "figures": {
-      "experts": "WR29",
+      "experts": null,
       "projMove": "11.1 → 9.9",
       "matchup": "POOR · allows 27th-most PPR pts to WR"
      },
-     "range": {
-      "rank": 29,
-      "best": 29,
-      "worst": 29
-     },
+     "range": null,
      "weeks": [
       {
        "week": 1,
@@ -3049,7 +3033,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "07:00 CDMX Sat: ESPN recap 27 Nov; archive Week 12 final",
+       "value": "16:10 CDMX Sat: archive (12.6, final); Saturday Pittsburgh news — no Metcalf item",
        "style": "italic"
       }
      ],
@@ -3117,14 +3101,14 @@
      },
      "flags": [],
      "figures": {
-      "experts": "WR42 (38–48)",
+      "experts": "WR42 (38–45)",
       "projMove": "9.5 → 6.9",
       "matchup": "AVERAGE · allows 16th-most PPR pts to WR"
      },
      "range": {
       "rank": 42,
       "best": 38,
-      "worst": 48
+      "worst": 45
      },
      "weeks": [
       {
@@ -3251,7 +3235,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "07:00 CDMX Sat: NFL.com Week 12 report (Titans-Jaguars)",
+       "value": "16:10 CDMX Sat: NFL.com final report (no Titans receiver listed); FOX game page (Ward starts)",
        "style": "italic"
       }
      ],
@@ -3326,7 +3310,7 @@
     "rows": [
      {
       "name": "Chargers D/ST",
-      "proj": 8.1,
+      "proj": 8,
       "mine": true
      },
      {
@@ -3621,7 +3605,7 @@
       "INHERITS 17% (Tyler Higbee)"
      ],
      "verdict": "PASS",
-     "reason": "Carried from this morning's research (non-Tuesday run). Would be the Rams' receiving tight end if Higbee's chest injury is serious (PFF 25 Nov), but his Week 12 game is over and Chem cannot start a second tight end.",
+     "reason": "Carried from this morning's research (non-Tuesday run). Would be the Rams' receiving tight end if Higbee's chest injury is serious (PFF 25 Nov); Davis Allen goes on IR and Higbee is still being evaluated (NFL.com 28 Nov), but his Week 12 game is over and Chem cannot start a second tight end.",
      "falsifiedIf": "Likely ruled out for the season and Parkinson draws 6+ targets with Higbee out.",
      "drop": null
     },
@@ -3760,34 +3744,34 @@
   "cannotSee": [
    {
     "label": "Inactives",
-    "body": "Friday's reports are final; inactives come at 10:30 Sunday CDMX. No starter is designated, so no contingency is carried. A surprise inactive at tight end would leave the slot empty, because there is no bench tight end."
+    "body": "Friday's reports are final and none of your Sunday starters is designated, so no contingency is carried. Inactives come at 10:30 Sunday CDMX (13:35-13:55 for the late games). A surprise inactive at tight end would leave the slot empty: there is no bench tight end."
    },
    {
     "label": "Footballers' lineup",
-    "body": "Bowers is questionable for Sunday night, and Uiagalelei starts for Hampton and Dicker. Footballers can start Chris Rodriguez Jr. from their bench. Their moves are visible only after they make them."
+    "body": "Bowers is questionable for Sunday night and the Raiders added a practice-squad tight end on Saturday. Footballers already moved Rodriguez into their lineup at 15:24Z. Their further moves are visible only after they make them."
    },
    {
-    "label": "Conflicting reports",
-    "body": "A search headline reads 'Diggs out'. It is Wednesday's personal-reason absence; he came off the report Thursday (SI 27 Nov). Footballguys had Meyers questionable, but NFL.com's final listing does not. The primary report is used in both cases."
+    "label": "Search quality",
+    "body": "Saturday searches mostly returned earlier seasons' pages; this run relied on NFL.com's 2026 Week 12 final report, NFL.com's Saturday roundup and FOX Sports' 2026 game pages. Nothing in them touches your Sunday players."
    },
    {
     "label": "Pending claims",
-    "body": "Rivals' claims are invisible. Antonio Williams clears waivers at Sun 02:00 CDMX."
+    "body": "Rivals' claims are invisible. Antonio Williams clears waivers at Sun 02:00 CDMX and becomes a free agent."
    },
    {
     "label": "Matchup grades",
-    "body": "statpro.io season PPR points allowed, researched Tuesday and carried; six games have been played since. Kicker and D/ST are not graded."
+    "body": "statpro.io season PPR points allowed, researched Tuesday and carried; not re-checked this run. Kicker and D/ST are not graded."
    },
    {
     "label": "Kicker and D/ST",
-    "body": "Fairbairn 9.3 against Szmyt 10.3 is a 1.0 gap: hold. The Chargers (8.1, FantasyPros' top stream) against the Bengals (8.0): hold. The Cowboys D/ST (8.5) show highest on the wire but played on Thanksgiving, so they are locked and on waivers."
+    "body": "Fairbairn 9.3 against Szmyt 10.3 (free agent) is a 1.0 gap: hold. The Chargers (8.0) against the Bengals (8.0, free agent): hold. Fairbairn kicks indoors in a 47.5-total game; the Chargers face DeVito in a 35.5-total game."
    },
    {
     "label": "Trades",
-    "body": "None proposed. The deadline is 2 Dec. At 4-7 the season is Weeks 13-14, and no two-way offer was found."
+    "body": "None proposed. The deadline is 2 Dec (Wednesday). At 4-7 the season is Weeks 13-14, and no two-way offer was found."
    }
   ],
   "lastWeek": "Week 11 left 5.8 points on the bench. The lineup scored 71.2 against 77.0 available — from the archive, not articles.",
-  "sources": "Built from 30 searches and 22 page reads this run · ESPN league file 12:50Z · week archive (Week 12, 12:05Z) · NFL.com Week 12 injury report · ESPN (Steelers-Broncos recap) · CBS · NBC · Yahoo · SI · FantasyPros · ABC7 · Houston Press · statpro.io grades carried from Tuesday"
+  "sources": "Built from 32 searches and 17 page reads this run · ESPN league file 22:05Z · week archive · NFL.com Week 12 injury report (final) · NFL.com Saturday roundup 28 Nov · NFLTradeRumors Saturday transactions · FOX Sports game pages · NBC/Rotoworld · statpro.io grades carried from Tuesday"
  }
 }
