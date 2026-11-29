@@ -1,17 +1,17 @@
 {
  "schema": 1,
  "edition": {
-  "id": "1237544639-w12-20261128T2226Z",
+  "id": "1237544639-w12-20261129T1318Z",
   "leagueId": "1237544639",
   "leagueName": "Chem",
   "teamName": "AVIATO",
   "label": "CHEM EDITION",
   "week": 12,
   "record": "4–7",
-  "dateline": "SATURDAY, NOVEMBER 28, 2026",
-  "time": "16:26",
+  "dateline": "SUNDAY, NOVEMBER 29, 2026",
+  "time": "07:18",
   "state": "GAMES UNDER WAY",
-  "generatedAt": "2026-11-28T22:26:16Z",
+  "generatedAt": "2026-11-29T13:18:30Z",
   "dryRun": false
  },
  "chart": {
@@ -21,12 +21,12 @@
  },
  "front": {
   "lead": {
-   "kicker": "MIDWEEK",
-   "headline": "Tuten still in the lineup at 16:05",
-   "deck": "Ruled out Friday and still in your RB slot. Gordon to RB, Diggs to FLEX before Sunday noon.",
-   "byline": "Fantasy Brief · Saturday 16:00 CDMX",
-   "dateline": "MEXICO CITY, Sat 28 Nov —",
-   "body": "Bad news first. Bhayshul Tuten is ruled out with the ankle and foot, and at 16:05 he was still in your RB slot, nine hours after the morning paper flagged it. Move Ollie Gordon II to RB and start Stefon Diggs in FLEX before 12:00 Sunday: it is worth 12.7. Josh Allen's 3.5 and Jaylen Warren's 5.6 are final, and the Steelers D/ST you dropped scored 27. Saturday's news touched none of your Sunday players: every one is off the final injury report. Footballers moved Chris Rodriguez Jr. into their lineup, and Brock Bowers is questionable for Sunday night.",
+   "kicker": "BEFORE KICKOFF",
+   "headline": "Tuten still in the lineup on game day",
+   "deck": "Ruled out Friday and still in your RB slot at 06:50. Gordon to RB, Diggs to FLEX before 12:00.",
+   "byline": "Fantasy Brief · Sunday 07:00 CDMX",
+   "dateline": "MEXICO CITY, Sun 29 Nov —",
+   "body": "Bad news first. Bhayshul Tuten is ruled out with the ankle, and at 06:50 this morning he was still in your RB slot, the third paper in a row to say so. Move Ollie Gordon II to RB and start Stefon Diggs in FLEX before Jacksonville kick off at 12:00; after that Tuten is locked and the seat scores zero. It is worth 12.7. Nothing broke overnight on any of your Sunday players, and no inactives were posted by 13:10Z. Footballers start Chris Rodriguez Jr., Tuten's replacement, and Brock Bowers is still questionable for Sunday night.",
    "players": [
     {
      "playerId": 4882093,
@@ -46,14 +46,14 @@
    "me": {
     "name": "AVIATO",
     "live": 9.14,
-    "proj": 87.3
+    "proj": 87.2
    },
    "them": {
     "name": "Footballers",
     "live": 61.4,
-    "proj": 146.9
+    "proj": 145.6
    },
-   "winProb": 0.13,
+   "winProb": 0.14,
    "slots": [
     {
      "slot": "QB",
@@ -119,7 +119,7 @@
      "theirs": {
       "id": 4430878,
       "name": "Smith-Njigba",
-      "value": 21.7,
+      "value": 21.2,
       "final": false
      }
     },
@@ -153,7 +153,7 @@
      "theirs": {
       "id": 4432665,
       "name": "Bowers",
-      "value": 15.2,
+      "value": 14.5,
       "final": false
      }
     },
@@ -187,7 +187,7 @@
      "theirs": {
       "id": -16019,
       "name": "Giants D/ST",
-      "value": 7.9,
+      "value": 7.8,
       "final": false
      }
     },
@@ -266,7 +266,7 @@
    {
     "id": "w12-tuten-out",
     "headline": "Tuten is out: start Diggs",
-    "reason": "Ruled out Friday (NFL.com; CBS). Still in your lineup. Do it before 12:00 Sunday.",
+    "reason": "Ruled out Friday; still Out on FOX's page Sunday. Still in your lineup. Do it before 12:00.",
     "rows": [
      {
       "label": "THE MOVE",
@@ -274,7 +274,7 @@
      },
      {
       "label": "WHY DIGGS",
-      "value": "0.7 over Etienne: a coin flip, by projection"
+      "value": "0.6 over Etienne: a coin flip, by projection"
      }
     ],
     "playerId": 4882093,
@@ -299,11 +299,11 @@
     }
    }
   ],
-  "note": "Still not made at 16:05 CDMX. Make the swap before the 12:00 Sunday kickoff. Nothing else on the roster needs touching.",
+  "note": "Still not made at 06:50 CDMX Sunday. Make the swap before the 12:00 kickoff. Nothing else on the roster needs touching.",
   "empty": null
  },
  "roster": {
-  "deck": "Tuten is out: Gordon to RB and Diggs to FLEX gains 12.7 — still not made at 16:05 CDMX.",
+  "deck": "Tuten is out: Gordon to RB and Diggs to FLEX gains 12.7 — still not made at 06:50 CDMX Sunday.",
   "asSet": 111.2,
   "best": 123.9,
   "lines": [
@@ -501,7 +501,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "16:10 CDMX Sat: archive (3.5, final); Saturday news — no post-game injury report found",
+       "value": "07:10 CDMX Sun: archive (3.5, final); FOX KC-BUF page — no post-game injury item",
        "style": "italic"
       }
      ],
@@ -734,7 +734,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "16:10 CDMX Sat: NFL.com final Week 12 report (Out); NBC 27 Nov (\"hopefully\" Week 13)",
+       "value": "07:10 CDMX Sun: FOX TEN-JAX page (Out; Washington Out; Rodriguez not designated); NBC Rodriguez news",
        "style": "italic"
       }
      ],
@@ -746,13 +746,13 @@
         "where": "BENCH",
         "playerId": 4239996,
         "name": "Travis Etienne Jr.",
-        "proj": 12,
-        "gap": -12,
+        "proj": 12.1,
+        "gap": -12.1,
         "gapLabel": null
        }
       ]
      },
-     "logic": "Ruled out Friday after three missed practices (NFL.com; CBS). ESPN has now priced it at 0.0. Gordon moves to RB and Diggs takes FLEX. Diggs is 0.7 over Etienne, inside the 2-point line, so the seat goes to the projection with no thesis. Nothing changes this before Sunday; Week 13 depends on a timeline nobody has published.",
+     "logic": "Ruled out Friday after three missed practices (NFL.com; CBS). ESPN has now priced it at 0.0. Gordon moves to RB and Diggs takes FLEX. Diggs is 0.6 over Etienne, inside the 2-point line, so the seat goes to the projection with no thesis. Nothing changes this before Sunday; Week 13 depends on a timeline nobody has published.",
      "next": {
       "playerId": 4569987,
       "surname": "Warren"
@@ -967,7 +967,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "16:10 CDMX Sat: archive (5.6, final); NBC Week 13 notes on Pittsburgh (Dowdle, Pittman) — no Warren injury",
+       "value": "07:10 CDMX Sun: archive (5.6, final); ESPN DEN-PIT game page — no injury listed",
        "style": "italic"
       }
      ],
@@ -979,8 +979,8 @@
         "where": "BENCH",
         "playerId": 4239996,
         "name": "Travis Etienne Jr.",
-        "proj": 12,
-        "gap": 2.8,
+        "proj": 12.1,
+        "gap": 2.7,
         "gapLabel": null
        }
       ]
@@ -1169,7 +1169,7 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE. Not on Minnesota's final report (NFL.com Week 12: Addison, Darrisaw, Rodgers out; Harrison Smith questionable)",
+       "value": "ACTIVE. Not on Minnesota's report; only Addison (thumb), Darrisaw and Isaiah Rodgers out, Harrison Smith questionable (FOX game page)",
        "style": "plain"
       },
       {
@@ -1189,7 +1189,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "16:10 CDMX Sat: NFL.com final report (only Addison, Darrisaw, Rodgers out for MIN); FOX game page (Cousins, MIN -6.5)",
+       "value": "07:10 CDMX Sun: FOX ATL-MIN page (Addison out, Pioneer Press; MIN -6.5, total 41.5)",
        "style": "italic"
       }
      ],
@@ -1421,7 +1421,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "16:10 CDMX Sat: NFL.com final report (Cooper out); FOX game page (Glenn: Cooper will not play; Geno Smith starts)",
+       "value": "07:10 CDMX Sun: FOX NYJ-MIA page (Cooper out, Glenn on Friday; Wilson and Geno Smith not listed)",
        "style": "italic"
       }
      ],
@@ -1659,7 +1659,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "16:10 CDMX Sat: NFL.com final report (only Shelby Harris out for NYG); FOX game page (no designation)",
+       "value": "07:10 CDMX Sun: FOX NYG-IND page (only Shelby Harris out for NYG; Dru Phillips downgraded to questionable — a cornerback)",
        "style": "italic"
       }
      ],
@@ -1881,7 +1881,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "16:10 CDMX Sat: NFL.com final report (no Miami back listed); FOX game page (McCord starts); NBC RB rankings",
+       "value": "07:10 CDMX Sun: FOX NYJ-MIA page (no Miami player listed; McCord and Willis no entry)",
        "style": "italic"
       }
      ],
@@ -1974,12 +1974,12 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "Active unit. New England start Tommy DeVito; Maye, A.J. Brown, Doubs and Carlton Davis are out (NFL.com Week 12). Herbert is out, so Uiagalelei starts for LA (Yahoo)",
+       "value": "Active unit. FOX lists Maye (fibula) and A.J. Brown (hamstring) out for New England, and Herbert (concussion) out for LA with Uiagalelei to start (Garafolo via FOX). FOX's starting-QB box still names Maye, which conflicts with its own injury table",
        "style": "plain"
       },
       {
        "label": "CHECKED",
-       "value": "07:00 CDMX Sat: NFL.com Week 12 report; Yahoo 'Uiagalelei to make first start'; FantasyPros Week 12 streaming defences (Chargers ranked 1st)",
+       "value": "07:10 CDMX Sun: FOX NE-LAC page (NE -3, total 35.5)",
        "style": "italic"
       }
      ],
@@ -1991,13 +1991,13 @@
         "where": "FREE AGENT",
         "playerId": -16006,
         "name": "Cowboys D/ST",
-        "proj": 8.5,
-        "gap": -0.5,
+        "proj": 8.4,
+        "gap": -0.4,
         "gapLabel": "coin flip"
        }
       ]
      },
-     "logic": "8.0 against the Bengals' 8.0 on the wire: no gap, hold. The Steelers D/ST you dropped scored 27, and the Chargers need 28 to save the add-thesis.",
+     "logic": "8.0 against the Bengals' 8.2 on the wire: 0.2, hold. The Steelers D/ST you dropped scored 27, and the Chargers need 28 to save the add-thesis.",
      "next": {
       "playerId": 2971573,
       "surname": "Fairbairn"
@@ -2117,12 +2117,12 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE. Not designated. Baltimore start Jacoby Brissett with Lamar Jackson out; Houston are favourites (Houston Press 27 Nov; NFL.com Week 12)",
+       "value": "ACTIVE. Not designated (FOX game page). Boutte, Hunter, Brevin Jordan and Rutledge out for Houston; no kicker listed",
        "style": "plain"
       },
       {
        "label": "CHECKED",
-       "value": "16:10 CDMX Sat: NFL.com final report (no Houston kicker listed); FOX game page (Houston, indoors)",
+       "value": "07:10 CDMX Sun: FOX BAL-HOU page",
        "style": "italic"
       }
      ],
@@ -2132,15 +2132,15 @@
       "rows": [
        {
         "where": "FREE AGENT",
-        "playerId": 4258620,
-        "name": "Andre Szmyt",
-        "proj": 10.3,
-        "gap": -1.0,
+        "playerId": 5082424,
+        "name": "Dominic Zvada",
+        "proj": 9.9,
+        "gap": -0.6,
         "gapLabel": "coin flip"
        }
       ]
      },
-     "logic": "9.3 vs Szmyt 10.3 — a 1.0 gap, not worth a move. Hold.",
+     "logic": "9.3 vs Zvada 9.9 (free agent) — a 0.6 gap, not worth a move. Hold.",
      "next": {
       "playerId": 2976212,
       "surname": "Diggs"
@@ -2312,7 +2312,7 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE. On Wednesday's report for personal reasons and removed Thursday (SI Commanders-Cardinals final report 27 Nov). Only Amik Robertson is out for Washington (NFL.com)",
+       "value": "ACTIVE. No designation on FOX's WSH-ARI page Sunday; nothing new on him overnight (FOX news tab)",
        "style": "plain"
       },
       {
@@ -2337,7 +2337,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "16:10 CDMX Sat: NFL.com final report (only Robertson out for WSH); NBC 27 Nov (Aiyuk not elevated)",
+       "value": "07:10 CDMX Sun: FOX WSH-ARI page and news tab (Beck out for ARI; Zay Jones elevated; nothing on Diggs or Daniels)",
        "style": "italic"
       }
      ],
@@ -2371,7 +2371,7 @@
        }
       ]
      },
-     "logic": "12.7 against Etienne's 12.0 for Tuten's open seat — 0.7, a coin flip taken by projection. Washington list him without a designation. Inactive at 13:55 Sunday would hand the seat to Etienne, but Etienne locks at 12:00, so the choice is made before then.",
+     "logic": "12.7 against Etienne's 12.1 for Tuten's open seat — 0.6, a coin flip taken by projection. Washington list him without a designation. Inactive at 13:55 Sunday would hand the seat to Etienne, but Etienne locks at 12:00, so the choice is made before then.",
      "next": {
       "playerId": 4239996,
       "surname": "Etienne"
@@ -2388,17 +2388,17 @@
     "slotLine": "BE · RB · NO",
     "starting": false,
     "questionable": false,
-    "proj": 12,
+    "proj": 12.1,
     "normal": 12.5,
     "normalEstimated": false,
-    "pct": -4,
+    "pct": -3,
     "tag": "NEUTRAL",
     "reason": "Not on New Orleans' report; at Cincinnati Sun 12:00",
     "sheet": {
      "slotLine": "BENCH · RB",
      "opponent": "NO @ CIN",
      "kickoff": "Sun 12:00",
-     "deck": "Bench — 0.7 behind Diggs for Tuten's seat.",
+     "deck": "Bench — 0.6 behind Diggs for Tuten's seat.",
      "verdict": {
       "kind": "BENCH",
       "text": "BENCH"
@@ -2406,7 +2406,7 @@
      "flags": [],
      "figures": {
       "experts": "RB17 (16–22)",
-      "projMove": "11.9 → 12.0",
+      "projMove": "11.9 → 12.1",
       "matchup": "SHAKY · allows 20th-most PPR pts to RB"
      },
      "range": {
@@ -2484,7 +2484,7 @@
      ],
      "current": {
       "week": 12,
-      "proj": 12
+      "proj": 12.1
      },
      "shareKey": "carries",
      "series": {
@@ -2508,7 +2508,7 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE. Not on New Orleans' final report (NFL.com Week 12: Juwan Johnson out; Fant, Fuaga, Richards questionable)",
+       "value": "ACTIVE. Not on New Orleans' report: Juwan Johnson out; Fant, Fuaga and Richards questionable; Welch elevated Saturday (FOX)",
        "style": "plain"
       },
       {
@@ -2528,20 +2528,20 @@
       },
       {
        "label": "CHECKED",
-       "value": "16:10 CDMX Sat: NFL.com final report (Juwan Johnson, Fant listed; no back); FOX game page; NBC RB rankings",
+       "value": "07:10 CDMX Sun: FOX NO-CIN page (NO +9.5, total 48.5)",
        "style": "italic"
       }
      ],
      "challengers": {
       "title": "COULD START OVER",
-      "self": 12,
+      "self": 12.1,
       "rows": [
        {
         "where": "RB",
         "playerId": 4882093,
         "name": "Bhayshul Tuten",
         "proj": 0,
-        "gap": 12,
+        "gap": 12.1,
         "gapLabel": null
        },
        {
@@ -2549,20 +2549,20 @@
         "playerId": 4711533,
         "name": "Ollie Gordon II",
         "proj": 14,
-        "gap": -2,
-        "gapLabel": "on the line"
+        "gap": -1.9,
+        "gapLabel": "coin flip"
        },
        {
         "where": "RB",
         "playerId": 4569987,
         "name": "Jaylen Warren",
         "proj": 14.8,
-        "gap": -2.8,
+        "gap": -2.7,
         "gapLabel": null
        }
       ]
      },
-     "logic": "12.0, behind Diggs as Tuten's cover by 0.7 — a coin flip that goes to Diggs by projection. With Likely undesignated he is no longer anyone's drop.",
+     "logic": "12.1, behind Diggs as Tuten's cover by 0.6 — a coin flip that goes to Diggs by projection. With Likely undesignated he is no longer anyone's drop.",
      "next": {
       "playerId": 4372016,
       "surname": "Waddle"
@@ -2777,7 +2777,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "16:10 CDMX Sat: archive (10.3, final); NBC Week 13 Denver notes — no Waddle injury",
+       "value": "07:10 CDMX Sun: archive (10.3, final); ESPN DEN-PIT page — no injury listed",
        "style": "italic"
       }
      ],
@@ -3033,7 +3033,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "16:10 CDMX Sat: archive (12.6, final); Saturday Pittsburgh news — no Metcalf item",
+       "value": "07:10 CDMX Sun: archive (12.6, final); ESPN DEN-PIT page (22-yard TD from Rudolph)",
        "style": "italic"
       }
      ],
@@ -3084,10 +3084,10 @@
     "slotLine": "BE · WR · TEN",
     "starting": false,
     "questionable": false,
-    "proj": 6.9,
+    "proj": 6.8,
     "normal": 9.5,
     "normalEstimated": false,
-    "pct": -27,
+    "pct": -28,
     "tag": "AVOID",
     "reason": "Carnell Tate practised in full Wednesday — his share shrinks",
     "sheet": {
@@ -3102,7 +3102,7 @@
      "flags": [],
      "figures": {
       "experts": "WR42 (38–45)",
-      "projMove": "9.5 → 6.9",
+      "projMove": "9.5 → 6.8",
       "matchup": "AVERAGE · allows 16th-most PPR pts to WR"
      },
      "range": {
@@ -3191,7 +3191,7 @@
      ],
      "current": {
       "week": 12,
-      "proj": 6.9
+      "proj": 6.8
      },
      "shareKey": "targets",
      "series": {
@@ -3215,7 +3215,7 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE. Tennessee's final report lists only Flott and Burgess out, with Dan Moore Jr. and Carmona questionable (NFL.com Week 12). No receiver is designated",
+       "value": "ACTIVE. Titans list only Burgess and Flott out, Carmona and Dan Moore Jr. questionable; no receiver designated (FOX)",
        "style": "plain"
       },
       {
@@ -3235,20 +3235,20 @@
       },
       {
        "label": "CHECKED",
-       "value": "16:10 CDMX Sat: NFL.com final report (no Titans receiver listed); FOX game page (Ward starts)",
+       "value": "07:10 CDMX Sun: FOX TEN-JAX page",
        "style": "italic"
       }
      ],
      "challengers": {
       "title": "COULD START OVER",
-      "self": 6.9,
+      "self": 6.8,
       "rows": [
        {
         "where": "FLEX",
         "playerId": 4711533,
         "name": "Ollie Gordon II",
         "proj": 14,
-        "gap": -7.1,
+        "gap": -7.2,
         "gapLabel": null
        },
        {
@@ -3256,7 +3256,7 @@
         "playerId": 4569618,
         "name": "Garrett Wilson",
         "proj": 14.3,
-        "gap": -7.4,
+        "gap": -7.5,
         "gapLabel": null
        },
        {
@@ -3264,7 +3264,7 @@
         "playerId": 4262921,
         "name": "Justin Jefferson",
         "proj": 20.2,
-        "gap": -13.3,
+        "gap": -13.4,
         "gapLabel": null
        }
       ]
@@ -3277,7 +3277,7 @@
  },
  "wire": {
   "headline": "Nothing worth adding",
-  "deck": "Three new names from Friday's Pittsburgh-Denver game, and all three pass. Meyers at 14.1 is 1.4 over Diggs, a coin flip that is not worth Etienne.",
+  "deck": "Nothing on the screen starts here. Two backup tight ends are new and pass; Josh Cameron's rise is priced at 11.7, under Diggs.",
   "candidates": [],
   "market": {
    "kicker": {
@@ -3289,17 +3289,17 @@
       "mine": true
      },
      {
-      "name": "Andre Szmyt",
-      "proj": 10.3,
-      "mine": false
-     },
-     {
       "name": "Dominic Zvada",
       "proj": 9.9,
       "mine": false
      },
      {
       "name": "Jason Sanders",
+      "proj": 9.6,
+      "mine": false
+     },
+     {
+      "name": "Drew Stevens",
       "proj": 9.6,
       "mine": false
      }
@@ -3315,17 +3315,17 @@
      },
      {
       "name": "Cowboys D/ST",
-      "proj": 8.5,
+      "proj": 8.4,
       "mine": false
      },
      {
       "name": "Bengals D/ST",
-      "proj": 8,
+      "proj": 8.2,
       "mine": false
      },
      {
-      "name": "Buccaneers D/ST",
-      "proj": 7.5,
+      "name": "Browns D/ST",
+      "proj": 7.6,
       "mine": false
      }
     ]
@@ -3744,19 +3744,19 @@
   "cannotSee": [
    {
     "label": "Inactives",
-    "body": "Friday's reports are final and none of your Sunday starters is designated, so no contingency is carried. Inactives come at 10:30 Sunday CDMX (13:35-13:55 for the late games). A surprise inactive at tight end would leave the slot empty: there is no bench tight end."
+    "body": "None posted at 13:10Z (fantasyalarm). They come 90 minutes before kickoff: 10:30 CDMX for the 12:00 games, 13:35 for the Chargers, 13:55 for Diggs, 17:50 for Bowers. None of your Sunday starters is designated, so no contingency is carried. A surprise inactive at tight end would leave the slot empty: there is no bench tight end."
    },
    {
     "label": "Footballers' lineup",
-    "body": "Bowers is questionable for Sunday night and the Raiders added a practice-squad tight end on Saturday. Footballers already moved Rodriguez into their lineup at 15:24Z. Their further moves are visible only after they make them."
+    "body": "Bowers is still questionable for Sunday night (FOX), and the Raiders added a practice-squad tight end on Saturday. Rodriguez is in their lineup and undesignated. Their further moves are visible only after they make them."
    },
    {
     "label": "Search quality",
-    "body": "Saturday searches mostly returned earlier seasons' pages; this run relied on NFL.com's 2026 Week 12 final report, NFL.com's Saturday roundup and FOX Sports' 2026 game pages. Nothing in them touches your Sunday players."
+    "body": "Most searches returned earlier seasons' pages. This run relied on FOX Sports' 2026 game pages, which carry dated injury tables but undated news items, plus the archive for the games already played. Three FOX pages for Thursday games resolved to the wrong game and were discarded. No 2026 weather report was found."
    },
    {
     "label": "Pending claims",
-    "body": "Rivals' claims are invisible. Antonio Williams clears waivers at Sun 02:00 CDMX and becomes a free agent."
+    "body": "Rivals' claims are invisible. Antonio Williams cleared waivers at 02:00 CDMX and is a free agent."
    },
    {
     "label": "Matchup grades",
@@ -3764,14 +3764,18 @@
    },
    {
     "label": "Kicker and D/ST",
-    "body": "Fairbairn 9.3 against Szmyt 10.3 (free agent) is a 1.0 gap: hold. The Chargers (8.0) against the Bengals (8.0, free agent): hold. Fairbairn kicks indoors in a 47.5-total game; the Chargers face DeVito in a 35.5-total game."
+    "body": "Fairbairn 9.3 against Zvada 9.9 (free agent): a 0.6 gap, hold. The Chargers 8.0 against the Bengals 8.2 (free agent): 0.2, hold. The Cowboys (8.4) are on waivers and already played."
    },
    {
     "label": "Trades",
     "body": "None proposed. The deadline is 2 Dec (Wednesday). At 4-7 the season is Weeks 13-14, and no two-way offer was found."
+   },
+   {
+    "label": "Weather",
+    "body": "No 2026 forecast was found for the outdoor 12:00 games in Miami and Cincinnati. Treat Wilson, Gordon and Etienne as unadjusted for weather."
    }
   ],
   "lastWeek": "Week 11 left 5.8 points on the bench. The lineup scored 71.2 against 77.0 available — from the archive, not articles.",
-  "sources": "Built from 32 searches and 17 page reads this run · ESPN league file 22:05Z · week archive · NFL.com Week 12 injury report (final) · NFL.com Saturday roundup 28 Nov · NFLTradeRumors Saturday transactions · FOX Sports game pages · NBC/Rotoworld · statpro.io grades carried from Tuesday"
+  "sources": "Built from 25 searches and 21 page reads this run · ESPN league file 12:50Z · week archive · FOX Sports 2026 Week 12 game pages for every Sunday game · NBC/Rotoworld · fantasyalarm inactives tracker (none posted at 13:10Z) · carried: NFL.com Week 12 final report, statpro.io grades (Tuesday)"
  }
 }
