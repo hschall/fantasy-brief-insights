@@ -1,17 +1,17 @@
 {
  "schema": 1,
  "edition": {
-  "id": "1237544639-w12-20261129T2225Z",
+  "id": "1237544639-w12-20261130T1319Z",
   "leagueId": "1237544639",
   "leagueName": "Chem",
   "teamName": "AVIATO",
   "label": "CHEM EDITION",
   "week": 12,
   "record": "4–7",
-  "dateline": "SUNDAY, NOVEMBER 29, 2026",
-  "time": "16:25",
+  "dateline": "MONDAY, NOVEMBER 30, 2026",
+  "time": "07:19",
   "state": "GAMES UNDER WAY",
-  "generatedAt": "2026-11-29T22:25:59Z",
+  "generatedAt": "2026-11-30T13:19:26Z",
   "dryRun": false
  },
  "chart": {
@@ -22,44 +22,44 @@
  "front": {
   "lead": {
    "kicker": "SUNDAY NIGHT",
-   "headline": "Allen, Warren and Likely sink the week",
-   "deck": "3.5, 5.6 and 4.0 from three starters; 1% to win. Wilson is on bye in Week 13.",
-   "byline": "Fantasy Brief · Sunday 16:00 CDMX",
-   "dateline": "MEXICO CITY, Sun 29 Nov —",
-   "body": "Bad news first. Josh Allen threw two interceptions in Thursday's rain for 3.5, Jaylen Warren ran 20 times for 5.6 with Mason Rudolph now Pittsburgh's quarterback, and Isaiah Likely caught one pass for the second week running. AVIATO trail Footballers 84.7 to 122.9 with Diggs and the Chargers still playing, and ESPN gives you 1%. The Tuten swap was made at 10:33 CDMX, in time. Ollie Gordon II hurt his knee late in the third quarter and returned after one play; Monday's news decides Week 13. When the week rolls, bench Garrett Wilson: the Jets are on bye.",
+   "headline": "Allen, Likely and the Chargers sink AVIATO to 4-8",
+   "deck": "86.8 to 147. The Chargers D/ST scored 0 and the dropped Steelers 27. Wilson is on bye in Week 13.",
+   "byline": "Fantasy Brief · Monday 07:00 CDMX",
+   "dateline": "MEXICO CITY, Mon 30 Nov —",
+   "body": "Bad news first. Josh Allen scored 3.5 in Thursday's rain, Isaiah Likely caught one pass for the second week running — Harbaugh says McCarthy's reads never went to him — and the Chargers D/ST scored 0 as DJ Uiagalelei fumbled four times; the Steelers, dropped for them, scored 27. AVIATO lost 86.8 to 147.0 and are 4-8 with two games left. Ollie Gordon II hurt his knee in the fourth quarter and returned the next series; no imaging yet. When the week rolls, bench Garrett Wilson: the Jets are on bye.",
    "players": [
     {
      "playerId": 3918298,
      "name": "Josh Allen",
-     "caption": "QB · Buffalo. Allen: 3.5 in the rain",
+     "caption": "QB · Buffalo. Allen: 3.5",
      "logo": "buf"
-    },
-    {
-     "playerId": 4569987,
-     "name": "Jaylen Warren",
-     "caption": "RB · Pittsburgh. Warren: 20 carries, 5.6",
-     "logo": "pit"
     },
     {
      "playerId": 4361050,
      "name": "Isaiah Likely",
      "caption": "TE · New York. Likely: one catch again",
      "logo": "nyg"
+    },
+    {
+     "playerId": -16024,
+     "name": "Chargers D/ST",
+     "caption": "D/ST · Los Angeles. Chargers D/ST: 0",
+     "logo": "lac"
     }
    ]
   },
   "matchup": {
    "me": {
     "name": "AVIATO",
-    "live": 85.74,
-    "proj": 95.3
+    "live": 86.84,
+    "proj": 86.8
    },
    "them": {
     "name": "Footballers",
-    "live": 126,
-    "proj": 140.1
+    "live": 147,
+    "proj": 147
    },
-   "winProb": 0.01,
+   "winProb": 0,
    "slots": [
     {
      "slot": "QB",
@@ -125,7 +125,7 @@
      "theirs": {
       "id": 4430878,
       "name": "Smith-Njigba",
-      "value": 5.8,
+      "value": 26.8,
       "final": true
      }
     },
@@ -170,7 +170,7 @@
       "name": "Diggs",
       "pos": "WR",
       "proj": 12.7,
-      "value": 8.5,
+      "value": 13.6,
       "final": true
      },
      "theirs": {
@@ -187,7 +187,7 @@
       "name": "Chargers D/ST",
       "pos": "DST",
       "proj": 7.8,
-      "value": 4,
+      "value": 0,
       "final": true
      },
      "theirs": {
@@ -249,14 +249,14 @@
   }
  },
  "doFirst": {
-  "headline": "Nothing left this week",
-  "deck": "Every game has kicked off. Week 13: Wilson's bye.",
+  "headline": "One move when the week rolls",
+  "deck": "Wilson's bye — and compare the D/ST on Tuesday's numbers.",
   "cards": [],
-  "note": "When Week 13 unlocks, bench Wilson and start the higher-projected of Waddle and Metcalf.",
-  "empty": "Nothing left to decide in Week 12 — every player has kicked off. Wilson's Week 13 bye is the next move, when the week rolls."
+  "note": "Week 12 is final. When Week 13 unlocks, bench Wilson and start the higher-projected of Waddle and Metcalf.",
+  "empty": "Nothing left to decide in Week 12 — every game is final. When Week 13 unlocks, bench Garrett Wilson (Jets bye) and start the higher-projected of Waddle and Metcalf."
  },
  "roster": {
-  "deck": "The lineup as set is the projection lineup — the owner made the Tuten swap at 16:33Z, and every game has kicked off.",
+  "deck": "The lineup as set was the projection lineup; every game is final.",
   "asSet": 123.4,
   "best": 123.4,
   "lines": [
@@ -275,12 +275,12 @@
     "normalEstimated": false,
     "pct": -19,
     "tag": "TOUGH",
-    "reason": "BUF · vs KC · final (Thu) · rain",
+    "reason": "Bills won 13-10 in the rain; Allen 'largely invisible' (USA TODAY)",
     "sheet": {
      "slotLine": "STARTING · QB",
      "opponent": "BUF vs KC",
      "kickoff": "Thu 19:20",
-     "deck": "Final 3.5 on 10 of 21 with two interceptions in a downpour. Nothing to grade: no alternative is rostered.",
+     "deck": "Final 3.5. No alternative is rostered; Week 13 at New England.",
      "verdict": {
       "kind": "START",
       "text": "START"
@@ -422,7 +422,7 @@
       "touches": 28,
       "eff": 0.12,
       "share": null,
-      "posAvgTouches": 31.8,
+      "posAvgTouches": 35.3,
       "posAvgEff": 0.46,
       "posAvgShare": null
      },
@@ -444,17 +444,17 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE — no designation after Thanksgiving",
+       "value": "ACTIVE — no injury reported after Thanksgiving",
        "style": "plain"
       },
       {
        "label": "ROLE",
-       "value": "45 attempts in Week 11, 21 on Thursday; the only rostered QB",
+       "value": "21 attempts and 7 carries in Thursday's rain (archive); 45 attempts in Week 11",
        "style": "plain"
       },
       {
        "label": "CHECKED",
-       "value": "Bills/Chiefs coverage 29 Nov: no new injury report found; a Week 13 'elbow' story that surfaced is from 2025 and was discarded",
+       "value": "USA TODAY Week 12 takeaways 30 Nov ('largely invisible'); Bills-Chiefs coverage: no injury",
        "style": "italic"
       }
      ],
@@ -472,7 +472,7 @@
        }
       ]
      },
-     "logic": "Projection 18.3, actual 3.5 as of 22:05Z. The lineup check found no gap; every game has kicked off, so nothing here can be changed this week. One week of results never overrides the projection — what would change the verdict is Week 13 news: an injury, a bye, or a quarterback change.",
+     "logic": "Projection 18.3, actual 3.5. He is the only rostered quarterback, so there is no gap to grade and no coin flip. Priced: no injury news. What would change the verdict: an injury designation this week before New England.",
      "next": {
       "playerId": 4569987,
       "surname": "Warren"
@@ -494,12 +494,12 @@
     "normalEstimated": false,
     "pct": -6,
     "tag": "NEUTRAL",
-    "reason": "PIT · vs DEN · final (Fri) W 27-5 · Mason Rudolph (Rodgers released 25 Nov)",
+    "reason": "20 carries for 5.6 behind Rudolph; Pittsburgh's D scored two TDs",
     "sheet": {
      "slotLine": "STARTING · RB",
      "opponent": "PIT vs DEN",
      "kickoff": "Fri 14:00",
-     "deck": "Final 5.6 on 20 carries. The carries are his; the quarterback is now Rudolph for the rest of the season.",
+     "deck": "Final 5.6 on 20 carries. The carries are his; Pittsburgh's offence made 13 points.",
      "verdict": {
       "kind": "START",
       "text": "START"
@@ -641,9 +641,9 @@
       "touches": 22,
       "eff": 0.25,
       "share": 0.645,
-      "posAvgTouches": 19.6,
-      "posAvgEff": 0.92,
-      "posAvgShare": 0.762
+      "posAvgTouches": 21.1,
+      "posAvgEff": 0.9,
+      "posAvgShare": 0.736
      },
      "shareKey": "carries",
      "series": {
@@ -677,17 +677,17 @@
       },
       {
        "label": "COMPETITION",
-       "value": "Rico Dowdle, active, the change-up (36% in Week 11)",
+       "value": "Rico Dowdle, active, the change-up (11 carries Week 12, archive)",
        "style": "plain"
       },
       {
        "label": "PASSER",
-       "value": "Mason Rudolph — Pittsburgh released Aaron Rodgers on Wed 25 Nov after his McAfee appearance (Yahoo live blog)",
+       "value": "Mason Rudolph — named starter 24 Nov after Rodgers left the team (NBC; USA TODAY 30 Nov)",
        "style": "plain"
       },
       {
        "label": "CHECKED",
-       "value": "Steelers coverage 29 Nov: Rodgers' release (Yahoo); no Steelers injury news since Friday found",
+       "value": "Steelers coverage: Rudolph 'avoids mistakes' in Friday's win (CBS); no Steelers injury news found",
        "style": "italic"
       }
      ],
@@ -705,7 +705,7 @@
        }
       ]
      },
-     "logic": "Projection 14.5, actual 5.6 as of 22:05Z. The lineup check found no gap; every game has kicked off, so nothing here can be changed this week. One week of results never overrides the projection — what would change the verdict is Week 13 news: an injury, a bye, or a quarterback change.",
+     "logic": "Projection 14.5, actual 5.6. Not a coin flip: the lineup check put him in by projection and nothing was unpriced. Volume is intact (20 carries). What would change it: Dowdle taking early downs, or a Week 13 projection below Etienne's by 2+.",
      "next": {
       "playerId": 4711533,
       "surname": "Gordon"
@@ -727,12 +727,12 @@
     "normalEstimated": false,
     "pct": 6,
     "tag": "NEUTRAL",
-    "reason": "MIA · vs NYJ · final L 12-23 · Kyle McCord (backup) · knee scare, returned",
+    "reason": "Returned after a 4th-quarter knee scare; 7 catches with McCord",
     "sheet": {
      "slotLine": "STARTING · RB",
      "opponent": "MIA vs NYJ",
      "kickoff": "Sun 12:00",
-     "deck": "Final 18.3 and the lead back. The knee is the thing to watch Monday: he returned, but there is no imaging report yet.",
+     "deck": "Final 18.3. The knee is the Week 13 question: he returned, but there is no imaging yet.",
      "verdict": {
       "kind": "START",
       "text": "START"
@@ -870,9 +870,9 @@
       "touches": 23,
       "eff": 0.8,
       "share": 0.889,
-      "posAvgTouches": 19.6,
-      "posAvgEff": 0.92,
-      "posAvgShare": 0.762
+      "posAvgTouches": 21.1,
+      "posAvgEff": 0.9,
+      "posAvgShare": 0.736
      },
      "shareKey": "carries",
      "series": {
@@ -896,27 +896,32 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE — hurt his left knee late in Q3, returned after one play (NBC 29 Nov 20:39Z; CBS 21:51Z)",
+       "value": "ACTIVE — left in the 4th with a knee injury and returned the next series (Yahoo 30 Nov 12:30Z); no imaging reported; Hafley's Monday presser is still to come",
        "style": "plain"
       },
       {
        "label": "ROLE",
-       "value": "16 carries and a season-high 7 targets; 61 of 73 snaps, a route on 37 of 53 dropbacks (NBC)",
+       "value": "16 carries, 7 of 7 targets in Week 12 (archive); 69-94% of the backfield since Week 7 — the lead back with Achane on IR",
        "style": "plain"
       },
       {
        "label": "COMPETITION",
-       "value": "Jaylen Wright and Kaytron Allen took the one snap he missed (CBS); Achane still out (ACL)",
+       "value": "Jaylen Wright 31% in Week 11; Achane on IR",
        "style": "plain"
       },
       {
        "label": "PASSER",
-       "value": "Kyle McCord, 27 of 40, 218, 1 TD, 2 INT (newyorkjets.com recap)",
+       "value": "Kyle McCord — started for Malik Willis (IR, eligible Week 14, ESPN 29 Nov)",
        "style": "plain"
       },
       {
+       "label": "VS PROJECTION",
+       "value": "Not priced. The knee scare is from Sunday's 4th quarter; Week 13 projections are not out. Believe Monday's injury report over any number.",
+       "style": "priced"
+      },
+      {
        "label": "CHECKED",
-       "value": "NBC and CBS player notes 29 Nov (in-game knee, returned); Jets recap",
+       "value": "Yahoo Gordon injury update 29 Nov 20:57Z; Yahoo Dolphins roundup 30 Nov 12:30Z",
        "style": "italic"
       }
      ],
@@ -934,7 +939,7 @@
        }
       ]
      },
-     "logic": "Projection 14, actual 18.3 as of 22:05Z. The lineup check found no gap; every game has kicked off, so nothing here can be changed this week. One week of results never overrides the projection — what would change the verdict is Week 13 news: an injury, a bye, or a quarterback change.",
+     "logic": "Projection 14.0, actual 18.3. Lineup check: no gap. ROLE_UP is real: Achane is on IR and Gordon has 69%+ of the backfield. QB_CHANGE: McCord, not Willis. What would change it: a Wednesday DNP for the knee — then Week 13 needs a contingency.",
      "next": {
       "playerId": 4262921,
       "surname": "Jefferson"
@@ -956,12 +961,12 @@
     "normalEstimated": false,
     "pct": 9,
     "tag": "FAVORABLE",
-    "reason": "MIN · vs ATL · final W 28-14 · Kirk Cousins",
+    "reason": "13 targets from Cousins in a 28-14 win",
     "sheet": {
      "slotLine": "STARTING · WR",
      "opponent": "MIN vs ATL",
      "kickoff": "Sun 12:00",
-     "deck": "Final 15.4 on 13 targets. The ROLE_DOWN flag is one week's share; 13 targets answers it.",
+     "deck": "Final 15.4 on 13 targets. ROLE_DOWN is answered by the volume: no role change.",
      "verdict": {
       "kind": "START",
       "text": "START"
@@ -1099,9 +1104,9 @@
       "touches": 13,
       "eff": 1.18,
       "share": 0.481,
-      "posAvgTouches": 7.3,
-      "posAvgEff": 1.85,
-      "posAvgShare": 0.299
+      "posAvgTouches": 8.0,
+      "posAvgEff": 1.89,
+      "posAvgShare": 0.301
      },
      "shareKey": "targets",
      "series": {
@@ -1130,22 +1135,22 @@
       },
       {
        "label": "ROLE",
-       "value": "13 targets, 8 catches, 74 yards (archive); 31% share in Week 11",
+       "value": "13 targets, 8 catches in Week 12 (archive) after 9 in Week 11; the Week 11 31% was one game",
        "style": "plain"
       },
       {
        "label": "COMPETITION",
-       "value": "Hockenson caught the only passing TD (NerdSports 29 Nov)",
+       "value": "T.J. Hockenson, Jauan Jennings",
        "style": "plain"
       },
       {
        "label": "PASSER",
-       "value": "Kirk Cousins, 19 of 29, 186, 1 TD, 1 INT",
+       "value": "Kirk Cousins — started and won against the Falcons team that released him in March (Athlon; NBC 29 Nov)",
        "style": "plain"
       },
       {
        "label": "CHECKED",
-       "value": "NerdSports Vikings-Falcons recap 29 Nov; no injury reported",
+       "value": "NBC 'Cousins, Vikings outlast Falcons' 29 Nov; ESPN Week 12 takeaways (13 targets)",
        "style": "italic"
       }
      ],
@@ -1163,7 +1168,7 @@
        }
       ]
      },
-     "logic": "Projection 20.2, actual 15.4 as of 22:05Z. The lineup check found no gap; every game has kicked off, so nothing here can be changed this week. One week of results never overrides the projection — what would change the verdict is Week 13 news: an injury, a bye, or a quarterback change.",
+     "logic": "Projection 20.2, actual 15.4. Untouchable WR1 by projection. ROLE_DOWN was one game (31% in Week 11); 13 targets in Week 12. QB_CHANGE is Cousins, priced. What would change it: an injury report this week.",
      "next": {
       "playerId": 4569618,
       "surname": "Wilson"
@@ -1185,15 +1190,15 @@
     "normalEstimated": false,
     "pct": -4,
     "tag": "NEUTRAL",
-    "reason": "NYJ · at MIA · final W 23-12 · Geno Smith · BYE IN WEEK 13",
+    "reason": "Jets won 23-12; Wilson is on bye in Week 13",
     "sheet": {
      "slotLine": "STARTING · WR",
      "opponent": "NYJ @ MIA",
      "kickoff": "Sun 12:00",
-     "deck": "Final 11.4. The Jets are on bye in Week 13: his slot needs a receiver the moment the week rolls (card above).",
+     "deck": "Final 11.4. Jets are on bye in Week 13 — bench him when the week unlocks.",
      "verdict": {
-      "kind": "START",
-      "text": "START"
+      "kind": "BENCH",
+      "text": "BENCH"
      },
      "flags": [
       "VACATED"
@@ -1338,9 +1343,9 @@
       "touches": 5,
       "eff": 2.28,
       "share": 0.278,
-      "posAvgTouches": 7.3,
-      "posAvgEff": 1.85,
-      "posAvgShare": 0.299
+      "posAvgTouches": 8.0,
+      "posAvgEff": 1.89,
+      "posAvgShare": 0.301
      },
      "shareKey": "targets",
      "series": {
@@ -1364,27 +1369,27 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE",
+       "value": "ACTIVE — no injury in the recaps",
        "style": "plain"
       },
       {
        "label": "ROLE",
-       "value": "5 targets, 4 for 94 (archive; newyorkjets.com)",
+       "value": "5 targets, 4 catches (archive); 29-39% of New York's targets most weeks",
        "style": "plain"
       },
       {
        "label": "COMPETITION",
-       "value": "Omar Cooper Jr. out again (not in the recap); Mason Taylor caught a 24-yarder",
+       "value": "Omar Cooper Jr. out (carried from Sunday's research); Adonai Mitchell, Kenyon Sadiq",
        "style": "plain"
       },
       {
        "label": "PASSER",
-       "value": "Geno Smith, 14 of 22, 243, 1 TD (Jets recap)",
+       "value": "Geno Smith — 243 yards (Yardbarker 29 Nov)",
        "style": "plain"
       },
       {
        "label": "CHECKED",
-       "value": "newyorkjets.com recap 29 Nov; league file bye field",
+       "value": "Jets-Dolphins recaps 29 Nov (Yardbarker, NFP): no Wilson injury. Bye confirmed: CBS Week 13 schedule lists NYJ on bye",
        "style": "italic"
       }
      ],
@@ -1402,7 +1407,7 @@
        }
       ]
      },
-     "logic": "Projection 14.3, actual 11.4 as of 22:05Z. The lineup check found no gap; every game has kicked off, so nothing here can be changed this week. One week of results never overrides the projection — what would change the verdict is Week 13 news: an injury, a bye, or a quarterback change.",
+     "logic": "Projection 14.3, actual 11.4. Week 12 was the projection lineup. VACATED: Cooper's share was already in the number. Week 13 is a known zero: the Jets are on bye (CBS schedule). What would change it: nothing — byes do not move.",
      "next": {
       "playerId": 4361050,
       "surname": "Likely"
@@ -1424,12 +1429,12 @@
     "normalEstimated": false,
     "pct": -2,
     "tag": "NEUTRAL",
-    "reason": "NYG · vs IND · final W 34-30 · J.J. McCarthy (backup)",
+    "reason": "One catch again; Harbaugh says McCarthy's reads never went to him",
     "sheet": {
      "slotLine": "STARTING · TE",
      "opponent": "NYG @ IND",
      "kickoff": "Sun 12:00",
-     "deck": "Final 4.0. Two games of 3 and 2 targets with McCarthy. No healthy alternative is rostered; Chem carries no second tight end.",
+     "deck": "Final 4.0. Two weeks of 2-3 targets under McCarthy; the coach blames the reads, not the role. Still the only tight end you roster.",
      "verdict": {
       "kind": "START",
       "text": "START"
@@ -1578,9 +1583,9 @@
       "touches": 2,
       "eff": 2.0,
       "share": 0.105,
-      "posAvgTouches": 4.3,
-      "posAvgEff": 1.3,
-      "posAvgShare": 0.248
+      "posAvgTouches": 6,
+      "posAvgEff": 1.62,
+      "posAvgShare": 0.264
      },
      "shareKey": "targets",
      "series": {
@@ -1604,27 +1609,32 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE — played; recovered a fumble on the last possession (Yahoo 29 Nov)",
+       "value": "ACTIVE — groin cleared Friday (NBC 27 Nov)",
        "style": "plain"
       },
       {
        "label": "ROLE",
-       "value": "2 targets, 1 catch, 30 yards (archive) — one catch in each of the last two games (Yahoo)",
+       "value": "2 targets, 1 catch for 30 in Week 12; 3 targets in Week 11 (archive). Harbaugh: 'I don't think it ever worked out with the reads where J.J. was going to him' (Heavy 30 Nov)",
        "style": "plain"
       },
       {
        "label": "COMPETITION",
-       "value": "Nabers 6 targets; Malachi Fields 4 for 140 and a TD (Yahoo)",
+       "value": "Malik Nabers 36% of targets; Malachi Fields 4 for 140 Sunday",
        "style": "plain"
       },
       {
        "label": "PASSER",
-       "value": "J.J. McCarthy — hit nine times, sacked four (Yahoo)",
+       "value": "J.J. McCarthy — pressured on 42.3% of dropbacks (NFL.com)",
        "style": "plain"
       },
       {
+       "label": "VS PROJECTION",
+       "value": "Priced. His projection has already fallen from his early-season level; Harbaugh's quote describes the last two games, not a demotion.",
+       "style": "priced"
+      },
+      {
        "label": "CHECKED",
-       "value": "Yahoo 'studs and duds' 29 Nov; FOX NYG-IND page",
+       "value": "Heavy 30 Nov (Harbaugh quote); NBC 29 Nov; NFL.com What We Learned",
        "style": "italic"
       }
      ],
@@ -1642,7 +1652,7 @@
        }
       ]
      },
-     "logic": "Projection 12.3, actual 4 as of 22:05Z. The lineup check found no gap; every game has kicked off, so nothing here can be changed this week. One week of results never overrides the projection — what would change the verdict is Week 13 news: an injury, a bye, or a quarterback change.",
+     "logic": "Projection 12.3, actual 4.0. He is the only rostered tight end in both leagues, so there is no challenger to measure. ROLE_DOWN is real for two weeks and the coach calls it a read problem. What would change it: a third straight game under 4 targets.",
      "next": {
       "playerId": 2976212,
       "surname": "Diggs"
@@ -1664,17 +1674,18 @@
     "normalEstimated": false,
     "pct": 8,
     "tag": "NEUTRAL",
-    "reason": "WSH · at ARI · live · Jayden Daniels",
+    "reason": "7 of 7; Antonio Williams (knee) has an MRI Monday",
     "sheet": {
      "slotLine": "STARTING · FLEX",
      "opponent": "WSH @ ARI",
      "kickoff": "Sun 15:25",
-     "deck": "In FLEX after the owner's 16:33Z swap, Tuten's fallback. 8.5 live.",
+     "deck": "Final 13.6. If Williams' MRI is bad, Diggs is the only established receiver left.",
      "verdict": {
       "kind": "START",
       "text": "START"
      },
      "flags": [
+      "RIVAL_QUESTIONABLE",
       "QB_CHANGE"
      ],
      "figures": {
@@ -1790,7 +1801,14 @@
      ],
      "current": {
       "week": 12,
-      "proj": 12.7
+      "proj": 12.7,
+      "pts": 13.6,
+      "touches": 7,
+      "eff": 1.94,
+      "share": 0.233,
+      "posAvgTouches": 8.0,
+      "posAvgEff": 1.89,
+      "posAvgShare": 0.301
      },
      "shareKey": "targets",
      "series": {
@@ -1814,27 +1832,32 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE — no in-game injury reported at 22:05Z",
+       "value": "ACTIVE",
        "style": "plain"
       },
       {
        "label": "ROLE",
-       "value": "4 targets, 4 catches so far (archive, live)",
+       "value": "7 targets, 7 catches, 13.6 (archive); 19-34% target share",
        "style": "plain"
       },
       {
        "label": "COMPETITION",
-       "value": "Antonio Williams (2 targets so far)",
+       "value": "Antonio Williams hurt his right knee with 11:12 left and is having an MRI Monday; Quinn: 'We don't know yet' (ESPN 29 Nov). McLaurin out for the season (ESPN)",
        "style": "plain"
       },
       {
        "label": "PASSER",
-       "value": "Jayden Daniels, active, in the game",
+       "value": "Jayden Daniels — 21 of 30, 160, 1 INT (ESPN recap)",
        "style": "plain"
       },
       {
+       "label": "VS PROJECTION",
+       "value": "Upside, not priced. Williams' knee broke Sunday night; Week 13 numbers come later. If he is out, Diggs' share should rise.",
+       "style": "priced"
+      },
+      {
        "label": "CHECKED",
-       "value": "Commanders-Cardinals live coverage (VAVEL, pre-game); archive 22:05Z",
+       "value": "ESPN Commanders-Cardinals recap; ESPN Keim on Williams' MRI 29 Nov 21:45 ET",
        "style": "italic"
       }
      ],
@@ -1852,7 +1875,7 @@
        }
       ]
      },
-     "logic": "Projection 12.7, actual 8.5 as of 22:05Z. The lineup check found no gap; every game has kicked off, so nothing here can be changed this week. One week of results never overrides the projection — what would change the verdict is Week 13 news: an injury, a bye, or a quarterback change.",
+     "logic": "Projection 12.7, actual 13.6. Not a coin flip at FLEX. RIVAL_QUESTIONABLE answered: Antonio Williams left with a knee injury, MRI Monday. QB_CHANGE: Daniels has started since his return. What would change it: Williams cleared and Diggs under 5 targets.",
      "next": {
       "playerId": -16024,
       "surname": "Chargers D/ST"
@@ -1874,12 +1897,12 @@
     "normalEstimated": false,
     "pct": -3,
     "tag": "NEUTRAL",
-    "reason": "LAC · vs NE · live · DeVito at QB for NE",
+    "reason": "0 points; Patriots 35-10 with Stevenson's four TDs",
     "sheet": {
      "slotLine": "STARTING · D/ST",
      "opponent": "LAC vs NE",
      "kickoff": "Sun 15:05",
-     "deck": "3 live. The Steelers, dropped for them, scored 27.",
+     "deck": "Final 0 against the Steelers' 27 on your wire. Compare against the best free D/ST on Tuesday, when Week 13 numbers post.",
      "verdict": {
       "kind": "START",
       "text": "START"
@@ -1927,12 +1950,12 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "Live — New England scored 14 unanswered after two Uiagalelei fumbles (boston.com live)",
+       "value": "ACTIVE",
        "style": "plain"
       },
       {
        "label": "CHECKED",
-       "value": "boston.com and VAVEL live coverage 29 Nov",
+       "value": "Yahoo 30 Nov (Uiagalelei's first start, four fumbles); Patriots 35-10 (VAVEL)",
        "style": "italic"
       }
      ],
@@ -1950,7 +1973,7 @@
        }
       ]
      },
-     "logic": "Projection 7.8, actual 3 as of 22:05Z. The lineup check found no gap; every game has kicked off, so nothing here can be changed this week. One week of results never overrides the projection — what would change the verdict is Week 13 news: an injury, a bye, or a quarterback change.",
+     "logic": "Projection 7.8, actual 0. The owner's swap from the Steelers closed WRONG (27 to 0). Week 13 is at Tampa Bay; no projection exists yet. What would change it: a free D/ST projecting 2+ more on Tuesday.",
      "next": {
       "playerId": 2971573,
       "surname": "Fairbairn"
@@ -1972,12 +1995,12 @@
     "normalEstimated": false,
     "pct": 0,
     "tag": "NEUTRAL",
-    "reason": "HOU · vs BAL · final W 26-23 OT",
+    "reason": "57-yard OT winner at Baltimore",
     "sheet": {
      "slotLine": "STARTING · K",
      "opponent": "HOU vs BAL",
      "kickoff": "Sun 12:00",
-     "deck": "Final 15. Zvada, the free-agent comparison, scored 10.",
+     "deck": "Final 15 with a 57-yard overtime winner. Hold: Zvada, the best free kicker, scored 10.",
      "verdict": {
       "kind": "START",
       "text": "START"
@@ -2075,7 +2098,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Houston Chronicle / VAVEL: four field goals including a 57-yard OT winner",
+       "value": "ESPN Week 12 takeaways (missed one before half, made the OT winner); VAVEL: 57-yarder in OT",
        "style": "italic"
       }
      ],
@@ -2093,7 +2116,7 @@
        }
       ]
      },
-     "logic": "Projection 9.3, actual 15 as of 22:05Z. The lineup check found no gap; every game has kicked off, so nothing here can be changed this week. One week of results never overrides the projection — what would change the verdict is Week 13 news: an injury, a bye, or a quarterback change.",
+     "logic": "Projection 9.3, actual 15. Free kickers: Zvada 10 in Week 12 (archive). No gap worth a roster move. What would change it: a free kicker projecting 2+ more on Tuesday.",
      "next": {
       "playerId": 4239996,
       "surname": "Etienne"
@@ -2115,12 +2138,12 @@
     "normalEstimated": false,
     "pct": -12,
     "tag": "TOUGH",
-    "reason": "NO · at CIN · final · Tyler Shough",
+    "reason": "15 carries; Shough's throwing shoulder is evaluated Monday",
     "sheet": {
      "slotLine": "BENCH · RB",
      "opponent": "NO @ CIN",
      "kickoff": "Sun 12:00",
-     "deck": "11.9 on the bench. The Diggs-over-Etienne choice was a 0.6 coin flip taken by projection — no thesis.",
+     "deck": "11.9 on the bench. Lead back; Monday's Shough evaluation decides how good the offence around him is.",
      "verdict": {
       "kind": "BENCH",
       "text": "BENCH"
@@ -2211,9 +2234,9 @@
       "touches": 20,
       "eff": 0.59,
       "share": 0.714,
-      "posAvgTouches": 19.6,
-      "posAvgEff": 0.92,
-      "posAvgShare": 0.762
+      "posAvgTouches": 21.1,
+      "posAvgEff": 0.9,
+      "posAvgShare": 0.736
      },
      "shareKey": "carries",
      "series": {
@@ -2242,22 +2265,27 @@
       },
       {
        "label": "ROLE",
-       "value": "15 carries, 5 targets (archive); 93% of the backfield in Week 11",
+       "value": "15 carries, 5 targets, 11.9 (archive); 93% of the backfield in Week 11",
        "style": "plain"
       },
       {
        "label": "COMPETITION",
-       "value": "Kamara 7% in Week 11; Juwan Johnson out (FOX)",
+       "value": "Alvin Kamara 7%, Kendre Miller released (carried)",
        "style": "plain"
       },
       {
        "label": "PASSER",
-       "value": "Tyler Shough",
+       "value": "Tyler Shough — hurt his throwing shoulder in the 3rd quarter, 'feeling fine, obviously sore', evaluation Monday (ClutchPoints 29 Nov); Spencer Rattler relieved",
        "style": "plain"
       },
       {
+       "label": "VS PROJECTION",
+       "value": "Not priced. Shough's shoulder broke Sunday afternoon; Week 13 numbers come later. A Rattler start would mean more carries and fewer targets.",
+       "style": "priced"
+      },
+      {
        "label": "CHECKED",
-       "value": "FOX NO-CIN page; archive",
+       "value": "ClutchPoints 29 Nov 20:25 ET; Yahoo Saints-Bengals takeaways",
        "style": "italic"
       }
      ],
@@ -2291,7 +2319,7 @@
        }
       ]
      },
-     "logic": "Projection 11, actual 11.9 as of 22:05Z. The lineup check found no gap; every game has kicked off, so nothing here can be changed this week. One week of results never overrides the projection — what would change the verdict is Week 13 news: an injury, a bye, or a quarterback change.",
+     "logic": "Projection 11.0, actual 11.9 on the bench. Diggs over Etienne at FLEX was a 1.7 coin flip by projection — no thesis. Week 13: a FLEX option while Wilson is on bye. What would change it: Shough ruled out, which lowers the whole offence.",
      "next": {
       "playerId": 4372016,
       "surname": "Waddle"
@@ -2313,12 +2341,12 @@
     "normalEstimated": false,
     "pct": -16,
     "tag": "TOUGH",
-    "reason": "DEN · at PIT · final (Fri) L 5-27 · Bo Nix",
+    "reason": "8 targets in a 27-5 loss; Nix struggled",
     "sheet": {
      "slotLine": "BENCH · WR",
      "opponent": "DEN @ PIT",
      "kickoff": "Fri 14:00",
-     "deck": "10.3. A Week 13 cover for Wilson's bye; Denver play at Miami (NBC).",
+     "deck": "10.3 on 8 targets. A Wilson-bye cover in Week 13 at home to 1-10 Miami.",
      "verdict": {
       "kind": "BENCH",
       "text": "BENCH"
@@ -2460,9 +2488,9 @@
       "touches": 8,
       "eff": 1.29,
       "share": 0.229,
-      "posAvgTouches": 7.3,
-      "posAvgEff": 1.85,
-      "posAvgShare": 0.299
+      "posAvgTouches": 8.0,
+      "posAvgEff": 1.89,
+      "posAvgShare": 0.301
      },
      "shareKey": "targets",
      "series": {
@@ -2491,22 +2519,22 @@
       },
       {
        "label": "ROLE",
-       "value": "8 targets, 5 for 53 (archive)",
+       "value": "8 targets, 5 catches, 53 yards (NBC 27 Nov; archive 10.3)",
        "style": "plain"
       },
       {
        "label": "COMPETITION",
-       "value": "Engram 30% in Week 11",
+       "value": "Evan Engram 30%, Pat Bryant, Marvin Mims Jr.",
        "style": "plain"
       },
       {
        "label": "PASSER",
-       "value": "Bo Nix",
+       "value": "Bo Nix — 'regresses' in a 5-point game, Denver averaged 3.0 yards a play (Mile High Sports; USA TODAY)",
        "style": "plain"
       },
       {
        "label": "CHECKED",
-       "value": "Broncos coverage: nothing new since Friday found",
+       "value": "NBC 27 Nov; Mile High Sports; USA TODAY 30 Nov",
        "style": "italic"
       }
      ],
@@ -2540,7 +2568,7 @@
        }
       ]
      },
-     "logic": "Projection 9.8, actual 10.3 as of 22:05Z. The lineup check found no gap; every game has kicked off, so nothing here can be changed this week. One week of results never overrides the projection — what would change the verdict is Week 13 news: an injury, a bye, or a quarterback change.",
+     "logic": "Projection 9.8, actual 10.3 on the bench. The owner's add closed WRONG on its own falsifier (Allgeier 16.6, Week 12). That grades the add, not the player: 8 targets is a starter's volume. Week 13: covers Wilson by projection; inside 2 of Metcalf is a coin flip.",
      "next": {
       "playerId": 4047650,
       "surname": "Metcalf"
@@ -2562,12 +2590,12 @@
     "normalEstimated": false,
     "pct": -21,
     "tag": "AVOID",
-    "reason": "PIT · vs DEN · final (Fri) · Mason Rudolph",
+    "reason": "3 catches for 12.6 in Rudolph's first start",
     "sheet": {
      "slotLine": "BENCH · WR",
      "opponent": "PIT vs DEN",
      "kickoff": "Fri 14:00",
-     "deck": "12.6 on the bench. A Week 13 cover for Wilson's bye.",
+     "deck": "12.6 on 4 targets. A Week 13 cover for Wilson's bye, against Waddle by projection.",
      "verdict": {
       "kind": "BENCH",
       "text": "BENCH"
@@ -2711,9 +2739,9 @@
       "touches": 4,
       "eff": 3.15,
       "share": 0.308,
-      "posAvgTouches": 7.3,
-      "posAvgEff": 1.85,
-      "posAvgShare": 0.299
+      "posAvgTouches": 8.0,
+      "posAvgEff": 1.89,
+      "posAvgShare": 0.301
      },
      "shareKey": "targets",
      "series": {
@@ -2742,22 +2770,22 @@
       },
       {
        "label": "ROLE",
-       "value": "4 targets and a TD in Week 12 (archive)",
+       "value": "4 targets, 3 catches, 12.6 in Week 12 (archive); 11% share in Week 11",
        "style": "plain"
       },
       {
        "label": "COMPETITION",
-       "value": "Pittman back; Rudolph spread 9 completions (carried)",
+       "value": "Germie Bernard 28%, Pat Freiermuth",
        "style": "plain"
       },
       {
        "label": "PASSER",
-       "value": "Mason Rudolph (Rodgers released 25 Nov, Yahoo)",
+       "value": "Mason Rudolph — first start after Rodgers left; Pittsburgh's offence made 13 points and 247 yards (USA TODAY 30 Nov)",
        "style": "plain"
       },
       {
        "label": "CHECKED",
-       "value": "Steelers coverage 29 Nov",
+       "value": "USA TODAY Week 12 takeaways; NBC 24 Nov (Rudolph named starter)",
        "style": "italic"
       }
      ],
@@ -2791,7 +2819,7 @@
        }
       ]
      },
-     "logic": "Projection 9.6, actual 12.6 as of 22:05Z. The lineup check found no gap; every game has kicked off, so nothing here can be changed this week. One week of results never overrides the projection — what would change the verdict is Week 13 news: an injury, a bye, or a quarterback change.",
+     "logic": "Projection 9.6, actual 12.6 on the bench. ROLE_DOWN: 11% then 4 targets — part of it is a new quarterback in a 13-point offence. Week 13: covers Wilson's bye if he projects 2+ over Waddle; inside 2 it is a coin flip with no thesis.",
      "next": {
       "playerId": 4038441,
       "surname": "Hill"
@@ -2813,12 +2841,12 @@
     "normalEstimated": true,
     "pct": 163,
     "tag": "ELITE",
-    "reason": "BAL · at HOU · final L 23-26 OT · Jacoby Brissett · BYE IN WEEK 13",
+    "reason": "TD in a second straight game; Ravens on bye in Week 13",
     "sheet": {
      "slotLine": "BENCH · RB",
      "opponent": "BAL @ HOU",
      "kickoff": "Sun 12:00",
-     "deck": "14.5 on the bench. Baltimore are on bye in Week 13, so he cannot help next week.",
+     "deck": "14.5 on the bench. Baltimore are on bye in Week 13 — he cannot cover Wilson.",
      "verdict": {
       "kind": "BENCH",
       "text": "BENCH"
@@ -2978,9 +3006,9 @@
       "touches": 11,
       "eff": 1.32,
       "share": 0.286,
-      "posAvgTouches": 19.6,
-      "posAvgEff": 0.92,
-      "posAvgShare": 0.762
+      "posAvgTouches": 21.1,
+      "posAvgEff": 0.9,
+      "posAvgShare": 0.736
      },
      "shareKey": "carries",
      "series": {
@@ -3004,27 +3032,27 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE — added by the owner at 16:33Z for Ayomanor",
+       "value": "ACTIVE",
        "style": "plain"
       },
       {
        "label": "ROLE",
-       "value": "8 carries, 3 targets, 14.5 (archive); the passing-down role behind Henry (FF Hound, carried)",
+       "value": "8 carries, 3 targets, 14.5 (archive); a TD in his second straight game, first time since 2019 (baltimoreravens.com 29 Nov)",
        "style": "plain"
       },
       {
        "label": "COMPETITION",
-       "value": "Derrick Henry, active, the lead back",
+       "value": "Derrick Henry 20 carries for 83 (baltimoreravens.com)",
        "style": "plain"
       },
       {
        "label": "PASSER",
-       "value": "Jacoby Brissett (FOX listed starter)",
+       "value": "Jacoby Brissett — 13 of 27, 251, 1 TD (baltimoreravens.com)",
        "style": "plain"
       },
       {
        "label": "CHECKED",
-       "value": "FOX BAL-HOU page; archive",
+       "value": "baltimoreravens.com recap 29 Nov",
        "style": "italic"
       }
      ],
@@ -3058,7 +3086,7 @@
        }
       ]
      },
-     "logic": "Projection 9.4, actual 14.5 as of 22:05Z. The lineup check found no gap; every game has kicked off, so nothing here can be changed this week. One week of results never overrides the projection — what would change the verdict is Week 13 news: an injury, a bye, or a quarterback change.",
+     "logic": "Projection 9.4, actual 14.5 on the bench. ROLE_UP is the passing-down change-up behind Henry, now scoring; the TDs are noise. QB_CHANGE: Brissett, priced. Week 13 is a bye.",
      "next": {
       "playerId": 4882093,
       "surname": "Tuten"
@@ -3080,12 +3108,12 @@
     "normalEstimated": false,
     "pct": -100,
     "tag": "AVOID",
-    "reason": "JAX · vs TEN · OUT (ankle) · Week 13 at CHI",
+    "reason": "Foot injury may cost multiple games; Rodriguez has the goal line",
     "sheet": {
      "slotLine": "BENCH · RB",
      "opponent": "JAX vs TEN",
      "kickoff": "Sun 12:00",
-     "deck": "0.0 on the bench, where he belonged after the owner's swap. Week 13 practice reports decide whether he returns.",
+     "deck": "0.0 on the bench. Expect him to miss Week 13 too until a practice report says otherwise.",
      "verdict": {
       "kind": "BENCH",
       "text": "BENCH"
@@ -3248,7 +3276,7 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "OUT — ruled out Friday (FOX); 'hopefully' back for Week 13 vs Chicago (NBC 27 Nov, carried)",
+       "value": "OUT — foot injury that 'might cost him multiple games' (Heavy 29 Nov); Coen had said 'probably won't be able to do a ton' in practice (Yahoo 25 Nov)",
        "style": "plain"
       },
       {
@@ -3258,7 +3286,7 @@
       },
       {
        "label": "COMPETITION",
-       "value": "Rodriguez scored three 1-yard TDs in his place (NerdSports 29 Nov)",
+       "value": "Chris Rodriguez Jr. scored three 1-yard TDs on 12 carries in his place (NBC 29 Nov)",
        "style": "plain"
       },
       {
@@ -3267,8 +3295,13 @@
        "style": "plain"
       },
       {
+       "label": "VS PROJECTION",
+       "value": "Priced. ESPN zeroed him Saturday; the 'multiple games' report is Sunday's.",
+       "style": "priced"
+      },
+      {
        "label": "CHECKED",
-       "value": "NerdSports JAX-TEN recap 29 Nov; FOX JAX-TEN injury table; no new Tuten report today",
+       "value": "Heavy 29 Nov; Yahoo 25 Nov; NBC 29 Nov",
        "style": "italic"
       }
      ],
@@ -3302,15 +3335,15 @@
        }
       ]
      },
-     "logic": "Projection 0, actual 0 as of 22:05Z. The lineup check found no gap; every game has kicked off, so nothing here can be changed this week. One week of results never overrides the projection — what would change the verdict is Week 13 news: an injury, a bye, or a quarterback change.",
+     "logic": "Projection 0, out. OWN_OUT answered: the swap was made before the lock. 'Might cost multiple games' (Heavy) makes Week 13 doubtful. What would change it: full practice by Thursday.",
      "next": null
     }
    }
   ]
  },
  "wire": {
-  "headline": "Nothing worth adding",
-  "deck": "Twenty screened, none starts here. Meyers is the one to watch for Wilson's bye; Fields' 140 yards came on four catches.",
+  "headline": "Nothing worth claiming",
+  "deck": "Nineteen screened, none starts here. Meyers is the watch; Antonio Williams has a knee MRI today.",
   "candidates": [],
   "market": {
    "kicker": {
@@ -3390,11 +3423,11 @@
     "brian robinson jr.",
     "brock purdy",
     "carson beck",
-    "christian watson",
     "colston loveland",
     "davante adams",
     "davis allen",
     "de'von achane",
+    "deshaun watson",
     "drake maye",
     "erick all",
     "jahan dotson",
@@ -3409,7 +3442,6 @@
     "jeremiyah love",
     "jordan addison",
     "jordan watkins",
-    "josh jacobs",
     "joshua palmer",
     "justin herbert",
     "juwan johnson",
@@ -3441,6 +3473,24 @@
    "exposure": [],
    "rows": [
     {
+     "playerId": 4373626,
+     "name": "Tyler Allgeier",
+     "pos": "RB",
+     "team": "ARI",
+     "touches": [
+      6,
+      7,
+      22
+     ],
+     "share": 0.7241379310344828,
+     "shareBefore": 0.5,
+     "flags": [],
+     "verdict": "PASS",
+     "reason": "Tyler Allgeier: 21 carries for 16.6, but Bam Knight left at halftime with a back injury (ESPN Commanders-Cardinals recap 29 Nov) — vacated work, not a role. Your 15 Nov drop.",
+     "falsifiedIf": "Knight ruled out for Week 13 vs Philadelphia and Allgeier 60%+ of Arizona's carries again.",
+     "drop": null
+    },
+    {
      "playerId": 2576336,
      "name": "Ameer Abdullah",
      "pos": "RB",
@@ -3456,26 +3506,8 @@
       "INHERITS 35% (Bhayshul Tuten)"
      ],
      "verdict": "PASS",
-     "reason": "Ameer Abdullah: 8 carries for 43, Jacksonville's leading rusher, while Rodriguez took all three 1-yard TDs (NerdSports 29 Nov). The share is Tuten's, 'hopefully' back in Week 13 (NBC 27 Nov).",
-     "falsifiedIf": "Tuten misses Week 13 and Abdullah draws 12+ touches.",
-     "drop": null
-    },
-    {
-     "playerId": 4373626,
-     "name": "Tyler Allgeier",
-     "pos": "RB",
-     "team": "ARI",
-     "touches": [
-      6,
-      7,
-      8
-     ],
-     "share": 0.8888888888888888,
-     "shareBefore": 0.5,
-     "flags": [],
-     "verdict": "PASS",
-     "reason": "Tyler Allgeier: Arizona's game was live at 22:05Z; his 89% share is a partial game. Carried: a committee with Bam Knight behind a backup QB (FantasyPros 24 Nov).",
-     "falsifiedIf": "Allgeier 60%+ of Arizona's carries in a finished Week 12 and again in Week 13.",
+     "reason": "Ameer Abdullah: 8 carries for 43 while Rodriguez took all three goal-line TDs (NBC 29 Nov). Tuten's foot may cost multiple games (Heavy 29 Nov), but the scoring role is Rodriguez's.",
+     "falsifiedIf": "Tuten out for Week 13 and Abdullah 12+ touches at Chicago.",
      "drop": null
     },
     {
@@ -3492,7 +3524,7 @@
      "shareBefore": 0.19047619047619047,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Will Shipley: 11 touches for 4.6 with Barkley's status after his Thanksgiving stinger unknown; no 2026 reporting on Barkley's Week 13 was found. Volume without production.",
+     "reason": "Will Shipley: carried from Sunday — 11 touches for 4.6; no Barkley update found this run either. Volume without production.",
      "falsifiedIf": "Barkley ruled out for Week 13 and Shipley 15+ touches.",
      "drop": null
     },
@@ -3510,8 +3542,8 @@
      "shareBefore": 0.625,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Kaleb Johnson: started as Green Bay's early-down back with Jacobs inactive, but did not pass Lloyd in rushing yards until the final snap (PFF). Jacobs 'could return next week' (PFF).",
-     "falsifiedIf": "Jacobs ruled out for Week 13 and Johnson 15+ touches.",
+     "reason": "Kaleb Johnson: the fill-in while Jacobs was out; Jacobs is expected to play Week 13 vs the Saints (Rapoport via NBC 29 Nov).",
+     "falsifiedIf": "Jacobs inactive in Week 13 and Johnson 15+ touches.",
      "drop": null
     },
     {
@@ -3528,8 +3560,8 @@
      "shareBefore": 0.05964912280701754,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Devin Singletary: 9 touches for 2.9. No 2026 reporting on the Giants' backfield was found (the one result was a 2025 review, discarded). A spike with no cause is a pass.",
-     "falsifiedIf": "Singletary 12+ touches again in Week 13.",
+     "reason": "Devin Singletary: carried from Sunday — 9 touches for 2.9, no 2026 role reporting found. A spike with no cause is a pass.",
+     "falsifiedIf": "Singletary 12+ touches again in Week 13 vs San Francisco.",
      "drop": null
     },
     {
@@ -3548,26 +3580,26 @@
       "INHERITS 20% (Parker Washington)"
      ],
      "verdict": "WATCH",
-     "reason": "Jakobi Meyers: 8 targets, 6 for 60, Jacksonville's leading receiver with Parker Washington (shoulder) out (NerdSports 29 Nov; FOX). A Wilson-bye option only if he projects clear of Waddle and Metcalf.",
-     "falsifiedIf": "Washington back for Week 13, which takes the targets.",
+     "reason": "Jakobi Meyers: 8 targets, Jacksonville's top receiver with Parker Washington out; Washington's practice injury is 'of unknown intensity' (Heavy 29 Nov, citing ESPN) and Brenton Strange has a concussion (ESPN). Your Wilson-bye covers are already rostered.",
+     "falsifiedIf": "Washington back at full practice this week, which returns the targets to him.",
      "drop": null
     },
     {
-     "playerId": 2977187,
-     "name": "Cooper Kupp",
+     "playerId": 4682648,
+     "name": "Malachi Fields",
      "pos": "WR",
-     "team": "SEA",
+     "team": "NYG",
      "touches": [
-      1,
-      null,
-      3
+      4,
+      5,
+      8
      ],
-     "share": 0.5,
-     "shareBefore": 0.058823529411764705,
+     "share": 0.42105263157894735,
+     "shareBefore": 0.1402737047898338,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Cooper Kupp: Seattle were playing at 22:05Z; 3 touches is a partial game. No role reporting retrieved this run.",
-     "falsifiedIf": "Kupp 7+ targets in a finished game.",
+     "reason": "Malachi Fields: carried — 4 for 140, one a 46-yarder (Yahoo 29 Nov). Efficiency, not volume.",
+     "falsifiedIf": "Fields 8+ targets again in Week 13.",
      "drop": null
     },
     {
@@ -3586,26 +3618,8 @@
       "INHERITS 15% (Parker Washington)"
      ],
      "verdict": "PASS",
-     "reason": "Josh Cameron: 6 targets for 10.8 behind Meyers' 8 (archive). The only role reporting found is from 11 October, too old to use.",
-     "falsifiedIf": "Washington out for Week 13 and Cameron 8+ targets again.",
-     "drop": null
-    },
-    {
-     "playerId": 4682648,
-     "name": "Malachi Fields",
-     "pos": "WR",
-     "team": "NYG",
-     "touches": [
-      4,
-      5,
-      8
-     ],
-     "share": 0.42105263157894735,
-     "shareBefore": 0.1402737047898338,
-     "flags": [],
-     "verdict": "PASS",
-     "reason": "Malachi Fields: 4 for 140 and a TD, one of them a 46-yarder (Yahoo 29 Nov) — efficiency, not volume. Nabers still drew 6 targets.",
-     "falsifiedIf": "Fields 8+ targets again in Week 13.",
+     "reason": "Josh Cameron: 6 targets behind Meyers' 8 (archive); no current role reporting found.",
+     "falsifiedIf": "Washington out for Week 13 and Cameron 8+ targets.",
      "drop": null
     },
     {
@@ -3622,26 +3636,46 @@
      "shareBefore": 0.21142857142857144,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Chimere Dike: 9 touches; Carnell Tate's 8 for 141 is Tennessee's lead role (NerdSports 29 Nov).",
+     "reason": "Chimere Dike: carried — Carnell Tate's 8 for 141 is Tennessee's lead role (NerdSports 29 Nov).",
      "falsifiedIf": "Tate ruled out and Dike 8+ targets.",
      "drop": null
     },
     {
-     "playerId": 3046439,
-     "name": "Hunter Henry",
-     "pos": "TE",
-     "team": "NE",
+     "playerId": 4241463,
+     "name": "Jerry Jeudy",
+     "pos": "WR",
+     "team": "CLE",
      "touches": [
-      3,
+      4,
       null,
-      3
+      8
      ],
-     "share": 0.3333333333333333,
-     "shareBefore": 0.12,
+     "share": 0.26666666666666666,
+     "shareBefore": 0.11764705882352941,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Hunter Henry: New England were playing at 22:05Z with DeVito at QB (boston.com live). Neither roster needs a tight end over Likely.",
-     "falsifiedIf": "Likely ruled out and Henry 6+ targets in a finished game.",
+     "reason": "Jerry Jeudy (new): a 4-yard TD from Deshaun Watson before half (DAZN), but Watson was carted off with a knee injury the Browns fear is a torn ACL (PFT/NBC); Shedeur Sanders came in. A quarterback downgrade, not a role gain.",
+     "falsifiedIf": "Jeudy 8+ targets from Sanders in Week 13 vs Cincinnati.",
+     "drop": null
+    },
+    {
+     "playerId": 4429086,
+     "name": "Michael Mayer",
+     "pos": "TE",
+     "team": "LV",
+     "touches": [
+      4,
+      4,
+      5
+     ],
+     "share": 0.4166666666666667,
+     "shareBefore": 0.16782407407407407,
+     "flags": [
+      "EFFICIENCY-DRIVEN"
+     ],
+     "verdict": "PASS",
+     "reason": "Michael Mayer (new): a 22-yard TD from Mendoza on 5 touches (DAZN) — EFFICIENCY-DRIVEN, and Las Vegas are on bye in Week 13 (CBS). Chem has no seat for a second tight end.",
+     "falsifiedIf": "Mayer 6+ targets in Week 14.",
      "drop": null
     },
     {
@@ -3658,8 +3692,8 @@
      "shareBefore": 0.16666666666666669,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Greg Dulcich: 8 touches, 17.8 points (screen). No 2026 reporting on today's role was found; McCord threw 40 times (Jets recap).",
-     "falsifiedIf": "Dulcich 7+ targets again in Week 13.",
+     "reason": "Greg Dulcich: carried — 8 touches, 17.8; McCord threw 40 times (Jets recap). No role reporting.",
+     "falsifiedIf": "Dulcich 7+ targets again at Denver.",
      "drop": null
     },
     {
@@ -3676,46 +3710,64 @@
      "shareBefore": 0.16129032258064516,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Kyle Pitts Sr.: 5 touches for 4.9; Penix threw 21 passes with three interceptions (NerdSports 29 Nov), and Atlanta released Tua on Saturday (Yahoo).",
-     "falsifiedIf": "Pitts 7+ targets in Week 13.",
+     "reason": "Kyle Pitts Sr.: carried — 5 touches, Penix threw three interceptions (ESPN takeaways).",
+     "falsifiedIf": "Pitts 7+ targets in Week 13 vs Detroit.",
      "drop": null
     },
     {
-     "playerId": 4242557,
-     "name": "Colby Parkinson",
+     "playerId": 4576297,
+     "name": "AJ Barner",
      "pos": "TE",
-     "team": "LAR",
+     "team": "SEA",
      "touches": [
-      2,
+      3,
       null,
-      2
+      6
      ],
-     "share": 0.1111111111111111,
-     "shareBefore": 0.08695652173913043,
-     "flags": [
-      "INHERITS 17% (Tyler Higbee)"
-     ],
-     "verdict": "PASS",
-     "reason": "Colby Parkinson: inherits Higbee's share after Higbee was ruled out with a chest injury (PFF), but 2 touches. Neither roster carries a second tight end it needs.",
-     "falsifiedIf": "Higbee out for Week 13 and Parkinson 6+ targets.",
-     "drop": null
-    },
-    {
-     "playerId": 4430539,
-     "name": "Brenton Strange",
-     "pos": "TE",
-     "team": "JAX",
-     "touches": [
-      3,
-      3,
-      5
-     ],
-     "share": 0.19230769230769232,
-     "shareBefore": 0.09304511278195488,
+     "share": 0.25,
+     "shareBefore": 0.17647058823529413,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Brenton Strange: 5 touches for 10.8 (screen). Chem has no seat for a second tight end (STRATEGY §8).",
-     "falsifiedIf": "Likely ruled out for a week.",
+     "reason": "AJ Barner (new): 6 targets, 4 catches (CBS/RotoWire) while Darnold was sacked nine times (USA TODAY). No second-TE seat in Chem.",
+     "falsifiedIf": "Likely ruled out and Barner 6+ targets again vs Dallas.",
+     "drop": null
+    },
+    {
+     "playerId": 3046439,
+     "name": "Hunter Henry",
+     "pos": "TE",
+     "team": "NE",
+     "touches": [
+      3,
+      null,
+      5
+     ],
+     "share": 0.25,
+     "shareBefore": 0.12,
+     "flags": [],
+     "verdict": "PASS",
+     "reason": "Hunter Henry: New England won 35-10 behind Stevenson's four TDs (USA TODAY); a tight end with no seat here.",
+     "falsifiedIf": "Likely ruled out and Henry 6+ targets in Week 13.",
+     "drop": null
+    },
+    {
+     "playerId": 4241464,
+     "name": "Mac Jones",
+     "pos": "QB",
+     "team": "SF",
+     "touches": [
+      null,
+      null,
+      41
+     ],
+     "share": null,
+     "shareBefore": null,
+     "flags": [
+      "NEW STARTER"
+     ],
+     "verdict": "PASS",
+     "reason": "Mac Jones (new): 18 of 35, 235, 2 TD, 1 INT for Purdy (ankle), who is 'not guaranteed' for Week 13 (Schefter via NBC 30 Nov). One-QB league with Allen.",
+     "falsifiedIf": "Allen ruled out.",
      "drop": null
     },
     {
@@ -3732,8 +3784,8 @@
      "shareBefore": null,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Anthony Richardson Sr.: first start, ran for 53 and a TD (Yahoo 29 Nov). One-QB leagues with Allen and Daniels; Indianapolis on bye in Week 13.",
-     "falsifiedIf": "Allen or Daniels ruled out.",
+     "reason": "Anthony Richardson Sr.: first start after the Colts waived Daniel Jones (ESPN); Indianapolis on bye in Week 13.",
+     "falsifiedIf": "Allen ruled out.",
      "drop": null
     },
     {
@@ -3750,26 +3802,8 @@
      "shareBefore": null,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Cam Ward: 27 of 36 for 253 and a rushing TD (NerdSports 29 Nov). A one-QB league with Allen and Daniels.",
-     "falsifiedIf": "Allen or Daniels ruled out.",
-     "drop": null
-    },
-    {
-     "playerId": 4433971,
-     "name": "Kyle McCord",
-     "pos": "QB",
-     "team": "MIA",
-     "touches": [
-      34,
-      35,
-      41
-     ],
-     "share": null,
-     "shareBefore": null,
-     "flags": [],
-     "verdict": "PASS",
-     "reason": "Kyle McCord: 27 of 40, 218, 1 TD, 2 INT (Jets recap). A backup with no seat here.",
-     "falsifiedIf": "Allen or Daniels ruled out.",
+     "reason": "Cam Ward: carried — 27 of 36, 253 (NerdSports). One-QB league.",
+     "falsifiedIf": "Allen ruled out.",
      "drop": null
     },
     {
@@ -3788,8 +3822,8 @@
       "NEW STARTER"
      ],
      "verdict": "PASS",
-     "reason": "Mason Rudolph: Pittsburgh's starter since Rodgers was released on 25 Nov (Yahoo). No QB seat open.",
-     "falsifiedIf": "Allen or Daniels ruled out.",
+     "reason": "Mason Rudolph: Pittsburgh's starter since 24 Nov (NBC); 'avoids mistakes' in Friday's win (CBS). No QB seat open.",
+     "falsifiedIf": "Allen ruled out.",
      "drop": null
     }
    ]
@@ -3798,39 +3832,39 @@
  "notes": {
   "cannotSee": [
    {
-    "label": "Late games",
-    "body": "Diggs, the Chargers D/ST and Allgeier's game were live at 22:05Z. Their numbers here are partial."
-   },
-   {
-    "label": "Gordon's knee",
-    "body": "He returned after one play (NBC); no imaging report exists yet. Monday's news decides whether Week 13 needs a contingency."
+    "label": "Playoff format",
+    "body": "The league file has regularSeasonWeeks 14 but no playoff-team count. At 4-8 with two games left, it cannot say whether AVIATO is mathematically alive."
    },
    {
     "label": "Week 13 projections",
-    "body": "The league file is still on Week 12, so no Week 13 projection, opponent or kicker/D/ST comparison exists yet. The bye card names who covers, not who projects higher."
+    "body": "The file is still on Week 12: no Week 13 projection, so the bye cover, the D/ST and the kicker comparisons wait for Tuesday's run — the last before claims."
    },
    {
-    "label": "Tuten",
-    "body": "'Hopefully' back for Week 13 at Chicago (NBC 27 Nov, carried). No new report today."
+    "label": "Gordon's knee",
+    "body": "Returned the next series (Yahoo 30 Nov). No imaging; Hafley's Monday press conference had not happened at the snapshot."
+   },
+   {
+    "label": "Monday MRIs",
+    "body": "Antonio Williams' knee (Diggs' role) and Shough's throwing shoulder (Etienne's offence) are both evaluated today; neither result was out."
    },
    {
     "label": "Kicker and D/ST",
-    "body": "Fairbairn 15 against Zvada 10 (free agent): hold. Chargers 3 live against the Steelers' 27. Week 13 streaming waits for projections."
+    "body": "Week 12: Fairbairn 15 vs Zvada 10 (free) — hold. Chargers 0 vs Steelers 27 (on waivers). Week 13 comparison needs projections."
    },
    {
     "label": "Waivers",
-    "body": "Claims clear Wed 2 Dec 08:00 UTC — 02:00 CDMX Wednesday — per the league file's clearsAt. Rivals' claims are invisible."
+    "body": "Claims clear Wed 2 Dec 08:00 UTC — 02:00 CDMX — per clearsAt. Rivals' claims are invisible."
    },
    {
     "label": "Trades",
-    "body": "None proposed. The deadline is 2 Dec; at 4-7 and five games back of first, no two-way offer was found."
+    "body": "None proposed. The deadline is 2 Dec (STRATEGY §7); no two-way offer was researched at 4-8."
    },
    {
     "label": "Matchup grades",
-    "body": "No defence was researched this run; every row is flagged not researched."
+    "body": "No defence was researched; every row is flagged not researched."
    }
   ],
   "lastWeek": "Week 11 left 5.8 points on the bench. The lineup scored 71.2 against 77.0 available — from the archive, not articles.",
-  "sources": "Built from 34 searches and 21 page reads this run · ESPN league file 22:05Z · week archive 22:05Z · NBC/Rotoworld · CBS/RotoWire · Yahoo · PFF · NerdSports · newyorkjets.com · chicagobears.com · FOX Sports game pages (pre-game injury tables) · ChiCitySports"
+  "sources": "Built from 35 searches and 21 page reads this run · ESPN league file 12:50Z · week archive 12:05Z · NBC/Rotoworld · ESPN · Yahoo · Heavy · Yardbarker · ClutchPoints · DAZN · baltimoreravens.com · USA TODAY · CBS Sports schedule"
  }
 }
