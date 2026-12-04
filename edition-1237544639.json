@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "edition": {
-  "id": "1237544639-w13-20261204T1315Z",
+  "id": "1237544639-w13-20261204T2221Z",
   "leagueId": "1237544639",
   "leagueName": "Chem",
   "teamName": "AVIATO",
@@ -9,9 +9,9 @@
   "week": 13,
   "record": "4–8",
   "dateline": "FRIDAY, DECEMBER 4, 2026",
-  "time": "07:15",
+  "time": "16:21",
   "state": "BEFORE INACTIVES",
-  "generatedAt": "2026-12-04T13:15:35Z",
+  "generatedAt": "2026-12-04T22:21:16Z",
   "dryRun": false
  },
  "chart": {
@@ -22,22 +22,22 @@
  "front": {
   "lead": {
    "kicker": "MIDWEEK",
-   "headline": "Warren and Etienne still wait on Friday's report; Gordon is cleared",
-   "deck": "Both backs missed Thursday for personal reasons. Gordon practised in full, so Waddle backs up two starters, not three.",
-   "byline": "Fantasy Brief · Friday 07:00 CDMX",
+   "headline": "Warren and Etienne are cleared; the lineup is set",
+   "deck": "Both backs practised in full on Friday with no status. No contingency is left, and nothing on the wire would start.",
+   "byline": "Fantasy Brief · Friday 16:00 CDMX",
    "dateline": "MEXICO CITY, Fri 4 Dec —",
-   "body": "Bad news first: Jaylen Warren and Travis Etienne both missed Thursday's practice for personal reasons, and their Friday status lands this afternoon, after this brief. Reporters expect both to play. Justin Jefferson also sat Thursday, listed as a rest day, not an injury — yesterday's brief missed that. The good news: Ollie Gordon practised in full and ESPN dropped his questionable tag, so the only open calls are Etienne at 10:30 Sunday and a Warren ruling before Waddle locks at 15:05. Your lineup as set is the projection lineup. Nothing worth claiming.",
+   "body": "No bad news on your own roster this afternoon, and that is the news: Jaylen Warren practised in full on Friday with no game status (Steelers Depot), and Travis Etienne returned in full with no status (Packers.com), so both of this morning's fallbacks are closed. Bhayshul Tuten is ruled out, as expected, and was benched on Wednesday. Washington ruled out Antonio Williams and Luke McCaffrey, which leaves Stefon Diggs the receiver in Tennessee; Malik Nabers is questionable after missing every practice, which is already in Isaiah Likely's higher projection. Your lineup as set is the projection lineup. Nothing worth claiming.",
    "players": [
     {
      "playerId": 4569987,
      "name": "Jaylen Warren",
-     "caption": "RB · Pittsburgh. DNP Thursday, personal.",
+     "caption": "RB · Pittsburgh. Full practice Friday. No status.",
      "logo": "pit"
     },
     {
      "playerId": 4239996,
      "name": "Travis Etienne Jr.",
-     "caption": "RB · New Orleans. DNP Thursday, personal.",
+     "caption": "RB · New Orleans. Back in full Friday. No status.",
      "logo": "no"
     }
    ]
@@ -46,12 +46,12 @@
    "me": {
     "name": "AVIATO",
     "live": 0,
-    "proj": 121.6
+    "proj": 122.3
    },
    "them": {
     "name": "Aye-Aye",
     "live": 0,
-    "proj": 101.1
+    "proj": 101.7
    },
    "winProb": 0.6,
    "slots": [
@@ -85,7 +85,7 @@
      "theirs": {
       "id": 3117251,
       "name": "McCaffrey",
-      "value": 19.4,
+      "value": 20.1,
       "final": false
      }
     },
@@ -129,8 +129,8 @@
       "id": 2976212,
       "name": "Diggs",
       "pos": "WR",
-      "proj": 13.8,
-      "value": 13.8,
+      "proj": 13.6,
+      "value": 13.6,
       "final": false
      },
      "theirs": {
@@ -146,8 +146,8 @@
       "id": 4361050,
       "name": "Likely",
       "pos": "TE",
-      "proj": 10.7,
-      "value": 10.7,
+      "proj": 11.6,
+      "value": 11.6,
       "final": false
      },
      "theirs": {
@@ -252,95 +252,16 @@
   }
  },
  "doFirst": {
-  "headline": "Lineup is set; two fallbacks, one cover",
-  "deck": "Nothing to do this morning. Sunday is a checklist: Etienne at 10:30, Warren before 15:05.",
-  "cards": [
-   {
-    "id": "w13-etienne-inactive",
-    "headline": "If Etienne is out, Gordon to RB, Waddle to FLEX",
-    "reason": "DNP Thursday, personal; expected to play (ESPN's Terrell). Gordon is cleared, so moving him is safe.",
-    "rows": [
-     {
-      "label": "FALLBACK",
-      "value": "Jaylen Waddle — 9.4"
-     },
-     {
-      "label": "IF ACTIVE",
-      "value": "Etienne 13.1 starts"
-     },
-     {
-      "label": "CHECK",
-      "value": "Friday's report, then inactives at 10:30 CDMX"
-     }
-    ],
-    "playerId": 4239996,
-    "urgency": "today",
-    "due": "2026-12-06T10:30:00-06:00",
-    "tag": "TODAY · 10:30 · INACTIVES",
-    "short": "TODAY 10:30",
-    "primary": {
-     "label": "START WADDLE",
-     "action": {
-      "type": "swap",
-      "start": 4372016,
-      "bench": 4239996
-     }
-    },
-    "secondary": {
-     "label": "ETIENNE'S CARD",
-     "action": {
-      "type": "sheet",
-      "playerId": 4239996
-     }
-    }
-   },
-   {
-    "id": "w13-warren-ruled-out",
-    "headline": "If Warren is ruled out, move before 15:05",
-    "reason": "DNP Thursday, personal; little concern per FantasyPros. His 17:50 inactives come after every cover locks.",
-    "rows": [
-     {
-      "label": "FALLBACK",
-      "value": "Jaylen Waddle — 9.4, with Gordon to RB"
-     },
-     {
-      "label": "IF ACTIVE",
-      "value": "Warren 14 starts"
-     },
-     {
-      "label": "DECIDE BY",
-      "value": "Sun 15:05 CDMX — Waddle's kickoff"
-     }
-    ],
-    "playerId": 4569987,
-    "urgency": "today",
-    "due": "2026-12-06T17:50:00-06:00",
-    "tag": "TODAY · 17:50 · INACTIVES",
-    "short": "TODAY 17:50",
-    "primary": {
-     "label": "START WADDLE",
-     "action": {
-      "type": "swap",
-      "start": 4372016,
-      "bench": 4569987
-     }
-    },
-    "secondary": {
-     "label": "WARREN'S CARD",
-     "action": {
-      "type": "sheet",
-      "playerId": 4569987
-     }
-    }
-   }
-  ],
-  "note": "Etienne inactive at 10:30: Gordon to RB, Waddle to FLEX. Warren ruled out before 15:05: Gordon to RB, Waddle to FLEX. If both: Vaki for Etienne, Waddle for Warren. No claim.",
-  "empty": null
+  "headline": "Nothing to do",
+  "deck": "Friday cleared both open calls; the lineup is the projection lineup.",
+  "cards": [],
+  "note": "No swap, no claim, no contingency. Waddle is unlocked until 15:05 Sunday if something new breaks.",
+  "empty": "Nothing left to decide before Sunday: Warren and Etienne both practised in full on Friday."
  },
  "roster": {
-  "deck": "The lineup as set is the projection lineup. Etienne and Warren are conditional; Waddle is the one Sunday cover.",
-  "asSet": 121.7,
-  "best": 121.7,
+  "deck": "The lineup as set is the projection lineup, and nobody in it carries a designation.",
+  "asSet": 122.4,
+  "best": 122.4,
   "lines": [
    {
     "playerId": 3918298,
@@ -563,7 +484,7 @@
        }
       ]
      },
-     "logic": "20.6 projected, QB3; no quarterback on the roster to challenge him. Cook's illness is not priced and would tilt work to Allen, not away. Would change: Allen on the injury report.",
+     "logic": "20.6 projected, QB3; no quarterback on the roster to challenge him. Cook full Friday. Would change: an inactive Sunday.",
      "next": {
       "playerId": 4569987,
       "surname": "Warren"
@@ -585,15 +506,15 @@
     "normalEstimated": false,
     "pct": -9,
     "tag": "TOUGH",
-    "reason": "DNP Thu (personal, not injury); expected to play Houston",
+    "reason": "Full Fri after a personal DNP Thu; 65% of the backfield",
     "sheet": {
      "slotLine": "STARTING · RB",
      "opponent": "PIT vs HOU",
      "kickoff": "Sun 19:20",
-     "deck": "Start. DNP Thursday for a personal reason; decide before 15:05 if he is ruled out.",
+     "deck": "Start. Full practice Friday, no status.",
      "verdict": {
-      "kind": "IF_ACTIVE",
-      "text": "START IF ACTIVE — ELSE JAYLEN WADDLE AT 17:50"
+      "kind": "START",
+      "text": "START"
      },
      "flags": [
       "QB_CHANGE"
@@ -769,7 +690,7 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE, but DID NOT PRACTISE Thursday for a personal reason, not an injury (ESPN's Brooke Pryor via CBS/RotoWire 20:38Z 3 Dec; Steelers Depot 3 Dec). Nothing reported suggests he misses Sunday; Friday's report decides",
+       "value": "ACTIVE — full practice Friday, no game status (Steelers Depot 20:04Z 4 Dec; USA Today 21:31Z)",
        "style": "plain"
       },
       {
@@ -789,12 +710,12 @@
       },
       {
        "label": "VS PROJECTION",
-       "value": "Not priced. 14.0 at 22:06Z, after the 20:38Z report. Believe the projection unless Friday rules him out: a personal absence is not an injury.",
+       "value": "Priced. 14.0 throughout; the absence was personal and is over.",
        "style": "priced"
       },
       {
        "label": "CHECKED",
-       "value": "Steelers Thursday report (Steelers Depot); FantasyPros 20:46Z 3 Dec",
+       "value": "Steelers Friday report (Steelers Depot 20:04Z 4 Dec)",
        "style": "italic"
       }
      ],
@@ -812,7 +733,7 @@
        }
       ]
      },
-     "logic": "14 projected, 0.4 above Gordon and the projection's RB1 here. Inside no coin flip. The news is not priced and is not an injury. Would change: Friday or Saturday listing him OUT — then Gordon to RB, Waddle to FLEX before 15:05.",
+     "logic": "14.0 projected, 0.4 above Gordon: the projection lineup starts him. The personal absence is closed by a full Friday. Would change: a Sunday-night inactive, which no bench player could cover after 15:05.",
      "next": {
       "playerId": 4239996,
       "surname": "Etienne"
@@ -834,15 +755,15 @@
     "normalEstimated": false,
     "pct": 7,
     "tag": "NEUTRAL",
-    "reason": "DNP Thu (personal); Rattler at QB; GB allow 2nd-most to RBs",
+    "reason": "Full Fri after a personal DNP Thu; Green Bay 2nd-most PPR to RB",
     "sheet": {
      "slotLine": "STARTING · RB",
      "opponent": "NO vs GB",
      "kickoff": "Sun 12:00",
-     "deck": "Start if active. DNP Thursday for a personal reason.",
+     "deck": "Start. Back in full Friday, no status.",
      "verdict": {
-      "kind": "IF_ACTIVE",
-      "text": "START IF ACTIVE — ELSE JAYLEN WADDLE AT 10:30"
+      "kind": "START",
+      "text": "START"
      },
      "flags": [
       "PASSER_OUT"
@@ -963,7 +884,7 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE, but DID NOT PRACTISE Thursday — 'Personal (NIR)' on the Saints' report (Packers.com 3 Dec); ESPN's Katherine Terrell says it is not injury-related and he is expected to play (CBS/RotoWire 22:05Z 3 Dec)",
+       "value": "ACTIVE — full practice Friday, no game status (Packers.com 4 Dec; Rotowire 11:13 4 Dec)",
        "style": "plain"
       },
       {
@@ -978,17 +899,17 @@
       },
       {
        "label": "PASSER",
-       "value": "Spencer Rattler; Shough out indefinitely (separated shoulder, Fox11 1 Dec)",
+       "value": "Spencer Rattler; Shough ruled OUT (Packers.com 4 Dec)",
        "style": "plain"
       },
       {
        "label": "VS PROJECTION",
-       "value": "Not priced. 13.1 at 22:06Z, after the 22:05Z report. Believe the projection: Terrell says he is expected to play.",
+       "value": "Priced. 13.1 all week; the absence was personal and is over.",
        "style": "priced"
       },
       {
        "label": "CHECKED",
-       "value": "Packers.com Thursday report; Fox11 1 Dec",
+       "value": "Packers.com final report 4 Dec; Rotowire 4 Dec",
        "style": "italic"
       }
      ],
@@ -1006,7 +927,7 @@
        }
       ]
      },
-     "logic": "13.1 projected, 0.5 under Gordon — a coin flip on order, none on the start. Would change: inactive at 10:30, then Gordon to RB and Waddle (9.4) to FLEX.",
+     "logic": "13.1 projected, 0.5 under Gordon — a coin flip on slot order, none on the start. Expected to remain the lead back (Rotowire). Would change: an inactive at 10:30, with Waddle the cover.",
      "next": {
       "playerId": 4262921,
       "surname": "Jefferson"
@@ -1212,7 +1133,7 @@
       },
       {
        "label": "COMPETITION",
-       "value": "Jordan Addison (thumb) limited Wednesday and Thursday (Yahoo 23:15Z 3 Dec); if he plays he takes targets back from Jefferson",
+       "value": "Addison (thumb) questionable after three missed games (Yahoo 19:23Z 4 Dec)",
        "style": "plain"
       },
       {
@@ -1227,7 +1148,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Vikings Thursday report (Yahoo 23:15Z 3 Dec)",
+       "value": "Vikings final report (Yahoo 4 Dec)",
        "style": "italic"
       }
      ],
@@ -1245,7 +1166,7 @@
        }
       ]
      },
-     "logic": "18.4 projected, WR5. No challenger. Thursday's DNP was rest, not injury. Would change: an injury designation Friday.",
+     "logic": "18.4 projected, WR5. No challenger. Addison's return would trim the share, not the start. Would change: an inactive Sunday.",
      "next": {
       "playerId": 2976212,
       "surname": "Diggs"
@@ -1262,17 +1183,17 @@
     "slotLine": "WR · WSH",
     "starting": true,
     "questionable": false,
-    "proj": 13.8,
+    "proj": 13.6,
     "normal": 11.9,
     "normalEstimated": false,
-    "pct": 16,
+    "pct": 14,
     "tag": "FAVORABLE",
-    "reason": "Full Thu; A. Williams post-surgery; TEN allow most PPR to WRs",
+    "reason": "Two Washington receivers out; Tennessee allow the most PPR to WR",
     "sheet": {
      "slotLine": "STARTING · WR",
      "opponent": "WSH @ TEN",
      "kickoff": "Sun 12:00",
-     "deck": "Start. Full Thursday; Antonio Williams out.",
+     "deck": "Start. Antonio Williams and Luke McCaffrey are out.",
      "verdict": {
       "kind": "START",
       "text": "START"
@@ -1283,7 +1204,7 @@
      ],
      "figures": {
       "experts": "WR15 (14–16)",
-      "projMove": "12.7 → 13.8",
+      "projMove": "12.7 → 13.6",
       "matchup": "GREAT · 1st-most PPR pts to WR (StatPro)"
      },
      "range": {
@@ -1406,7 +1327,7 @@
      ],
      "current": {
       "week": 13,
-      "proj": 13.8
+      "proj": 13.6
      },
      "shareKey": "targets",
      "series": {
@@ -1440,7 +1361,7 @@
       },
       {
        "label": "COMPETITION",
-       "value": "Antonio Williams DNP Thursday after Tuesday's meniscus surgery and expected to miss Tennessee (Yahoo 21:27Z 3 Dec): about 4 targets a week vacated. On the screen's exposure list, so never a drop",
+       "value": "Antonio Williams and Luke McCaffrey OUT, Dyami Brown questionable (Commanders.com 4 Dec)",
        "style": "plain"
       },
       {
@@ -1449,26 +1370,31 @@
        "style": "plain"
       },
       {
+       "label": "VS PROJECTION",
+       "value": "Upside, not priced. ESPN moved him 13.8 to 13.6 today despite two receivers ruled out. Believe the start; the projection is not the ceiling.",
+       "style": "priced"
+      },
+      {
        "label": "CHECKED",
-       "value": "Commanders Thursday report (Yahoo 21:27Z 3 Dec)",
+       "value": "Commanders game statuses 4 Dec",
        "style": "italic"
       }
      ],
      "challengers": {
       "title": "CLOSEST CHALLENGER",
-      "self": 13.8,
+      "self": 13.6,
       "rows": [
        {
         "where": "BENCH",
         "playerId": 4372016,
         "name": "Jaylen Waddle",
         "proj": 9.4,
-        "gap": 4.4,
+        "gap": 4.2,
         "gapLabel": null
        }
       ]
      },
-     "logic": "13.8 projected; Waddle 9.4 is 4.4 behind. Williams' ~4 targets are open. Would change: Diggs on Friday's report.",
+     "logic": "13.6 projected; Waddle 9.4 is 4.2 behind. Two teammates out frees targets, described not scored. Would change: a Sunday inactive.",
      "next": {
       "playerId": 4361050,
       "surname": "Likely"
@@ -1485,17 +1411,17 @@
     "slotLine": "TE · NYG",
     "starting": true,
     "questionable": false,
-    "proj": 10.7,
+    "proj": 11.6,
     "normal": 12.5,
     "normalEstimated": false,
-    "pct": -14,
-    "tag": "TOUGH",
+    "pct": -7,
+    "tag": "NEUTRAL",
     "reason": "Nabers absent again Thu; McCarthy at QB",
     "sheet": {
      "slotLine": "STARTING · TE",
      "opponent": "NYG vs SF",
      "kickoff": "Sun 12:00",
-     "deck": "Start; your only tight end. Nabers missed a second practice.",
+     "deck": "Start; your only tight end. Nabers is questionable after no practice all week.",
      "verdict": {
       "kind": "START",
       "text": "START"
@@ -1507,7 +1433,7 @@
      ],
      "figures": {
       "experts": "TE5 (3–6)",
-      "projMove": "12.3 → 10.7",
+      "projMove": "12.3 → 11.6",
       "matchup": "AVERAGE · 18th-most PPR pts to TE (StatPro)"
      },
      "range": {
@@ -1652,7 +1578,7 @@
      ],
      "current": {
       "week": 13,
-      "proj": 10.7
+      "proj": 11.6
      },
      "shareKey": "targets",
      "series": {
@@ -1686,7 +1612,7 @@
       },
       {
        "label": "COMPETITION",
-       "value": "Malik Nabers (heel) missed Wednesday and was absent again Thursday (wire.report 21:34Z 3 Dec); Malachi Fields took 42% in Week 12 (archive). If Nabers sits, Likely and Fields share his ~32%",
+       "value": "Nabers (heel) questionable after three DNPs (NBC Rotoworld 4 Dec)",
        "style": "plain"
       },
       {
@@ -1696,30 +1622,30 @@
       },
       {
        "label": "VS PROJECTION",
-       "value": "Upside, not priced. If Nabers sits, about a third of the Giants' targets reopen; 10.7 assumes Wednesday's 'probably plays'.",
+       "value": "Priced. ESPN moved him 10.7 to 11.6 today, after Nabers' third missed practice.",
        "style": "priced"
       },
       {
        "label": "CHECKED",
-       "value": "Giants Thursday practice (Big Blue Interactive 3 Dec): Nabers DNP",
+       "value": "Giants Friday statuses (thesportscast; NBC 4 Dec)",
        "style": "italic"
       }
      ],
      "challengers": {
       "title": "CLOSEST CHALLENGER",
-      "self": 10.7,
+      "self": 11.6,
       "rows": [
        {
         "where": "FREE AGENT",
         "playerId": 4576297,
         "name": "AJ Barner",
         "proj": 9.5,
-        "gap": 1.2,
-        "gapLabel": "coin flip"
+        "gap": 2.1,
+        "gapLabel": null
        }
       ]
      },
-     "logic": "10.7 projected, TE6; no other tight end on the roster. Targets 3 and 2 the last two weeks describe the floor, not a reason to bench. Would change: nothing this week — he is the only TE.",
+     "logic": "11.6 projected, TE5; no other tight end on the roster. Nabers sitting would grow the role; the projection already leans that way. Would change: nothing this week.",
      "next": {
       "playerId": 4711533,
       "surname": "Gordon"
@@ -1915,7 +1841,7 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE. Full practice Thursday after a limited Wednesday (Rotowire 3 Dec; Yahoo 08:53Z 4 Dec)",
+       "value": "ACTIVE — full Thursday and Friday, no status (Yahoo 21:39Z 4 Dec)",
        "style": "plain"
       },
       {
@@ -1940,7 +1866,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Rotowire 3 Dec; Yahoo 4 Dec",
+       "value": "Dolphins final report (Yahoo 4 Dec)",
        "style": "italic"
       }
      ],
@@ -1958,7 +1884,7 @@
        }
       ]
      },
-     "logic": "13.6, RB15 by experts, 0.5 over Etienne at FLEX: inside the coin-flip line, no thesis. The ankle news is resolved. Would change: a Friday re-listing.",
+     "logic": "13.6, 0.5 over Etienne at FLEX: inside the coin-flip line, no thesis. Cleared twice. Would change: a Sunday inactive.",
      "next": {
       "playerId": -16007,
       "surname": "Broncos D/ST"
@@ -1985,7 +1911,7 @@
      "slotLine": "STARTING · D/ST",
      "opponent": "DEN vs MIA",
      "kickoff": "Sun 15:05",
-     "deck": "Hold. Miami's 10.5 implied total is the season's lowest.",
+     "deck": "Hold. Miami start McCord without their right tackle.",
      "verdict": {
       "kind": "START",
       "text": "START"
@@ -2086,13 +2012,13 @@
         "where": "FREE AGENT",
         "playerId": -16027,
         "name": "Buccaneers D/ST",
-        "proj": 8.9,
-        "gap": -0.6,
+        "proj": 8.8,
+        "gap": -0.5,
         "gapLabel": "coin flip"
        }
       ]
      },
-     "logic": "8.3 against the free Buccaneers' 8.9: a coin flip, and Herbert practised in full Thursday (Yahoo 3 Dec). Would change: a 2+ gap.",
+     "logic": "8.3 against the free Buccaneers' 8.8: 0.5, a coin flip. Would change: a 2+ gap.",
      "next": {
       "playerId": 2971573,
       "surname": "Fairbairn"
@@ -2268,7 +2194,7 @@
      "slotLine": "BENCH · WR",
      "opponent": "DEN vs MIA",
      "kickoff": "Sun 15:05",
-     "deck": "Bench, and the one cover for Etienne or Warren.",
+     "deck": "Bench. The one bench player unlocked after 12:00.",
      "verdict": {
       "kind": "BENCH",
       "text": "BENCH"
@@ -2467,7 +2393,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "DenverBroncos.com Thursday report",
+       "value": "DenverBroncos.com final report 4 Dec",
        "style": "italic"
       }
      ],
@@ -2476,19 +2402,19 @@
       "self": 9.4,
       "rows": [
        {
-        "where": "FLEX",
-        "playerId": 4711533,
-        "name": "Ollie Gordon II",
+        "where": "WR",
+        "playerId": 2976212,
+        "name": "Stefon Diggs",
         "proj": 13.6,
         "gap": -4.2,
         "gapLabel": null
        },
        {
-        "where": "WR",
-        "playerId": 2976212,
-        "name": "Stefon Diggs",
-        "proj": 13.8,
-        "gap": -4.4,
+        "where": "FLEX",
+        "playerId": 4711533,
+        "name": "Ollie Gordon II",
+        "proj": 13.6,
+        "gap": -4.2,
         "gapLabel": null
        },
        {
@@ -2501,7 +2427,7 @@
        }
       ]
      },
-     "logic": "9.4 projected, below every starter. His value is the clock: the only bench player unlocked after 12:00. Would change: Etienne or Warren ruled out.",
+     "logic": "9.4 projected, below every starter. No contingency needs him now. Would change: a starter ruled out before 15:05 Sunday.",
      "next": {
       "playerId": 4912274,
       "surname": "Vaki"
@@ -2537,12 +2463,12 @@
       "ROLE_UP"
      ],
      "figures": {
-      "experts": "RB46 (41–49)",
+      "experts": "RB45 (41–49)",
       "projMove": null,
       "matchup": "GREAT · 3rd-most PPR pts to RB (StatPro)"
      },
      "range": {
-      "rank": 46,
+      "rank": 45,
       "best": 41,
       "worst": 49
      },
@@ -2727,7 +2653,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Lions-Falcons Thursday report (DetroitLions.com 3 Dec)",
+       "value": "Lions–Falcons final report (Yahoo 20:48Z 4 Dec): Pacheco TBD Friday",
        "style": "italic"
       }
      ],
@@ -2992,19 +2918,19 @@
       "self": 0,
       "rows": [
        {
-        "where": "FLEX",
-        "playerId": 4711533,
-        "name": "Ollie Gordon II",
+        "where": "WR",
+        "playerId": 2976212,
+        "name": "Stefon Diggs",
         "proj": 13.6,
         "gap": -13.6,
         "gapLabel": null
        },
        {
-        "where": "WR",
-        "playerId": 2976212,
-        "name": "Stefon Diggs",
-        "proj": 13.8,
-        "gap": -13.8,
+        "where": "FLEX",
+        "playerId": 4711533,
+        "name": "Ollie Gordon II",
+        "proj": 13.6,
+        "gap": -13.6,
         "gapLabel": null
        },
        {
@@ -3033,7 +2959,7 @@
     "logo": "jax",
     "slotLine": "BE · RB · JAX",
     "starting": false,
-    "questionable": true,
+    "questionable": false,
     "proj": 0,
     "normal": 13.7,
     "normalEstimated": false,
@@ -3044,13 +2970,13 @@
      "slotLine": "BENCH · RB",
      "opponent": "JAX @ CHI",
      "kickoff": "Sun 12:00",
-     "deck": "DNP Wednesday and Thursday. Benched, correctly.",
+     "deck": "Ruled out Friday. Benched since Wednesday.",
      "verdict": {
       "kind": "BENCH",
       "text": "BENCH"
      },
      "flags": [
-      "OWN_QUESTIONABLE"
+      "OWN_OUT"
      ],
      "figures": {
       "experts": null,
@@ -3208,7 +3134,7 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "QUESTIONABLE, and did not practise Thursday either (ankle, foot — Jaguars report via Yahoo 21:03Z 3 Dec). ESPN projects 0.0",
+       "value": "OUT (Jaguars.com 4 Dec)",
        "style": "plain"
       },
       {
@@ -3233,7 +3159,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Jaguars Thursday report (Yahoo 21:03Z 3 Dec)",
+       "value": "Jaguars.com 4 Dec",
        "style": "italic"
       }
      ],
@@ -3267,7 +3193,7 @@
        }
       ]
      },
-     "logic": "0.0 projected. Two missed practices. Would change: a Friday full practice — unlikely.",
+     "logic": "0.0 projected and ruled out. Benched correctly. Would change: nothing this week.",
      "next": {
       "playerId": 4038441,
       "surname": "Hill"
@@ -3542,7 +3468,7 @@
  },
  "wire": {
   "headline": "Nothing worth adding",
-  "deck": "Five screened, all new and all from Thursday's Chiefs–Rams game; all pass. Metcalf cleared waivers — leave him.",
+  "deck": "Six screened; the one newcomer, Ameer Abdullah, passes. Metcalf is a free agent — leave him.",
   "candidates": [],
   "market": {
    "kicker": {
@@ -3580,7 +3506,7 @@
      },
      {
       "name": "Buccaneers D/ST",
-      "proj": 8.9,
+      "proj": 8.8,
       "mine": false
      },
      {
@@ -3613,6 +3539,10 @@
     "alec pierce",
     "antonio williams",
     "bam knight",
+    "bhayshul tuten",
+    "brenton strange",
+    "caleb lohner",
+    "cam skattebo",
     "christian kirk",
     "cole kmet",
     "colston loveland",
@@ -3629,6 +3559,7 @@
     "jalen mcmillan",
     "jalen royals",
     "james conner",
+    "jared wayne",
     "jaxson dart",
     "jayden higgins",
     "jayden reed",
@@ -3637,12 +3568,16 @@
     "jeremiyah love",
     "jonathon brooks",
     "josh oliver",
+    "kavontae turpin",
+    "kayshon boutte",
     "keaton mitchell",
     "kimani vidal",
     "lamar jackson",
+    "luke mccaffrey",
     "malik washington",
     "malik willis",
     "michael wilson",
+    "nikko remigio",
     "omar cooper jr.",
     "parker washington",
     "puka nacua",
@@ -3665,6 +3600,26 @@
     "Stefon Diggs"
    ],
    "rows": [
+    {
+     "playerId": 2576336,
+     "name": "Ameer Abdullah",
+     "pos": "RB",
+     "team": "JAX",
+     "touches": [
+      null,
+      10,
+      null
+     ],
+     "share": null,
+     "shareBefore": 0.4,
+     "flags": [
+      "INHERITS 29% (Bhayshul Tuten)"
+     ],
+     "verdict": "PASS",
+     "reason": "New this afternoon: inherits Tuten's work, but Jaguars.com (4 Dec) names Chris Rodriguez the most likely lead back; Abdullah had 40% of the backfield in Week 12 (archive). 8.5 projected, under all three of your starting backs.",
+     "falsifiedIf": "Abdullah out-touches Rodriguez in Week 13 (archive).",
+     "drop": null
+    },
     {
      "playerId": 4912218,
      "name": "Cyrus Allen",
@@ -3761,8 +3716,8 @@
  "notes": {
   "cannotSee": [
    {
-    "label": "Friday's report",
-    "body": "Warren's and Etienne's statuses land Friday afternoon, after this brief."
+    "label": "Saturday and Sunday",
+    "body": "Elevations land Saturday and inactives Sunday, after this brief."
    },
    {
     "label": "Playoff format",
@@ -3777,11 +3732,11 @@
     "body": "Not graded: the matchup table covers skill positions only."
    },
    {
-    "label": "The wire screen",
-    "body": "Week 13 data is Thursday's game alone, so every name on it is a Chief or a Ram."
+    "label": "Minnesota's quarterback",
+    "body": "Cousins from the league file and a preview headline only."
    }
   ],
   "lastWeek": "Week 12 left 10.1 points on the bench. The lineup scored 86.8 against 96.9 available — from the archive, not articles.",
-  "sources": "Packers.com · Rotowire · Yahoo · FantasyPros · Steelers Depot · DenverBroncos.com · Big Blue Interactive · NBC Rotoworld · NFL.com · league file · archive"
+  "sources": "Steelers Depot · Packers.com · Rotowire · Yahoo · Commanders.com · Jaguars.com · NBC Rotoworld · DenverBroncos.com · league file · archive"
  }
 }
