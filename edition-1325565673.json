@@ -1,17 +1,17 @@
 {
  "schema": 1,
  "edition": {
-  "id": "1325565673-w13-20261205T2227Z",
+  "id": "1325565673-w13-20261206T1315Z",
   "leagueId": "1325565673",
   "leagueName": "IPADE Football Leagu",
   "teamName": "Bloodsports",
   "label": "IPADE EDITION",
   "week": 13,
   "record": "3–9",
-  "dateline": "SATURDAY, DECEMBER 5, 2026",
-  "time": "16:27",
+  "dateline": "SUNDAY, DECEMBER 6, 2026",
+  "time": "07:15",
   "state": "GAMES UNDER WAY",
-  "generatedAt": "2026-12-05T22:27:11Z",
+  "generatedAt": "2026-12-06T13:15:52Z",
   "dryRun": false
  },
  "chart": {
@@ -21,24 +21,24 @@
  },
  "front": {
   "lead": {
-   "kicker": "MIDWEEK",
-   "headline": "Gordon is still on your bench; Jacobs is a game-time call, Golden expected to play",
-   "deck": "The 1.7-point swap is still unmade at 22:06Z. Odunze covers one Packer at 10:30. Daniels slipped a point with no news behind it.",
-   "byline": "Fantasy Brief · Saturday 16:00 CDMX",
-   "dateline": "MEXICO CITY, Sat 5 Dec —",
-   "body": "Bad news first: Josh Jacobs is still a game-time decision on a finger he cannot close, and Ollie Gordon, cleared in full, is still on your bench behind Rome Odunze at 22:06Z — start Gordon, a 1.7-point coin flip on the projection, and benched Odunze still covers either Packer at 10:30 Sunday. Matthew Golden is questionable, but Packers Wire reads the final report as expected to play. ESPN cut Jayden Daniels from 21.8 to 20.8 today and no reporting explains it. Dallas ruled out Jake Ferguson this afternoon, which leaves George Pickens more of the targets on Monday. Team 13 banked 44.5 on Thursday; ESPN makes you 59% to win. No claim.",
+   "kicker": "BEFORE KICKOFF",
+   "headline": "Gordon is still benched — now a 2.3-point call — and both Packers are questionable",
+   "deck": "Odunze was cut to 11.3 overnight, so the swap is no longer a coin flip. Jacobs and Golden wait on 10:30; Odunze covers one.",
+   "byline": "Fantasy Brief · Sunday 07:00 CDMX",
+   "dateline": "MEXICO CITY, Sun 6 Dec —",
+   "body": "Bad news first: Josh Jacobs (finger) and Matthew Golden (ankle) were both limited all week and both are questionable, with no Saturday ruling found for either, and Ollie Gordon is still on your bench at 12:51Z. ESPN cut Rome Odunze from 11.9 to 11.3 overnight — rain is forecast all afternoon in Chicago — so Gordon is now 2.3 points better: a projection call, not a coin flip. Start Gordon before noon; benched Odunze still covers one Packer at 10:30. Isaiah Likely's two quiet weeks came through a groin strain. This is written before the inactives. Team 13 banked 44.5 on Thursday; ESPN makes you 59%. No claim.",
    "players": [
-    {
-     "playerId": 4047365,
-     "name": "Josh Jacobs",
-     "caption": "RB · Green Bay. Game-time decision. Finger.",
-     "logo": "gb"
-    },
     {
      "playerId": 4711533,
      "name": "Ollie Gordon II",
-     "caption": "BE · Miami. Cleared. Still on your bench.",
+     "caption": "BE · Miami. Cleared. Still benched. 2.3 better.",
      "logo": "mia"
+    },
+    {
+     "playerId": 4047365,
+     "name": "Josh Jacobs",
+     "caption": "RB · Green Bay. Questionable. Finger.",
+     "logo": "gb"
     }
    ]
   },
@@ -46,14 +46,14 @@
    "me": {
     "name": "Bloodsports",
     "live": 0,
-    "proj": 119.3
+    "proj": 116.5
    },
    "them": {
     "name": "Team 13",
     "live": 44.5,
-    "proj": 104.3
+    "proj": 104.4
    },
-   "winProb": 0.59,
+   "winProb": 0.58,
    "slots": [
     {
      "slot": "QB",
@@ -95,8 +95,8 @@
       "id": 4362619,
       "name": "Rodriguez",
       "pos": "RB",
-      "proj": 12.7,
-      "value": 12.7,
+      "proj": 12.6,
+      "value": 12.6,
       "final": false
      },
      "theirs": {
@@ -129,8 +129,8 @@
       "id": 4431299,
       "name": "Odunze",
       "pos": "WR",
-      "proj": 11.9,
-      "value": 11.9,
+      "proj": 11.3,
+      "value": 11.3,
       "final": false
      },
      "theirs": {
@@ -146,8 +146,8 @@
       "id": 4361050,
       "name": "Likely",
       "pos": "TE",
-      "proj": 11.6,
-      "value": 11.6,
+      "proj": 11.2,
+      "value": 11.2,
       "final": false
      },
      "theirs": {
@@ -187,7 +187,7 @@
      "theirs": {
       "id": -16034,
       "name": "Texans D/ST",
-      "value": 6.9,
+      "value": 7,
       "final": false
      }
     },
@@ -197,8 +197,8 @@
       "id": 17372,
       "name": "Boswell",
       "pos": "K",
-      "proj": 9.7,
-      "value": 9.7,
+      "proj": 8.1,
+      "value": 8.1,
       "final": false
      },
      "theirs": {
@@ -269,11 +269,11 @@
    {
     "id": "w13-jacobs-inactive",
     "headline": "If Jacobs is out, Rodriguez to RB, Odunze to FLEX",
-    "reason": "Limited all week; a game-time decision (Packers Wire 4 Dec). Rapoport: expected to play. Not Taylor, whom the lineup tool names: he is on bye.",
+    "reason": "Limited all week; questionable, no Saturday ruling (Packers.com 4 Dec). Not Taylor, whom the lineup tool names: he is on bye.",
     "rows": [
      {
       "label": "FALLBACK",
-      "value": "Rome Odunze — 11.9"
+      "value": "Rome Odunze — 11.3"
      },
      {
       "label": "IF ACTIVE",
@@ -308,11 +308,11 @@
    {
     "id": "w13-golden-inactive",
     "headline": "If Golden is out, start Odunze",
-    "reason": "Limited all week (ankle); questionable but expected to play (Packers Wire 4 Dec). If Jacobs is out too, Odunze covers only one seat.",
+    "reason": "Limited all week (ankle); questionable, 'a chance to play' (Fantasy Footballers 4 Dec). If Jacobs is out too, Odunze covers only one seat.",
     "rows": [
      {
       "label": "FALLBACK",
-      "value": "Rome Odunze — 11.9"
+      "value": "Rome Odunze — 11.3"
      },
      {
       "label": "IF ACTIVE",
@@ -345,13 +345,13 @@
     }
    }
   ],
-  "note": "Gordon in, Odunze out (Rodriguez to FLEX, Pickens to WR) before 12:00 Sunday. Jacobs inactive at 10:30: Rodriguez to RB, Odunze to FLEX. Golden inactive: Odunze to WR. Odunze covers one. No claim.",
+  "note": "Gordon in, Odunze out (Rodriguez to FLEX, Pickens to WR) before 12:00. Jacobs inactive at 10:30: Rodriguez to RB, Odunze to FLEX. Golden inactive: Odunze to WR. Odunze covers one. No claim.",
   "empty": null
  },
  "roster": {
-  "deck": "1.7 below the projection lineup on a coin flip, Gordon over Odunze: the swap is still undone at 22:06Z; take the projection.",
-  "asSet": 119.2,
-  "best": 120.9,
+  "deck": "2.3 below the projection lineup on one PROJECTION change, Gordon over Odunze — still undone at 12:51Z; set it.",
+  "asSet": 116.5,
+  "best": 118.8,
   "lines": [
    {
     "playerId": 4426348,
@@ -534,12 +534,12 @@
       },
       {
        "label": "VS PROJECTION",
-       "value": "Priced. ESPN trimmed him a point this afternoon without a reported reason; it changes nothing — he starts.",
+       "value": "Priced. ESPN trimmed him a point on Saturday without a reported reason; it changes nothing — he starts.",
        "style": "priced"
       },
       {
        "label": "CHECKED",
-       "value": "Sat 5 Dec 16:00: no Saturday news found; ESPN cut him 21.8 to 20.8 || Earlier: Sat 5 Dec: not on Six Pack's final list (12:09Z); Commanders' Saturday moves not yet posted. Carried: Commanders.com statuses 4 Dec",
+       "value": "Sun 6 Dec 07:00: Commanders.com game status (4 Dec) — not listed; full all week on the left elbow/hand || Earlier: Sat 5 Dec 16:00: no Saturday news found; ESPN cut him 21.8 to 20.8",
        "style": "italic"
       }
      ],
@@ -557,7 +557,7 @@
        }
       ]
      },
-     "logic": "20.8 projected (21.8 this morning; no news found for the cut), QB2. No challenger. Would change: a Sunday inactive.",
+     "logic": "20.8 projected (21.8 until Saturday; no news found for the cut), QB2. No challenger. Would change: a Sunday inactive.",
      "next": {
       "playerId": 4047365,
       "surname": "Jacobs"
@@ -676,7 +676,7 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "QUESTIONABLE — limited Wednesday, Thursday and Friday (finger; screws after the 8 Nov break); 'true game-time decision'; can't make a fist, plans to protect the hand with a padded glove (Packers Wire/Yahoo 4 Dec; Packers.com 4 Dec)",
+       "value": "QUESTIONABLE — limited Wednesday through Friday (finger; screws after the 8 Nov break) (Packers.com 4 Dec); a game-time decision in his own words; reduced passing-down snaps a risk even if active (Fantasy Footballers 4 Dec). No Saturday ruling found",
        "style": "plain"
       },
       {
@@ -696,12 +696,12 @@
       },
       {
        "label": "VS PROJECTION",
-       "value": "Not priced. 13.6 at 12:51Z Saturday, after he called it a game-time decision. Keep him in with Odunze as the cover; believe the projection only if he is active.",
+       "value": "Not priced. Still 13.6 with no ruling. Keep him in with Odunze as the cover; believe the projection only if he is active.",
        "style": "priced"
       },
       {
        "label": "CHECKED",
-       "value": "Sat 5 Dec 16:00: Packernet 5 Dec — game-time decision; Yahoo 00:05Z 5 Dec — 'truly questionable', Kaleb Johnson top option if out || Earlier: Sat 5 Dec: Six Pack final report (12:09Z) — still QUESTIONABLE, nothing newer. Carried: Packers.com final report 4 Dec; Packers Wire 12:59Z 4 Dec",
+       "value": "Sun 6 Dec 07:00: Packers.com final report (4 Dec) — questionable, limited all three days; Fantasy Footballers (21:24 4 Dec): reduced-snaps risk on passing downs; no Saturday ruling found || Earlier: Sat 5 Dec 16:00: Packernet 5 Dec — game-time decision; Yahoo 00:05Z 5 Dec — 'truly questionable', Kaleb Johnson top option if out",
        "style": "italic"
       }
      ],
@@ -719,7 +719,7 @@
        }
       ]
      },
-     "logic": "13.6 projected, level with Gordon — decided by availability, not talent. Not priced: limited all week. Would change: inactive at 10:30, then Rodriguez to RB and Odunze to FLEX.",
+     "logic": "13.6 projected, level with Gordon — decided by availability, not talent. Not priced: limited all week, passing-down snaps at risk. Would change: inactive at 10:30, then Rodriguez to RB and Odunze to FLEX.",
      "next": {
       "playerId": 4362619,
       "surname": "Rodriguez"
@@ -736,10 +736,10 @@
     "slotLine": "RB · JAX",
     "starting": true,
     "questionable": false,
-    "proj": 12.7,
+    "proj": 12.6,
     "normal": 15.7,
     "normalEstimated": false,
-    "pct": -19,
+    "pct": -20,
     "tag": "TOUGH",
     "reason": "Lead back with Tuten out; Abdullah splits",
     "sheet": {
@@ -757,7 +757,7 @@
      ],
      "figures": {
       "experts": "RB21 (18–24)",
-      "projMove": "15.7 → 12.7",
+      "projMove": "15.7 → 12.6",
       "matchup": "AVERAGE · 14th-most PPR pts to RB (StatPro)"
      },
      "range": {
@@ -902,7 +902,7 @@
      ],
      "current": {
       "week": 13,
-      "proj": 12.7
+      "proj": 12.6
      },
      "shareKey": "carries",
      "series": {
@@ -946,25 +946,25 @@
       },
       {
        "label": "CHECKED",
-       "value": "Sat 5 Dec 16:00: Yahoo 5 Dec — Rodriguez Jacksonville's backfield starter || Earlier: Sat 5 Dec: Six Pack final report (12:09Z) — Tuten OUT, Rodriguez not designated. Jaguars +3.5 at Chicago, total 49 (SI 1 Dec). Carried: Jaguars.com 4 Dec",
+       "value": "Sun 6 Dec 07:00: Jaguars.com Friday quick hits (4 Dec) — Tuten OUT, Rodriguez started last week (75 carries, 7 TDs on the season); rain at Soldier Field (NBC Chicago) || Earlier: Sat 5 Dec 16:00: Yahoo 5 Dec — Rodriguez Jacksonville's backfield starter",
        "style": "italic"
       }
      ],
      "challengers": {
       "title": "CLOSEST CHALLENGER",
-      "self": 12.7,
+      "self": 12.6,
       "rows": [
        {
         "where": "BENCH",
         "playerId": 4711533,
         "name": "Ollie Gordon II",
         "proj": 13.6,
-        "gap": -0.9,
+        "gap": -1.0,
         "gapLabel": "coin flip"
        }
       ]
      },
-     "logic": "12.7 projected, the projection lineup's FLEX. Tuten ruled out, so the lead role is his (Jaguars.com). Would change: Abdullah out-touching him.",
+     "logic": "12.6 projected, the projection lineup's FLEX once Gordon starts. Tuten ruled out, so the lead role is his (Jaguars.com). Would change: Abdullah out-touching him.",
      "next": {
       "playerId": 4701936,
       "surname": "Golden"
@@ -986,12 +986,12 @@
     "normalEstimated": false,
     "pct": 13,
     "tag": "FAVORABLE",
-    "reason": "Limited all week (ankle); Packers Wire: expected to play",
+    "reason": "Limited all week (ankle); 'a chance to play'",
     "sheet": {
      "slotLine": "STARTING · WR",
      "opponent": "GB @ NO",
      "kickoff": "Sun 12:00",
-     "deck": "Questionable, expected to play. Start if active.",
+     "deck": "Questionable, limited all week. Start if active.",
      "verdict": {
       "kind": "IF_ACTIVE",
       "text": "START IF ACTIVE — ELSE ROME ODUNZE AT 10:30"
@@ -1171,7 +1171,7 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "QUESTIONABLE — ankle, limited Wednesday through Friday; expected to play (Packers Wire, Yahoo 21:40Z 4 Dec)",
+       "value": "QUESTIONABLE — ankle, limited Wednesday through Friday (Packers.com 4 Dec); 'has a chance to play' (Fantasy Footballers 4 Dec). No Saturday ruling found",
        "style": "plain"
       },
       {
@@ -1196,7 +1196,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Sat 5 Dec 16:00: Packers Wire final-report breakdown (Yahoo 21:40Z 4 Dec); Packernet 5 Dec || Earlier: Sat 5 Dec: Six Pack final report (12:09Z) — still QUESTIONABLE (ankle). Carried: Packers.com final report 4 Dec",
+       "value": "Sun 6 Dec 07:00: Packers.com final report (4 Dec) — questionable, limited all three days; Fantasy Footballers (21:30 4 Dec): 'has a chance to play'; Watson questionable (concussion/rib) || Earlier: Sat 5 Dec 16:00: Packers Wire final-report breakdown (Yahoo 21:40Z 4 Dec); Packernet 5 Dec",
        "style": "italic"
       }
      ],
@@ -1231,12 +1231,12 @@
     "slotLine": "WR · CHI",
     "starting": true,
     "questionable": false,
-    "proj": 11.9,
+    "proj": 11.3,
     "normal": 10.7,
     "normalEstimated": false,
-    "pct": 11,
-    "tag": "FAVORABLE",
-    "reason": "Bench; rain and 12–30 mph wind, run-heavy plan expected at Chicago",
+    "pct": 6,
+    "tag": "NEUTRAL",
+    "reason": "Bench; longer-duration rain forecast for the noon game in Chicago",
     "sheet": {
      "slotLine": "STARTING · WR",
      "opponent": "CHI vs JAX",
@@ -1251,14 +1251,14 @@
       "QB_CHANGE"
      ],
      "figures": {
-      "experts": "WR23 (17–23)",
-      "projMove": "10.9 → 11.9",
+      "experts": "WR23 (18–25)",
+      "projMove": "10.9 → 11.3",
       "matchup": "GOOD · 12th-most PPR pts to WR (StatPro)"
      },
      "range": {
       "rank": 23,
-      "best": 17,
-      "worst": 23
+      "best": 18,
+      "worst": 25
      },
      "weeks": [
       {
@@ -1397,7 +1397,7 @@
      ],
      "current": {
       "week": 13,
-      "proj": 11.9
+      "proj": 11.3
      },
      "shareKey": "targets",
      "series": {
@@ -1440,26 +1440,31 @@
        "style": "plain"
       },
       {
+       "label": "VS PROJECTION",
+       "value": "Priced. ESPN cut him 0.6 overnight with rain forecast all afternoon (NBC Chicago 4 Dec); believe the number.",
+       "style": "priced"
+      },
+      {
        "label": "CHECKED",
-       "value": "Sat 5 Dec 16:00: SI 3 Dec — Bears −3; Caleb Williams full with brace || Earlier: Sat 5 Dec: Six Pack (12:09Z) lists no Chicago designations; Kmet season-ending confirmed (Sun-Times). Carried: Bears Wire 4 Dec; Bear Goggles On 4 Dec (weather)",
+       "value": "Sun 6 Dec 07:00: Bears.com (4 Dec) — Caleb Williams full, no status; Loveland OUT; NBC Chicago (4 Dec): longer-duration rain Sunday. ESPN cut him 11.9 to 11.3 overnight || Earlier: Sat 5 Dec 16:00: SI 3 Dec — Bears −3; Caleb Williams full with brace",
        "style": "italic"
       }
      ],
      "challengers": {
       "title": "CLOSEST CHALLENGER",
-      "self": 11.9,
+      "self": 11.3,
       "rows": [
        {
         "where": "BENCH",
         "playerId": 4428331,
         "name": "Rashee Rice",
         "proj": 10.3,
-        "gap": 1.6,
+        "gap": 1.0,
         "gapLabel": "coin flip"
        }
       ]
      },
-     "logic": "11.9 to Gordon's 13.6: a 1.7 coin flip to the projection, no thesis. Unlocked until 12:00, so he replaces an inactive Jacobs or Golden. Would change: Gordon re-listed before Sunday.",
+     "logic": "11.3 (cut from 11.9 overnight) to Gordon's 13.6: 2.3, a projection call, no thesis on talent. Unlocked until 12:00, so he replaces an inactive Jacobs or Golden. Would change: Gordon declared inactive.",
      "next": {
       "playerId": 4361050,
       "surname": "Likely"
@@ -1476,17 +1481,17 @@
     "slotLine": "TE · NYG",
     "starting": true,
     "questionable": false,
-    "proj": 11.6,
+    "proj": 11.2,
     "normal": 12.5,
     "normalEstimated": false,
-    "pct": -7,
-    "tag": "NEUTRAL",
+    "pct": -10,
+    "tag": "TOUGH",
     "reason": "Nabers absent again Thu; McCarthy at QB",
     "sheet": {
      "slotLine": "STARTING · TE",
      "opponent": "NYG vs SF",
      "kickoff": "Sun 12:00",
-     "deck": "Start; your only tight end. Nabers missed all three practices.",
+     "deck": "Start; your only tight end. The quiet weeks came through a groin strain.",
      "verdict": {
       "kind": "START",
       "text": "START"
@@ -1498,7 +1503,7 @@
      ],
      "figures": {
       "experts": "TE4 (3–6)",
-      "projMove": "12.3 → 11.6",
+      "projMove": "12.3 → 11.2",
       "matchup": "AVERAGE · 18th-most PPR pts to TE (StatPro)"
      },
      "range": {
@@ -1643,7 +1648,7 @@
      ],
      "current": {
       "week": 13,
-      "proj": 11.6
+      "proj": 11.2
      },
      "shareKey": "targets",
      "series": {
@@ -1672,7 +1677,7 @@
       },
       {
        "label": "ROLE",
-       "value": "3 and 2 targets the last two weeks after 11 in Week 10 (archive)",
+       "value": "3 and 2 targets the last two weeks after 11 in Week 10 (archive) — both games played through a groin strain (Fantasy Footballers 29 Nov)",
        "style": "plain"
       },
       {
@@ -1692,20 +1697,20 @@
       },
       {
        "label": "CHECKED",
-       "value": "Sat 5 Dec 16:00: Yahoo 49ers–Giants final 00:04Z 5 Dec; Nabers expected to play (Yahoo 00:05Z) || Earlier: Sat 5 Dec: Giants.com tracker (last entry Fri 16:31 ET, no Saturday moves); Last Word on Sports 5 Dec; Six Pack 12:09Z",
+       "value": "Sun 6 Dec 07:00: Fantasy Footballers (29 Nov) — played the last two games through a groin strain; Nabers questionable (heel), no practice all week, 'may still play' (Newsday via Fantasy Footballers 4 Dec); McCarthy QB1 since Week 6 (Bolavip 2 Dec) || Earlier: Sat 5 Dec 16:00: Yahoo 49ers–Giants final 00:04Z 5 Dec; Nabers expected to play (Yahoo 00:05Z)",
        "style": "italic"
       }
      ],
      "challengers": {
       "title": "CLOSEST CHALLENGER",
-      "self": 11.6,
+      "self": 11.2,
       "rows": [
        {
         "where": "FREE AGENT",
         "playerId": 4360248,
         "name": "Kyle Pitts Sr.",
         "proj": 8.5,
-        "gap": 3.1,
+        "gap": 2.7,
         "gapLabel": null
        }
       ]
@@ -1737,7 +1742,7 @@
      "slotLine": "STARTING · FLEX",
      "opponent": "DAL @ SEA",
      "kickoff": "Mon 19:15",
-     "deck": "Start — at WR once Gordon is in.",
+     "deck": "Start — at WR once Gordon is in. Bye in Week 14.",
      "verdict": {
       "kind": "START",
       "text": "START"
@@ -1937,12 +1942,12 @@
       },
       {
        "label": "VS PROJECTION",
-       "value": "Upside, not priced. Ferguson was ruled out at about 21:54Z, after this snapshot's projection; more share for Pickens, against a tough defence. Start him either way.",
+       "value": "Upside, not priced. Ferguson was ruled out Saturday (~21:54Z) and Pickens' 14.9 has not moved since; more share for him, against a tough defence. Start him either way.",
        "style": "priced"
       },
       {
        "label": "CHECKED",
-       "value": "Sat 5 Dec 16:00: Cowboys final report (Dallas Sports Journal 21:54Z 5 Dec) — Pickens not listed || Earlier: Sat 5 Dec: Six Pack (12:09Z) lists no Dallas designations yet (Monday game). Carried: Cowboys Friday report (Yahoo 21:28Z 4 Dec)",
+       "value": "Sun 6 Dec 07:00: Ferguson did not practise Thursday (AtoZ 3 Dec) and was ruled out (Dallas Sports Journal 5 Dec, carried); Pickens not listed. Dallas are on bye in Week 14 (Fox Sports) || Earlier: Sat 5 Dec 16:00: Cowboys final report (Dallas Sports Journal 21:54Z 5 Dec) — Pickens not listed",
        "style": "italic"
       }
      ],
@@ -2051,7 +2056,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Sat 5 Dec 16:00: SI — Bills −9.5, Maye OUT; Doubs expected back (NFL.com 5 Dec); Bengals 8.1 free || Earlier: Sat 5 Dec: SI betting preview 1 Dec (spread, Patriots injuries); Six Pack 12:09Z. Carried: Bills final report (Yahoo 21:00Z 4 Dec)",
+       "value": "Sun 6 Dec 07:00: Patriots.com (4 Dec) — Maye OUT, DeVito expected to start; Doubs, Will Campbell and Vera-Tucker questionable. Bills.com — Benford and Sanders questionable || Earlier: Sat 5 Dec 16:00: SI — Bills −9.5, Maye OUT; Doubs expected back (NFL.com 5 Dec); Bengals 8.2 free",
        "style": "italic"
       }
      ],
@@ -2063,13 +2068,13 @@
         "where": "FREE AGENT",
         "playerId": -16004,
         "name": "Bengals D/ST",
-        "proj": 8.1,
-        "gap": -0.2,
+        "proj": 8.2,
+        "gap": -0.3,
         "gapLabel": "coin flip"
        }
       ]
      },
-     "logic": "7.9 against the free Bengals' 8.1: a coin flip in a slot that changed hands Wednesday. Would change: a 2+ gap in Week 14.",
+     "logic": "7.9 against the free Bengals' 8.2: a coin flip in a slot that changed hands Wednesday. Would change: a 2+ gap in Week 14.",
      "next": {
       "playerId": 17372,
       "surname": "Boswell"
@@ -2086,11 +2091,11 @@
     "slotLine": "K · PIT",
     "starting": true,
     "questionable": false,
-    "proj": 9.7,
+    "proj": 8.1,
     "normal": 9.8,
     "normalEstimated": false,
-    "pct": -1,
-    "tag": "NEUTRAL",
+    "pct": -18,
+    "tag": "TOUGH",
     "reason": "No Steelers kicker news",
     "sheet": {
      "slotLine": "STARTING · K",
@@ -2103,13 +2108,13 @@
      },
      "flags": [],
      "figures": {
-      "experts": "K7 (6–11)",
-      "projMove": "8.6 → 9.7",
+      "experts": "K8 (7–11)",
+      "projMove": "8.6 → 8.1",
       "matchup": null
      },
      "range": {
-      "rank": 7,
-      "best": 6,
+      "rank": 8,
+      "best": 7,
       "worst": 11
      },
      "weeks": [
@@ -2153,7 +2158,7 @@
      ],
      "current": {
       "week": 13,
-      "proj": 9.7
+      "proj": 8.1
      },
      "shareKey": null,
      "series": {
@@ -2170,20 +2175,20 @@
       },
       {
        "label": "CHECKED",
-       "value": "Sat 5 Dec 16:00: Steelers.com 4 Dec — no kicker listed; Zvada 10.0 free || Earlier: Sat 5 Dec: Six Pack (12:09Z) — no Steelers kicker news; Zvada off the Giants' Friday report (Giants.com tracker)",
+       "value": "Sun 6 Dec 07:00: Steelers.com final report (4 Dec) — no kicker listed || Earlier: Sat 5 Dec 16:00: Steelers.com 4 Dec — no kicker listed; Zvada 10.0 free",
        "style": "italic"
       }
      ],
      "challengers": {
       "title": "CLOSEST CHALLENGER",
-      "self": 9.7,
+      "self": 8.1,
       "rows": [
        {
         "where": "FREE AGENT",
         "playerId": 5082424,
         "name": "Dominic Zvada",
         "proj": 10,
-        "gap": -0.3,
+        "gap": -1.9,
         "gapLabel": "coin flip"
        }
       ]
@@ -2215,7 +2220,7 @@
      "slotLine": "BENCH · RB",
      "opponent": "MIA @ DEN",
      "kickoff": "Sun 15:05",
-     "deck": "Full practice Friday. Start him over Odunze — still not done.",
+     "deck": "Full practice Thursday and Friday. Start him over Odunze — 2.3 now, still not done.",
      "verdict": {
       "kind": "START",
       "text": "START"
@@ -2384,7 +2389,7 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE — full practice Thursday and Friday, no game status (Yahoo 21:39Z 4 Dec)",
+       "value": "ACTIVE — full practice Thursday and Friday, no game status (ClutchPoints 4 Dec; Yahoo 21:39Z 4 Dec, carried)",
        "style": "plain"
       },
       {
@@ -2409,7 +2414,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Sat 5 Dec 16:00: FantasyLife 3 Dec — a Start; still benched at 22:06Z || Earlier: Sat 5 Dec: Six Pack (12:09Z) lists no Miami designations; Broncos −14.5, total 35.5 (SI 1 Dec). Carried: Dolphins final report (Yahoo 21:39Z 4 Dec)",
+       "value": "Sun 6 Dec 07:00: ClutchPoints (4 Dec) — upgraded to full Thursday; CBS (3 Dec) — Achane and Willis still out; Broncos −16.5 || Earlier: Sat 5 Dec 16:00: FantasyLife 3 Dec — a Start; still benched at 22:06Z",
        "style": "italic"
       }
      ],
@@ -2421,8 +2426,8 @@
         "where": "RB",
         "playerId": 4362619,
         "name": "Chris Rodriguez Jr.",
-        "proj": 12.7,
-        "gap": 0.9,
+        "proj": 12.6,
+        "gap": 1.0,
         "gapLabel": "coin flip"
        },
        {
@@ -2443,7 +2448,7 @@
        }
       ]
      },
-     "logic": "13.6 to Odunze's 11.9: 1.7, inside the coin-flip line, so the projection decides with no thesis. Odunze benched still covers 10:30. Would change: a Saturday re-listing.",
+     "logic": "13.6 to Odunze's 11.3: 2.3, just outside the two-point line, so lineup_check.py labels it PROJECTION. The trim to Odunze is priced news (weather), not a read. Odunze benched still covers 10:30. Would change: Gordon declared inactive.",
      "next": {
       "playerId": 4428331,
       "surname": "Rice"
@@ -2639,7 +2644,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Sat 5 Dec 16:00: played Thursday, 9.2 (archive) || Earlier: Sat 5 Dec: played Thursday; nothing new. Carried: NBC Rotoworld 4 Dec; NFL.com recap",
+       "value": "Sun 6 Dec 07:00: Fantasy Footballers (4 Dec) — 4 of 7 targets, 52 yards Thursday; Josh Downs 10 targets; Week 14 at Cincinnati || Earlier: Sat 5 Dec 16:00: played Thursday, 9.2 (archive)",
        "style": "italic"
       }
      ],
@@ -2651,8 +2656,8 @@
         "where": "WR",
         "playerId": 4431299,
         "name": "Rome Odunze",
-        "proj": 11.9,
-        "gap": -1.6,
+        "proj": 11.3,
+        "gap": -1.0,
         "gapLabel": "coin flip"
        },
        {
@@ -2906,7 +2911,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Sat 5 Dec 16:00: Colts' late bye (AP 3 Dec) || Earlier: Sat 5 Dec: Colts search — 'late bye week' coverage (30 Nov), nothing dated this week",
+       "value": "Sun 6 Dec 07:00: Fox Sports bye list — Colts idle in Week 13 || Earlier: Sat 5 Dec 16:00: Colts' late bye (AP 3 Dec)",
        "style": "italic"
       }
      ],
@@ -2918,8 +2923,8 @@
         "where": "RB",
         "playerId": 4362619,
         "name": "Chris Rodriguez Jr.",
-        "proj": 12.7,
-        "gap": -12.7,
+        "proj": 12.6,
+        "gap": -12.6,
         "gapLabel": null
        },
        {
@@ -3162,7 +3167,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Sat 5 Dec 16:00: Jets search — nothing this week; bye || Earlier: Sat 5 Dec: Jets search — nothing dated this week; bye",
+       "value": "Sun 6 Dec 07:00: Fox Sports bye list — Jets idle in Week 13; no Jets news this week || Earlier: Sat 5 Dec 16:00: Jets search — nothing this week; bye",
        "style": "italic"
       }
      ],
@@ -3174,8 +3179,8 @@
         "where": "WR",
         "playerId": 4431299,
         "name": "Rome Odunze",
-        "proj": 11.9,
-        "gap": -11.9,
+        "proj": 11.3,
+        "gap": -11.3,
         "gapLabel": null
        },
        {
@@ -3412,7 +3417,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Sat 5 Dec 16:00: still OUT || Earlier: Sat 5 Dec: Six Pack final report (12:09Z) — OUT. Carried: Jaguars.com 4 Dec",
+       "value": "Sun 6 Dec 07:00: Jaguars.com Friday quick hits (4 Dec) — OUT (ankle/foot); Rodriguez started last week in his place || Earlier: Sat 5 Dec 16:00: still OUT",
        "style": "italic"
       }
      ],
@@ -3424,8 +3429,8 @@
         "where": "RB",
         "playerId": 4362619,
         "name": "Chris Rodriguez Jr.",
-        "proj": 12.7,
-        "gap": -12.7,
+        "proj": 12.6,
+        "gap": -12.6,
         "gapLabel": null
        },
        {
@@ -3454,7 +3459,7 @@
  },
  "wire": {
   "headline": "Nothing worth a claim; Tyler Warren stays the Week 14 look",
-  "deck": "Six screened, the same six as this morning: all pass. Tyler Warren is a free agent on bye.",
+  "deck": "Six screened, the same six as Saturday: all pass, verdicts carried. Tyler Warren is a free agent on bye.",
   "candidates": [
    {
     "playerId": 4431459,
@@ -3680,8 +3685,8 @@
         "where": "TE",
         "playerId": 4361050,
         "name": "Isaiah Likely",
-        "proj": 11.6,
-        "gap": -11.6,
+        "proj": 11.2,
+        "gap": -11.2,
         "gapLabel": null
        },
        {
@@ -3697,7 +3702,7 @@
      "logic": "0.0 on bye this week. Free agent, so no priority. Would change: Likely's Week 13 targets."
     },
     "fa": {
-     "owned": 89.08,
+     "owned": 89.02,
      "chg": -0.12,
      "chip": "WATCH"
     }
@@ -3709,7 +3714,7 @@
     "rows": [
      {
       "name": "Chris Boswell",
-      "proj": 9.7,
+      "proj": 8.1,
       "mine": true
      },
      {
@@ -3718,13 +3723,13 @@
       "mine": false
      },
      {
-      "name": "Cairo Santos",
-      "proj": 8.5,
+      "name": "Jason Myers",
+      "proj": 8.4,
       "mine": false
      },
      {
-      "name": "Jason Myers",
-      "proj": 8.4,
+      "name": "Wil Lutz",
+      "proj": 8.1,
       "mine": false
      }
     ]
@@ -3739,7 +3744,7 @@
      },
      {
       "name": "Bengals D/ST",
-      "proj": 8.1,
+      "proj": 8.2,
       "mine": false
      },
      {
@@ -3853,7 +3858,7 @@
       "INHERITS 93% (Cam Skattebo)"
      ],
      "verdict": "PASS",
-     "reason": "Carried from Saturday 07:00: the 16:00 pass 2 lists the same six players, no newcomers. New this afternoon: Skattebo ruled OUT and Singletary expected to take the bulk (thesportscast 4 Dec), but 9 touches for 2.9 in Week 12 (archive) and 13.1 projected is a coin flip against Rodriguez (12.7) and Odunze (11.9); the only drops are Tuten or a bye-week starter.",
+     "reason": "Carried from Saturday: this morning's pass 2 lists the same six players, no newcomers (Sunday run — newcomers only). New this afternoon: Skattebo ruled OUT and Singletary expected to take the bulk (thesportscast 4 Dec), but 9 touches for 2.9 in Week 12 (archive) and 13.1 projected is a coin flip against Rodriguez (12.7) and Odunze (11.9); the only drops are Tuten or a bye-week starter.",
      "falsifiedIf": "He outscores both Rodriguez and Odunze by 5+ in Week 13 (archive).",
      "drop": null
     },
@@ -3873,7 +3878,7 @@
       "INHERITS 29% (Bhayshul Tuten)"
      ],
      "verdict": "PASS",
-     "reason": "Carried from Saturday 07:00: the 16:00 pass 2 lists the same six players, no newcomers. New this afternoon: Jaguars.com (4 Dec) names Rodriguez — yours — the most likely lead with Tuten out; Abdullah had 40% in Week 12 (archive). Owning the lead back already covers this.",
+     "reason": "Carried from Saturday: this morning's pass 2 lists the same six players, no newcomers (Sunday run — newcomers only). New this afternoon: Jaguars.com (4 Dec) names Rodriguez — yours — the most likely lead with Tuten out; Abdullah had 40% in Week 12 (archive). Owning the lead back already covers this.",
      "falsifiedIf": "Abdullah out-touches Rodriguez in Week 13 (archive).",
      "drop": null
     },
@@ -3891,7 +3896,7 @@
      "shareBefore": 0.0875,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Carried from Saturday 07:00: the 16:00 pass 2 lists the same six players, no newcomers. New on the screen (Thursday's game is Week 13's only data): Kansas City's fourth receiver: 4 touches Thursday. Rotoworld says the Chiefs now emphasise Josh Downs (10 targets) for the stretch run (NBC 04:50Z 4 Dec). Researched by team story; no route to a start.",
+     "reason": "Carried from Saturday: this morning's pass 2 lists the same six players, no newcomers (Sunday run — newcomers only). New on the screen (Thursday's game is Week 13's only data): Kansas City's fourth receiver: 4 touches Thursday. Rotoworld says the Chiefs now emphasise Josh Downs (10 targets) for the stretch run (NBC 04:50Z 4 Dec). Researched by team story; no route to a start.",
      "falsifiedIf": "He draws 6+ targets against Cincinnati in Week 14.",
      "drop": null
     },
@@ -3909,7 +3914,7 @@
      "shareBefore": null,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Carried from Saturday 07:00: the 16:00 pass 2 lists the same six players, no newcomers. New on the screen (Thursday's game is Week 13's only data): One touch Thursday in a Rams offence held to 238 yards (NFL.com recap). No role to buy.",
+     "reason": "Carried from Saturday: this morning's pass 2 lists the same six players, no newcomers (Sunday run — newcomers only). New on the screen (Thursday's game is Week 13's only data): One touch Thursday in a Rams offence held to 238 yards (NFL.com recap). No role to buy.",
      "falsifiedIf": "He draws 5+ targets in Week 14.",
      "drop": null
     },
@@ -3927,7 +3932,7 @@
      "shareBefore": 0.1111111111111111,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Carried from Saturday 07:00: the 16:00 pass 2 lists the same six players, no newcomers. New on the screen (Thursday's game is Week 13's only data): Four touches Thursday splitting tight-end work with Higbee in a 238-yard Rams offence; Stafford took a shoulder hit (NFL.com). Likely is your tight end and projects higher.",
+     "reason": "Carried from Saturday: this morning's pass 2 lists the same six players, no newcomers (Sunday run — newcomers only). New on the screen (Thursday's game is Week 13's only data): Four touches Thursday splitting tight-end work with Higbee in a 238-yard Rams offence; Stafford took a shoulder hit (NFL.com). Likely is your tight end and projects higher.",
      "falsifiedIf": "Parkinson outscores Likely in Week 14.",
      "drop": null
     },
@@ -3945,7 +3950,7 @@
      "shareBefore": 0.16666666666666666,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Carried from Saturday 07:00: the 16:00 pass 2 lists the same six players, no newcomers. New on the screen (Thursday's game is Week 13's only data): Three touches Thursday, sharing the position with Parkinson (league archive); Rams offence managed 10 points (TheRams.com). Not a starter for you.",
+     "reason": "Carried from Saturday: this morning's pass 2 lists the same six players, no newcomers (Sunday run — newcomers only). New on the screen (Thursday's game is Week 13's only data): Three touches Thursday, sharing the position with Parkinson (league archive); Rams offence managed 10 points (TheRams.com). Not a starter for you.",
      "falsifiedIf": "Higbee outscores Likely in Week 14.",
      "drop": null
     }
@@ -3955,31 +3960,31 @@
  "notes": {
   "cannotSee": [
    {
-    "label": "Sunday",
-    "body": "Jacobs' and Golden's fates come at 10:30 Sunday; Watson's protocol update had not appeared by this snapshot."
+    "label": "Inactives",
+    "body": "Jacobs' and Golden's fates come at 10:30 CDMX, after this brief. No Saturday ruling was found for either."
    },
    {
     "label": "Two Packers, one cover",
-    "body": "If Jacobs and Golden are both inactive, Odunze (or Gordon, if still benched) fills one seat and the other scores zero."
-   },
-   {
-    "label": "Daniels' projection",
-    "body": "Cut 21.8 to 20.8 this afternoon; no reporting found explains it."
+    "body": "If Jacobs and Golden are both inactive and Gordon is started, Odunze fills one seat and the other scores zero."
    },
    {
     "label": "Playoff format",
-    "body": "14 regular-season weeks in the file; no playoff-team count, so at 3-9 it cannot say whether Bloodsports are alive."
+    "body": "The file carries 14 regular-season weeks, so Week 14 is the last. It has no playoff-team count; at 3-9 it cannot say whether Bloodsports are alive."
    },
    {
     "label": "Trade deadline",
-    "body": "Past per STRATEGY §7 (2 Dec); no field confirms it. No trade proposed."
+    "body": "STRATEGY §7 puts it at 2 Dec, now past; the league file has no field to confirm it. No trade proposed."
    },
    {
     "label": "Kicker and D/ST matchups",
-    "body": "StatPro covers QB, RB, WR and TE only; those rows are not graded."
+    "body": "StatPro's table covers QB, RB, WR and TE only, so those rows are not graded."
+   },
+   {
+    "label": "Waivers",
+    "body": "Priority never resets and you are 8th. Rival claims are invisible."
    }
   ],
   "lastWeek": "Week 12 left 43.3 points on the bench. The lineup scored 98.7 against 142.0 available — from the archive, not articles.",
-  "sources": "Yahoo/Packers Wire · Packernet · XFN · Heavy · Dallas Sports Journal · NFL.com · Commanders.com · Steelers.com · FantasyLife · SI · carried: Six Pack · Packers.com · Jaguars.com · StatPro · league file · archive"
+  "sources": "Packers.com final report · Fantasy Footballers (Jacobs, Golden, Nabers, Addison, Rice) · Commanders.com · Jaguars.com · Bears.com · NBC Chicago · ClutchPoints · CBS · Patriots.com · Bills.com · Steelers.com · AtoZ (Dallas) · Bolavip · Fox Sports bye list · carried: Dallas Sports Journal · StatPro grades (2 Dec) · league file · archive"
  }
 }
