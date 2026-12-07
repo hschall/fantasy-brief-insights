@@ -1,17 +1,17 @@
 {
  "schema": 1,
  "edition": {
-  "id": "1325565673-w13-20261206T2228Z",
+  "id": "1325565673-w13-20261207T1322Z",
   "leagueId": "1325565673",
   "leagueName": "IPADE Football Leagu",
   "teamName": "Bloodsports",
   "label": "IPADE EDITION",
   "week": 13,
   "record": "3–9",
-  "dateline": "SUNDAY, DECEMBER 6, 2026",
-  "time": "16:28",
+  "dateline": "MONDAY, DECEMBER 7, 2026",
+  "time": "07:22",
   "state": "GAMES UNDER WAY",
-  "generatedAt": "2026-12-06T22:28:32Z",
+  "generatedAt": "2026-12-07T13:22:23Z",
   "dryRun": false
  },
  "chart": {
@@ -22,38 +22,38 @@
  "front": {
   "lead": {
    "kicker": "SUNDAY NIGHT",
-   "headline": "Daniels left in a walking boot; Odunze and Golden carried the day",
-   "deck": "Your only quarterback hurt his ankle on the second play. You lead 92-78 with Boswell and Pickens to come; Week 14 is the question.",
-   "byline": "Fantasy Brief · Sunday 16:00 CDMX",
-   "dateline": "MEXICO CITY, Sun 6 Dec —",
-   "body": "Bad news first: Jayden Daniels was carted off on Washington's second play with a left ankle injury, came back briefly, and was ruled out at halftime with -0.1; he left the stadium in a walking boot and there is no timeline. You roster no other quarterback, and Week 14 — the last regular-season week — is Houston at Washington. Chris Rodriguez managed 3.2 while Ameer Abdullah out-carried him. Then the good news: Rome Odunze scored 29.9 and Matthew Golden 25.6, both Packers played, and you lead Team 13 92.0 to 78.1 (65%). The brief had told you to bench Odunze for Ollie Gordon; you didn't, and Gordon has 5.6. If Daniels is ruled out, Jordan Love — on waivers until Wednesday 02:00 — is the fallback.",
+   "headline": "Daniels' ankle is tested today; Pickens needs 3.49 tonight",
+   "deck": "Your only quarterback left in the first quarter. Odunze and Golden kept you within 3.5 with Pickens to play.",
+   "byline": "Fantasy Brief · Monday 07:00 CDMX",
+   "dateline": "MEXICO CITY, Mon 7 Dec —",
+   "body": "Bad news first: Jayden Daniels scored -0.1 after his left ankle was rolled up in the first quarter. X-rays were negative and he has more tests today, but he left in a walking boot, Washington opened as 3.5-point home underdogs to Houston, and you roster no other quarterback. Matthew Golden aggravated his ankle and returned; Ollie Gordon, on your bench, sat the second half with his. Chris Rodriguez managed 3.2. Odunze's 29.9 and Golden's 25.6 kept you in it: Team 13 are done at 103.48, you have 100.00, and George Pickens needs 3.49 at Seattle tonight (ESPN 94%). Before Wednesday's 02:00 waiver run, claim Jordan Love unless Washington clear Daniels by Tuesday night; when Week 14 opens, Pickens goes to the bench for Dallas' bye.",
    "players": [
     {
      "playerId": 4426348,
      "name": "Jayden Daniels",
-     "caption": "QB · Washington. Ankle, walking boot; -0.1.",
+     "caption": "QB · Washington. Ankle; X-rays negative, tests today.",
      "logo": "wsh"
     },
     {
-     "playerId": 4431299,
-     "name": "Rome Odunze",
-     "caption": "WR · Chicago. 29.9 — the start the brief wanted to bench.",
-     "logo": "chi"
+     "playerId": 4426354,
+     "name": "George Pickens",
+     "caption": "FLEX · Dallas. Needs 3.49 tonight.",
+     "logo": "dal"
     }
    ]
   },
   "matchup": {
    "me": {
     "name": "Bloodsports",
-    "live": 92,
-    "proj": 117.5
+    "live": 100,
+    "proj": 114.9
    },
    "them": {
     "name": "Team 13",
-    "live": 81.14,
-    "proj": 109.6
+    "live": 103.48,
+    "proj": 103.5
    },
-   "winProb": 0.66,
+   "winProb": 0.94,
    "slots": [
     {
      "slot": "QB",
@@ -68,7 +68,7 @@
      "theirs": {
       "id": 3918298,
       "name": "Allen",
-      "value": 10,
+      "value": 21.7,
       "final": true
      }
     },
@@ -170,7 +170,7 @@
      "theirs": {
       "id": 3915416,
       "name": "Moore",
-      "value": 1.8,
+      "value": 7.5,
       "final": true
      }
     },
@@ -181,14 +181,14 @@
       "name": "Bills D/ST",
       "pos": "DST",
       "proj": 7.8,
-      "value": 4,
+      "value": 5,
       "final": true
      },
      "theirs": {
       "id": -16034,
       "name": "Texans D/ST",
-      "value": 7,
-      "final": false
+      "value": 5,
+      "final": true
      }
     },
     {
@@ -198,8 +198,8 @@
       "name": "Boswell",
       "pos": "K",
       "proj": 8.1,
-      "value": 8.1,
-      "final": false
+      "value": 7,
+      "final": true
      },
      "theirs": {
       "id": 3055899,
@@ -263,17 +263,17 @@
   }
  },
  "doFirst": {
-  "headline": "Nothing tonight; two moves when Week 14 opens",
-  "deck": "The lineup is the projection lineup; Boswell and Pickens play on.",
+  "headline": "Love by Tuesday night unless Daniels is cleared; Pickens out for Week 14",
+  "deck": "Nothing to change tonight — Pickens is the only starter left.",
   "cards": [
    {
-    "id": "w14-love-if-daniels-out",
-    "headline": "If Daniels is out, Love for Tuten",
-    "reason": "Daniels' ankle (ESPN 6 Dec); Love 344 yards and 3 TD today. Claims clear Wed 02:00 CDMX.",
+    "id": "w14-love-unless-daniels-cleared",
+    "headline": "Love, unless Daniels is cleared",
+    "reason": "Daniels' ankle: tests today, walking boot; no backup on the roster. Claims clear Wed 02:00 CDMX.",
     "rows": [
      {
       "label": "IF",
-      "value": "Daniels ruled out for Week 14"
+      "value": "Washington have not cleared Daniels by Tuesday night"
      },
      {
       "label": "THE DROP",
@@ -304,7 +304,7 @@
    {
     "id": "w14-pickens-bye",
     "headline": "Dallas' bye: Pickens out, Wilson or Rice in",
-    "reason": "Dallas and Arizona are the Week 14 byes (CBS schedule).",
+    "reason": "Dallas and Arizona are the Week 14 byes (league file).",
     "rows": [
      {
       "label": "COVER",
@@ -335,11 +335,11 @@
     }
    }
   ],
-  "note": "When Week 14 opens: bench Pickens (Dallas bye) for the higher of Wilson and Rice. If Daniels is ruled out: Love for Tuten — claim by Tue night, or add him free after Wednesday if the ankle is only uncertain.",
+  "note": "Tuesday night: claim Jordan Love (drop Tuten if he's out again, else Rice) unless Washington clear Daniels. When Week 14 opens: bench Pickens for the higher of Wilson and Rice.",
   "empty": null
  },
  "roster": {
-  "deck": "The lineup as set is the projection lineup; only Boswell and Pickens are still unlocked, and neither carries a designation.",
+  "deck": "The lineup as set is the projection lineup; Pickens is the only starter left and nothing on the bench can replace him tonight.",
   "asSet": 116.4,
   "best": 116.4,
   "lines": [
@@ -358,12 +358,12 @@
     "normalEstimated": false,
     "pct": 10,
     "tag": "FAVORABLE",
-    "reason": "Ankle injury on the 2nd play; ruled out at half",
+    "reason": "Rolled up in the 1st quarter; walking boot",
     "sheet": {
      "slotLine": "STARTING · QB",
      "opponent": "WSH @ TEN",
      "kickoff": "Sun 12:00",
-     "deck": "Left on the 2nd play with an ankle; walking boot.",
+     "deck": "Ankle; X-rays negative, tests today.",
      "verdict": {
       "kind": "START",
       "text": "START"
@@ -501,8 +501,8 @@
       "touches": 5,
       "eff": -0.02,
       "share": null,
-      "posAvgTouches": 28.8,
-      "posAvgEff": 0.48,
+      "posAvgTouches": 38.1,
+      "posAvgEff": 0.32,
       "posAvgShare": null
      },
      "shareKey": null,
@@ -523,7 +523,7 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "QUESTIONABLE — left ankle, stepped on by his own tackle on the 2nd play; ruled out at halftime; walking boot (ESPN 19:45Z; Rotoballer)",
+       "value": "QUESTIONABLE — left ankle, rolled up in the first quarter; X-rays negative, more tests Monday (NBC 00:42Z 7 Dec); left in a walking boot (Rotoballer)",
        "style": "plain"
       },
       {
@@ -533,12 +533,12 @@
       },
       {
        "label": "VS PROJECTION",
-       "value": "Not priced. The injury happened in-game today; ESPN will price it in Week 14's number once Washington report. Until then, believe the boot.",
+       "value": "Not priced. The injury came in-game Sunday; Week 14's number will price it once Washington report. Until then, believe the boot and the betting line.",
        "style": "priced"
       },
       {
        "label": "CHECKED",
-       "value": "Sun 6 Dec 16:00: ESPN Daniels story (19:45Z); NBC Sports player notes (carted, returned, questionable again, boot); Rotoballer; Rotowire",
+       "value": "Mon 7 Dec 07:00: NBC 'Daniels' (ankle) X-rays negative, more tests Mon' (00:42Z 7 Dec); CBS/Rotowire 'awaits injury timeline' (6 Dec); SI Week 14 opening odds (7 Dec): Washington +3.5 vs Houston, a line that expects Mariota",
        "style": "italic"
       }
      ],
@@ -556,7 +556,7 @@
        }
       ]
      },
-     "logic": "Injury exit — the start can't be graded on -0.1. What matters is Week 14 vs Houston: no imaging yet, and you roster no backup. Would change: Washington say early in the week he will play.",
+     "logic": "Injury exit — the start can't be graded on -0.1. What matters is Week 14 vs Houston: tests today, and the line expects Mariota. Would change: Washington clear him before Tuesday night.",
      "next": {
       "playerId": 4047365,
       "surname": "Jacobs"
@@ -578,7 +578,7 @@
     "normalEstimated": false,
     "pct": -9,
     "tag": "TOUGH",
-    "reason": "Played through the finger; 18 carries",
+    "reason": "Played on the finger; 18 carries for 69",
     "sheet": {
      "slotLine": "STARTING · RB",
      "opponent": "GB @ NO",
@@ -655,9 +655,9 @@
       "touches": 22,
       "eff": 0.49,
       "share": 0.72,
-      "posAvgTouches": 15.3,
-      "posAvgEff": 0.72,
-      "posAvgShare": 0.69
+      "posAvgTouches": 18.0,
+      "posAvgEff": 0.7,
+      "posAvgShare": 0.663
      },
      "shareKey": "carries",
      "series": {
@@ -681,12 +681,12 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE — played through the finger injury; no new injury (Packers.com in-game)",
+       "value": "ACTIVE — played on the surgically repaired finger; no new injury (Packers.com game notes)",
        "style": "plain"
       },
       {
        "label": "ROLE",
-       "value": "18 carries, 4 targets today (archive) — the lead role, which answers the ROLE_DOWN flag (it came from games he missed)",
+       "value": "18 carries for 69 yards (Packers.com) — the lead role answers the ROLE_DOWN flag, which came from games he missed",
        "style": "plain"
       },
       {
@@ -696,12 +696,12 @@
       },
       {
        "label": "PASSER",
-       "value": "Jordan Love, 344 yards and 3 TD (WTMJ)",
+       "value": "Jordan Love (57-yard TD to Watson; Packers.com)",
        "style": "plain"
       },
       {
        "label": "CHECKED",
-       "value": "Sun 6 Dec 16:00: Packers.com in-game updates; WTMJ final 33-20",
+       "value": "Mon 7 Dec 07:00: Packers.com game notes (6 Dec); NBC 'Josh Jacobs (finger) slated to start' (6 Dec)",
        "style": "italic"
       }
      ],
@@ -719,7 +719,7 @@
        }
       ]
      },
-     "logic": "13.6 projected, scored 10.7. The questionable tag didn't cost snaps. Week 14 vs Buffalo.",
+     "logic": "10.7 on 13.6, the projection's start with no challenger on the bench. Week 14 vs Buffalo. Would change: a new finger report this week.",
      "next": {
       "playerId": 4362619,
       "surname": "Rodriguez"
@@ -741,12 +741,12 @@
     "normalEstimated": false,
     "pct": -20,
     "tag": "TOUGH",
-    "reason": "Abdullah led JAX 12 carries to 7 in a 27-9 loss",
+    "reason": "22 yards on 8 touches in a 27-9 loss",
     "sheet": {
      "slotLine": "STARTING · RB",
      "opponent": "JAX @ CHI",
      "kickoff": "Sun 12:00",
-     "deck": "Final 3.2; Abdullah out-carried him.",
+     "deck": "Final 3.2; Abdullah led the backfield.",
      "verdict": {
       "kind": "START",
       "text": "START"
@@ -907,9 +907,9 @@
       "touches": 8,
       "eff": 0.4,
       "share": 0.368,
-      "posAvgTouches": 15.3,
-      "posAvgEff": 0.72,
-      "posAvgShare": 0.69
+      "posAvgTouches": 18.0,
+      "posAvgEff": 0.7,
+      "posAvgShare": 0.663
      },
      "shareKey": "carries",
      "series": {
@@ -933,27 +933,27 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE — played, no injury reported",
+       "value": "ACTIVE — played, no injury",
        "style": "plain"
       },
       {
        "label": "ROLE",
-       "value": "7 carries for 17 yards, 1 target (archive) — the ROLE_UP did not hold today",
+       "value": "22 yards on 8 touches (NBC 6 Dec) — the ROLE_UP flag did not hold",
        "style": "plain"
       },
       {
        "label": "COMPETITION",
-       "value": "Tuten OUT (did not play, ESPN recap); Ameer Abdullah led with 12 carries for 51 yards (NerdSports)",
+       "value": "Tuten out (Jaguars.com 4 Dec); Ameer Abdullah led the backfield (carried, NerdSports)",
        "style": "plain"
       },
       {
        "label": "PASSER",
-       "value": "Trevor Lawrence, 18 of 38 with 3 interceptions (NerdSports)",
+       "value": "Trevor Lawrence",
        "style": "plain"
       },
       {
        "label": "CHECKED",
-       "value": "Sun 6 Dec 16:00: ESPN recap Bears 27-9; NerdSports recap",
+       "value": "Mon 7 Dec 07:00: NBC 'Chris Rodriguez held to 22 yards on eight touches' (6 Dec); Jaguars.com quick hits (4 Dec)",
        "style": "italic"
       }
      ],
@@ -971,7 +971,7 @@
        }
       ]
      },
-     "logic": "12.6 projected, scored 3.2. One week never overrides the projection, but the role question is real once Taylor returns: he becomes your fourth back.",
+     "logic": "Started by projection (12.6) and scored 3.2 — a miss the projection made, not an override. With Taylor back he drops to fourth back. Would change: Tuten out again and Rodriguez leading the carries.",
      "next": {
       "playerId": 4701936,
       "surname": "Golden"
@@ -998,7 +998,7 @@
      "slotLine": "STARTING · WR",
      "opponent": "GB @ NO",
      "kickoff": "Sun 12:00",
-     "deck": "Final 25.6, ankle no issue.",
+     "deck": "Final 25.6; ankle flared, he returned.",
      "verdict": {
       "kind": "START",
       "text": "START"
@@ -1156,9 +1156,9 @@
       "touches": 9,
       "eff": 2.84,
       "share": 0.36,
-      "posAvgTouches": 6.8,
-      "posAvgEff": 2.24,
-      "posAvgShare": 0.313
+      "posAvgTouches": 8.1,
+      "posAvgEff": 1.8,
+      "posAvgShare": 0.293
      },
      "shareKey": "targets",
      "series": {
@@ -1182,27 +1182,27 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE — played through the ankle; first-quarter TD (Packers.com in-game)",
+       "value": "ACTIVE — briefly left after aggravating a pre-existing ankle injury, then returned (Packers.com game notes)",
        "style": "plain"
       },
       {
        "label": "ROLE",
-       "value": "9 targets, 6 catches, 136 yards and a TD (archive)",
+       "value": "6 catches, 136 yards and a TD (Packers.com)",
        "style": "plain"
       },
       {
        "label": "COMPETITION",
-       "value": "Tucker Kraft and Christian Watson",
+       "value": "Christian Watson (57-yard TD) and Tucker Kraft",
        "style": "plain"
       },
       {
        "label": "PASSER",
-       "value": "Jordan Love, 344 yards and 3 TD (WTMJ)",
+       "value": "Jordan Love",
        "style": "plain"
       },
       {
        "label": "CHECKED",
-       "value": "Sun 6 Dec 16:00: Packers.com in-game updates; WTMJ final",
+       "value": "Mon 7 Dec 07:00: Packers.com game notes (6 Dec); The Big Lead Week 14 ranks (7 Dec): WR4 vs Buffalo",
        "style": "italic"
       }
      ],
@@ -1220,7 +1220,7 @@
        }
       ]
      },
-     "logic": "16.1 projected, scored 25.6. Nothing to change.",
+     "logic": "25.6 on 16.1: the projection's start. The ankle is the Week 14 question — he came back Sunday. Would change: limited or no practice by Thursday.",
      "next": {
       "playerId": 4431299,
       "surname": "Odunze"
@@ -1242,7 +1242,7 @@
     "normalEstimated": false,
     "pct": 6,
     "tag": "NEUTRAL",
-    "reason": "Two TDs from Caleb Williams in the rain",
+    "reason": "Two TDs, career-high 129 yards from Caleb Williams",
     "sheet": {
      "slotLine": "STARTING · WR",
      "opponent": "CHI vs JAX",
@@ -1254,6 +1254,7 @@
      },
      "flags": [
       "ROLE_UP",
+      "PASSER_QUESTIONABLE",
       "QB_CHANGE"
      ],
      "figures": {
@@ -1408,9 +1409,9 @@
       "touches": 7,
       "eff": 4.27,
       "share": 0.292,
-      "posAvgTouches": 6.8,
-      "posAvgEff": 2.24,
-      "posAvgShare": 0.313
+      "posAvgTouches": 8.1,
+      "posAvgEff": 1.8,
+      "posAvgShare": 0.293
      },
      "shareKey": "targets",
      "series": {
@@ -1439,22 +1440,22 @@
       },
       {
        "label": "ROLE",
-       "value": "7 targets, 5 catches, 129 yards and 2 TDs in the rain (NerdSports; archive)",
+       "value": "Two TDs and a career-high 129 yards (NBC 6 Dec)",
        "style": "plain"
       },
       {
        "label": "COMPETITION",
-       "value": "Luther Burden III and Kalif Raymond; Loveland out",
+       "value": "Luther Burden 5 for 35 (NBC); Kalif Raymond",
        "style": "plain"
       },
       {
        "label": "PASSER",
-       "value": "Caleb Williams, 17 of 34, 3 TD; played with a minor finger injury (ESPN recap)",
+       "value": "Caleb Williams played through the questionable tag: 234 yards, 3 TD in the rain (NBC 6 Dec)",
        "style": "plain"
       },
       {
        "label": "CHECKED",
-       "value": "Sun 6 Dec 16:00: NerdSports and ESPN recaps",
+       "value": "Mon 7 Dec 07:00: NBC Odunze, Caleb Williams and Burden recaps (6 Dec)",
        "style": "italic"
       }
      ],
@@ -1472,7 +1473,7 @@
        }
       ]
      },
-     "logic": "11.3 projected against Gordon's 13.6, a 2.3 projection gap; the outcome went the other way by 24+. One week doesn't override the projection — but this call is graded WRONG on its outcome.",
+     "logic": "The brief's projection call (Gordon by 2.3) lost by 24.3; one week never overrides a projection, but this call closes WRONG. Week 14 at Miami. Would change: nothing to change — he starts.",
      "next": {
       "playerId": 4361050,
       "surname": "Likely"
@@ -1494,7 +1495,7 @@
     "normalEstimated": false,
     "pct": -10,
     "tag": "TOUGH",
-    "reason": "11 targets — the groin quiet spell is over",
+    "reason": "11 targets — the groin-limited spell is over",
     "sheet": {
      "slotLine": "STARTING · TE",
      "opponent": "NYG vs SF",
@@ -1660,9 +1661,9 @@
       "touches": 11,
       "eff": 1.7,
       "share": 0.344,
-      "posAvgTouches": 5.6,
-      "posAvgEff": 1.9,
-      "posAvgShare": 0.256
+      "posAvgTouches": 6.1,
+      "posAvgEff": 1.78,
+      "posAvgShare": 0.242
      },
      "shareKey": "targets",
      "series": {
@@ -1686,27 +1687,27 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE — played, no injury (Statmuse)",
+       "value": "ACTIVE — played, no injury (theScore box score)",
        "style": "plain"
       },
       {
        "label": "ROLE",
-       "value": "11 targets, 7 catches, 57 yards, a TD (Statmuse; archive) — answers the ROLE_DOWN flag from two groin-limited weeks",
+       "value": "7 catches on 11 targets, 57 yards and a TD (theScore) — answers the ROLE_DOWN flag from two groin-limited weeks",
        "style": "plain"
       },
       {
        "label": "COMPETITION",
-       "value": "Nabers played (6 targets); Fields 7 targets",
+       "value": "Malik Nabers and Malachi Fields both active; Darnell Mooney 5% in Week 12",
        "style": "plain"
       },
       {
        "label": "PASSER",
-       "value": "J.J. McCarthy, 19 of 34, 2 TD",
+       "value": "J.J. McCarthy, 19 of 34 for 238, 2 TD, 2 INT (theScore)",
        "style": "plain"
       },
       {
        "label": "CHECKED",
-       "value": "Sun 6 Dec 16:00: Statmuse SF 33, NYG 23",
+       "value": "Mon 7 Dec 07:00: theScore box score, 49ers 33-23; The Big Lead Week 14 ranks (7 Dec): TE2 at Seattle",
        "style": "italic"
       }
      ],
@@ -1724,7 +1725,7 @@
        }
       ]
      },
-     "logic": "11.2 projected, scored 18.7. The ROLE_DOWN flag is answered.",
+     "logic": "18.7 on 11.2: the projection's start, and 11 targets answers the ROLE_DOWN flag. Week 14 at Seattle; TE2 in The Big Lead. Would change: a new groin report this week.",
      "next": {
       "playerId": 4426354,
       "surname": "Pickens"
@@ -1746,12 +1747,12 @@
     "normalEstimated": false,
     "pct": 6,
     "tag": "NEUTRAL",
-    "reason": "Ferguson out (priced); Dallas bye next week",
+    "reason": "Ferguson out (priced); needs 3.5 for the win",
     "sheet": {
      "slotLine": "STARTING · FLEX",
      "opponent": "DAL @ SEA",
      "kickoff": "Mon 19:15",
-     "deck": "Start Monday; bye in Week 14.",
+     "deck": "Start tonight; bye in Week 14.",
      "verdict": {
       "kind": "START",
       "text": "START"
@@ -1931,7 +1932,7 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE — no designation",
+       "value": "ACTIVE — on neither team's final report (Seahawks.com 5 Dec)",
        "style": "plain"
       },
       {
@@ -1941,17 +1942,17 @@
       },
       {
        "label": "COMPETITION",
-       "value": "Jake Ferguson OUT, knee and ankle, no practice all week (Seahawks.com 5 Dec) — ~2 targets vacated, already in the projection; CeeDee Lamb 38%",
+       "value": "Jake Ferguson OUT, knee/ankle, no practice Thursday to Saturday (Seahawks.com 5 Dec) — already in the projection; CeeDee Lamb 38%",
        "style": "plain"
       },
       {
        "label": "PASSER",
-       "value": "Dak Prescott",
+       "value": "Dak Prescott — not on the report",
        "style": "plain"
       },
       {
        "label": "CHECKED",
-       "value": "Sun 6 Dec 16:00: Seahawks.com Week 13 injury report (5 Dec); no Sunday Cowboys news found",
+       "value": "Mon 7 Dec 07:00: Seahawks.com final Week 13 report (5 Dec). An on3 'Pickens surprisingly listed on Monday injury report' story is from the 2025 Thanksgiving week — ignored",
        "style": "italic"
       }
      ],
@@ -1969,7 +1970,7 @@
        }
       ]
      },
-     "logic": "14.9 projected at FLEX; no challenger has a game left. Would change: inactive Monday at 17:45.",
+     "logic": "The projection starts him at FLEX and nothing on the bench can play tonight. Needs 3.5 to win the week. Would change: an inactive before 17:45 CDMX — and even then there is no cover.",
      "next": {
       "playerId": -16002,
       "surname": "Bills D/ST"
@@ -1991,12 +1992,12 @@
     "normalEstimated": false,
     "pct": 2,
     "tag": "NEUTRAL",
-    "reason": "Live vs DeVito's Patriots",
+    "reason": "Lost 26-24 to DeVito's Patriots",
     "sheet": {
      "slotLine": "STARTING · D/ST",
      "opponent": "BUF @ NE",
      "kickoff": "Sun 15:25",
-     "deck": "Playing: 4.0.",
+     "deck": "Final 5; the Rams scored 6.",
      "verdict": {
       "kind": "START",
       "text": "START"
@@ -2055,12 +2056,12 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "Playing",
+       "value": "Played — final",
        "style": "plain"
       },
       {
        "label": "CHECKED",
-       "value": "Sun 6 Dec 16:00: Bills–Patriots live coverage (VAVEL; Boston.com)",
+       "value": "Mon 7 Dec 07:00: NBC Allen recap (Patriots 26-24)",
        "style": "italic"
       }
      ],
@@ -2078,7 +2079,7 @@
        }
       ]
      },
-     "logic": "7.8 projected; the dropped Rams scored 6 final.",
+     "logic": "5 on 7.8. The claim's falsifier fired: the dropped Rams scored 6. Week 14 at Green Bay. Would change: a free defence projecting 2+ higher next week.",
      "next": {
       "playerId": 17372,
       "surname": "Boswell"
@@ -2100,12 +2101,12 @@
     "normalEstimated": false,
     "pct": -18,
     "tag": "TOUGH",
-    "reason": "No Steelers designation; plays Houston 19:20",
+    "reason": "Kicked the game-winner in a 13-10 game",
     "sheet": {
      "slotLine": "STARTING · K",
      "opponent": "PIT vs HOU",
      "kickoff": "Sun 19:20",
-     "deck": "Start tonight.",
+     "deck": "Final 7, with the winner.",
      "verdict": {
       "kind": "START",
       "text": "START"
@@ -2174,12 +2175,12 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE — no Steelers designation (Steelers Depot projected inactives 5 Dec). A CBS headline 'Steelers rule out Boswell' is from December 2020 and does not apply",
+       "value": "Played — final",
        "style": "plain"
       },
       {
        "label": "CHECKED",
-       "value": "Sun 6 Dec 16:00: Steelers Depot (5 Dec); CBS Pittsburgh article checked — dated 26 Dec 2020",
+       "value": "Mon 7 Dec 07:00: NBC SNF recap (Steelers 13-10); FOX box score headline 'Boswell's winning FG lifts Pittsburgh'",
        "style": "italic"
       }
      ],
@@ -2197,7 +2198,7 @@
        }
       ]
      },
-     "logic": "8.1 projected. Zvada scored 4; Boswell needs 5+ to win the open thesis.",
+     "logic": "7 on 8.1 and the open thesis closes RIGHT. Would change: a free kicker projecting 2+ higher in Week 14.",
      "next": {
       "playerId": 4711533,
       "surname": "Gordon"
@@ -2219,12 +2220,12 @@
     "normalEstimated": false,
     "pct": 3,
     "tag": "NEUTRAL",
-    "reason": "Miami trail Denver",
+    "reason": "Hurt on the 2nd drive; questionable for Week 14",
     "sheet": {
      "slotLine": "BENCH · RB",
      "opponent": "MIA @ DEN",
      "kickoff": "Sun 15:05",
-     "deck": "Benched; 5.6 so far.",
+     "deck": "Bench; ankle, sat the second half.",
      "verdict": {
       "kind": "BENCH",
       "text": "BENCH"
@@ -2369,7 +2370,14 @@
      ],
      "current": {
       "week": 13,
-      "proj": 13.6
+      "proj": 13.6,
+      "pts": 5.6,
+      "touches": 9,
+      "eff": 0.62,
+      "share": 0.636,
+      "posAvgTouches": 18.0,
+      "posAvgEff": 0.7,
+      "posAvgShare": 0.663
      },
      "shareKey": "carries",
      "series": {
@@ -2393,27 +2401,32 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE — playing, no injury (VAVEL live)",
+       "value": "HURT IN-GAME — ankle on the 2nd drive, returned for the 3rd, did not play the 2nd half; NBC calls him questionable for Week 14 vs Chicago (01:59Z 7 Dec)",
        "style": "plain"
       },
       {
        "label": "ROLE",
-       "value": "89% of Miami's backfield in Week 12 (archive); 7 carries and 2 targets so far",
+       "value": "7 carries for 32 and 2 catches for 4 before the injury (NBC); 89% of the backfield in Week 12 (archive)",
        "style": "plain"
       },
       {
        "label": "COMPETITION",
-       "value": "Achane out (carried); Jaylen Wright 11%",
+       "value": "Kaytron Allen and Jaylen Wright split the second half (NBC 7 Dec); Achane out",
        "style": "plain"
       },
       {
        "label": "PASSER",
-       "value": "Kyle McCord",
+       "value": "Kyle McCord — priced",
        "style": "plain"
       },
       {
+       "label": "VS PROJECTION",
+       "value": "Not priced. The ankle happened Sunday; Week 14's projection will price it once Miami report. Believe the practice report.",
+       "style": "priced"
+      },
+      {
        "label": "CHECKED",
-       "value": "Sun 6 Dec 16:00: VAVEL live (Broncos 13-3 in the 2nd)",
+       "value": "Mon 7 Dec 07:00: NBC 'Ollie Gordon (ankle) sits out 2nd half in Week 13' (01:59Z); theScore Broncos 41-10",
        "style": "italic"
       }
      ],
@@ -2447,7 +2460,7 @@
        }
       ]
      },
-     "logic": "13.6 projected; the brief's call to start him lost to Odunze. No override was made by you, and none should be read into one result.",
+     "logic": "Benched by projection; 5.6 before an injury exit, not gradable. With Taylor back he is depth for Week 14. Would change: a full practice by Thursday and Taylor or Jacobs hurt.",
      "next": {
       "playerId": 4428331,
       "surname": "Rice"
@@ -2597,9 +2610,9 @@
       "touches": 7,
       "eff": 1.31,
       "share": 0.184,
-      "posAvgTouches": 6.8,
-      "posAvgEff": 2.24,
-      "posAvgShare": 0.313
+      "posAvgTouches": 8.1,
+      "posAvgEff": 1.8,
+      "posAvgShare": 0.293
      },
      "shareKey": "targets",
      "series": {
@@ -2623,17 +2636,17 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE — played Thursday",
+       "value": "ACTIVE — played Thursday; no current injury (NBC 04:50Z 4 Dec)",
        "style": "plain"
       },
       {
        "label": "ROLE",
-       "value": "5 targets, 21% in Week 12; 4 catches Thursday (Fantasy Footballers)",
+       "value": "4 of 7 targets for 52 (NBC 4 Dec); short-area work for the fourth straight game",
        "style": "plain"
       },
       {
        "label": "COMPETITION",
-       "value": "Josh Downs drew 10 targets Thursday and is now Kansas City's emphasis (carried, NBC 4 Dec); Kelce 29%",
+       "value": "Josh Downs led Kansas City with 10 targets, 8 catches, 86 yards (NBC 4 Dec); Kelce 29% in Week 12",
        "style": "plain"
       },
       {
@@ -2643,7 +2656,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Sun 6 Dec 16:00: Fantasy Footballers 'Four catches in Week 13 win'",
+       "value": "Mon 7 Dec 07:00: NBC 'Modest returns for Rashee Rice as Downs erupts' (04:50Z 4 Dec)",
        "style": "italic"
       }
      ],
@@ -2677,7 +2690,7 @@
        }
       ]
      },
-     "logic": "10.3 projected, benched by projection. A Pickens-bye cover candidate in Week 14.",
+     "logic": "Benched by projection; 9.2 would not have moved anyone out. Week 14 at Cincinnati as a Pickens-bye cover. Would change: Golden out, which starts both covers.",
      "next": {
       "playerId": 4242335,
       "surname": "Taylor"
@@ -2890,7 +2903,7 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE — on bye",
+       "value": "ACTIVE — on bye; no injury news",
        "style": "plain"
       },
       {
@@ -2905,12 +2918,12 @@
       },
       {
        "label": "PASSER",
-       "value": "Anthony Richardson — Colts used the bye 'contemplating how to deploy the Richardson-Taylor combination' (TSN 3 Dec)",
+       "value": "Anthony Richardson — 'somewhat limited vision' in his right eye (NBC 29 Nov), still the starter",
        "style": "plain"
       },
       {
        "label": "CHECKED",
-       "value": "Sun 6 Dec 16:00: TSN/AP Colts bye story (3 Dec); no injury",
+       "value": "Mon 7 Dec 07:00: NBC Colts player news — Richardson eye note (29 Nov); no Taylor item since November",
        "style": "italic"
       }
      ],
@@ -2944,7 +2957,7 @@
        }
       ]
      },
-     "logic": "0.0 on bye; starts in Week 14.",
+     "logic": "Bye week — nothing to grade. Back as RB1 at Philadelphia. Would change: a Colts injury report naming him.",
      "next": {
       "playerId": 4569618,
       "surname": "Wilson"
@@ -3146,27 +3159,27 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE — on bye",
+       "value": "ACTIVE — on bye; no injury news since his concussion clearance (NBC 15 Nov)",
        "style": "plain"
       },
       {
        "label": "ROLE",
-       "value": "5 targets, 28% of the Jets' in Week 12 (archive)",
+       "value": "5 targets, 28% of the Jets', in Week 12 (archive)",
        "style": "plain"
       },
       {
        "label": "COMPETITION",
-       "value": "Omar Cooper Jr. OUT (carried) — ~11 targets a week vacated, in his favour",
+       "value": "Omar Cooper Jr. out (ankle; NBC 18–20 Nov, carried) — ~11 targets a week vacated, in his favour",
        "style": "plain"
       },
       {
        "label": "PASSER",
-       "value": "Geno Smith",
+       "value": "Geno Smith — cleared from his ankle injury 20 Nov (NBC); nothing newer",
        "style": "plain"
       },
       {
        "label": "CHECKED",
-       "value": "Sun 6 Dec 16:00: Jets search — only December 2025 shutdown stories (old season, ignored); Fantasy Footballers Week 12 note current",
+       "value": "Mon 7 Dec 07:00: NBC Garrett Wilson player news (latest 15 Nov); Jets QB search (Geno Smith cleared 20 Nov). December 2025 'shut down' stories are last season — ignored",
        "style": "italic"
       }
      ],
@@ -3200,7 +3213,7 @@
        }
       ]
      },
-     "logic": "0.0 on bye; the Pickens-bye cover.",
+     "logic": "Bye week. Back vs Denver and the first cover for Pickens' bye. Would change: a Jets injury report naming him.",
      "next": {
       "playerId": 4882093,
       "surname": "Tuten"
@@ -3222,7 +3235,7 @@
     "normalEstimated": false,
     "pct": -100,
     "tag": "AVOID",
-    "reason": "Out (ankle/foot); did not play",
+    "reason": "Out (ankle/foot) two straight weeks",
     "sheet": {
      "slotLine": "BENCH · RB",
      "opponent": "JAX @ CHI",
@@ -3391,7 +3404,7 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "OUT — did not play (ESPN recap)",
+       "value": "OUT — ruled out Friday, did not play (Jaguars.com 4 Dec); no Week 14 update yet",
        "style": "plain"
       },
       {
@@ -3401,7 +3414,7 @@
       },
       {
        "label": "COMPETITION",
-       "value": "Abdullah 12 carries, Rodriguez 7 today (NerdSports)",
+       "value": "Abdullah led; Rodriguez 22 yards on 8 touches (NBC 6 Dec)",
        "style": "plain"
       },
       {
@@ -3411,7 +3424,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Sun 6 Dec 16:00: ESPN recap; NerdSports recap",
+       "value": "Mon 7 Dec 07:00: NBC Tuten notes (latest 4 Dec, 'Jags rule out Tuten'); Jaguars.com Friday quick hits (4 Dec)",
        "style": "italic"
       }
      ],
@@ -3445,15 +3458,15 @@
        }
       ]
      },
-     "logic": "0.0, out. If ruled out for Week 14, the seat goes to a quarterback.",
+     "logic": "Out, so benched. If Jacksonville rule him out again he is the drop for Love. Would change: full practice by Wednesday.",
      "next": null
     }
    }
   ]
  },
  "wire": {
-  "headline": "No add for depth; Love is the quarterback fallback",
-  "deck": "Twenty screened, all pass except Mariota (watch). Love is not on the screen, but he is the Daniels insurance.",
+  "headline": "One claim to consider: Love, for Daniels",
+  "deck": "22 screened: all pass except Mariota (watch, the free fallback). Love is not on the screen, but he is the quarterback answer.",
   "candidates": [
    {
     "playerId": 4036378,
@@ -3470,12 +3483,12 @@
     "normalEstimated": false,
     "pct": -4,
     "tag": "NEUTRAL",
-    "reason": "344 yards, 3 TD today; dropped by a rival for Goff",
+    "reason": "QB6 vs Buffalo (The Big Lead); a rival dropped him for Goff",
     "sheet": {
      "slotLine": "FREE AGENT · QB",
      "opponent": "GB @ NO",
      "kickoff": "Sun 12:00",
-     "deck": "Daniels insurance — act only on Daniels' news.",
+     "deck": "Claim him unless Washington clear Daniels by Tuesday night.",
      "verdict": {
       "kind": "WATCH",
       "text": "WATCH — NOT ADDING THIS WEEK"
@@ -3618,8 +3631,8 @@
       "touches": 31,
       "eff": 0.74,
       "share": null,
-      "posAvgTouches": 28.8,
-      "posAvgEff": 0.48,
+      "posAvgTouches": 38.1,
+      "posAvgEff": 0.32,
       "posAvgShare": null
      },
      "shareKey": null,
@@ -3645,12 +3658,12 @@
       },
       {
        "label": "ROLE",
-       "value": "Green Bay's starter: 344 yards and 3 TD at New Orleans (WTMJ)",
+       "value": "Green Bay's starter; 344 yards and 3 TD at New Orleans",
        "style": "plain"
       },
       {
        "label": "CHECKED",
-       "value": "Sun 6 Dec 16:00: WTMJ final; activity log (Furia Regia drop 4 Dec)",
+       "value": "Mon 7 Dec 07:00: The Big Lead Week 14 ranks (QB6 vs BUF, 7 Dec); activity log (Furia Regia drop, 4 Dec); league file clearsAt Wed 08:00Z",
        "style": "italic"
       },
       {
@@ -3660,7 +3673,7 @@
       },
       {
        "label": "ADD IF",
-       "value": "Daniels ruled out for Week 14",
+       "value": "Washington do not clear Daniels for Week 14 by Tuesday night",
        "style": "plain"
       }
      ],
@@ -3678,11 +3691,11 @@
        }
       ]
      },
-     "logic": "15.4 projected this week. Not a replacement for a healthy Daniels (20.8). The only trigger is Daniels' ankle. Would change: Daniels ruled out for Week 14."
+     "logic": "Not a volume or last-week call: the case is that you roster no backup and Daniels' ankle may stay uncertain to Sunday. Ranked well above Mariota (QB6 vs QB31). Would change: Daniels cleared, or Love claimed by a rival."
     },
     "fa": {
      "owned": 88.51,
-     "chg": 0.03,
+     "chg": 0.01,
      "chip": "WATCH"
     }
    }
@@ -3804,6 +3817,7 @@
     "parker washington",
     "puka nacua",
     "ricky pearsall",
+    "rico dowdle",
     "rj harvey",
     "roman wilson",
     "seth mcgowan",
@@ -3839,7 +3853,7 @@
       "INHERITS 93% (Cam Skattebo)"
      ],
      "verdict": "PASS",
-     "reason": "Carried and re-checked: the Giants' lead back with Skattebo and Tracy out, 8 carries for 21 yards and a receiving TD today (Statmuse). Taylor returns for you in Week 14.",
+     "reason": "Carried and re-checked: the Giants' lead back with Skattebo and Tracy out, 8 carries for 21 yards and a receiving TD on Sunday (Statmuse). Taylor returns for you in Week 14.",
      "falsifiedIf": "He outscores Rodriguez and Jacobs in Week 14.",
      "drop": null
     },
@@ -3877,8 +3891,26 @@
      "shareBefore": 0.2857142857142857,
      "flags": [],
      "verdict": "PASS",
-     "reason": "New. 19 touches today with Rattler at QB and Kamara gone (screen; Packers.com in-game). Taylor returns for you in Week 14, giving you four healthy backs.",
+     "reason": "Carried from the Sun 16:00 run. New. 19 touches on Sunday with Rattler at QB and Kamara gone (screen; Packers.com in-game). Taylor returns for you in Week 14, giving you four healthy backs.",
      "falsifiedIf": "He out-touches Etienne again in Week 14 at Carolina.",
+     "drop": null
+    },
+    {
+     "playerId": 4429059,
+     "name": "Woody Marks",
+     "pos": "RB",
+     "team": "HOU",
+     "touches": [
+      0,
+      14,
+      13
+     ],
+     "share": 0.5882352941176471,
+     "shareBefore": 0.35,
+     "flags": [],
+     "verdict": "PASS",
+     "reason": "New. Out-carried Montgomery 10 to 7 on Sunday night, with Montgomery on a new foot injury (NBC 04:36Z 7 Dec). NBC does not recommend him at Washington; Taylor returns for you.",
+     "falsifiedIf": "He out-touches Montgomery again in Week 14 and Montgomery is listed.",
      "drop": null
     },
     {
@@ -3895,46 +3927,8 @@
      "shareBefore": 0.5192307692307692,
      "flags": [],
      "verdict": "PASS",
-     "reason": "New. 7 touches today; a CBS note reports an ankle hurt on a Sunday (date not confirmed). A spend of never-resetting priority would not start.",
+     "reason": "Carried from the Sun 16:00 run. New. 7 touches on Sunday; a CBS note reports an ankle hurt on a Sunday (date not confirmed). A spend of never-resetting priority would not start.",
      "falsifiedIf": "He draws 15+ touches in Week 14 vs Kansas City.",
-     "drop": null
-    },
-    {
-     "playerId": 4912274,
-     "name": "Sione Vaki",
-     "pos": "RB",
-     "team": "DET",
-     "touches": [
-      2,
-      9,
-      10
-     ],
-     "share": 0.34615384615384615,
-     "shareBefore": 0.13194444444444445,
-     "flags": [],
-     "verdict": "WATCH",
-     "reason": "New. Detroit's other back, 10 touches today; Gibbs was carted off with an ankle injury, cleared to return, more tests Monday (NBC/PFT 6 Dec).",
-     "falsifiedIf": "Gibbs ruled out for Week 14 — then the role is his.",
-     "drop": null
-    },
-    {
-     "playerId": 4869645,
-     "name": "Caleb Douglas",
-     "pos": "WR",
-     "team": "MIA",
-     "touches": [
-      10,
-      9,
-      4
-     ],
-     "share": 0.5,
-     "shareBefore": 0.30729166666666663,
-     "flags": [
-      "INHERITS 16% (Malik Washington)"
-     ],
-     "verdict": "PASS",
-     "reason": "Carried: inherits Malik Washington's targets but from Kyle McCord, Miami ~14 points a game in his starts (FantasyLife 3 Dec); 4 touches so far today.",
-     "falsifiedIf": "He draws 8+ targets in Week 14 vs Chicago.",
      "drop": null
     },
     {
@@ -3945,32 +3939,52 @@
      "touches": [
       null,
       5,
-      3
+      10
      ],
-     "share": 0.5,
+     "share": 0.5882352941176471,
      "shareBefore": 0.3333333333333333,
      "flags": [],
      "verdict": "PASS",
-     "reason": "New. No current reporting found on his role; Arizona are on bye in Week 14 (CBS schedule), so he cannot help in the last regular-season week.",
+     "reason": "Carried from the Sun 16:00 run. New. No current reporting found on his role; Arizona are on bye in Week 14 (CBS schedule), so he cannot help in the last regular-season week.",
      "falsifiedIf": "Arizona's bye — this cannot turn before Week 15.",
      "drop": null
     },
     {
-     "playerId": 4715355,
-     "name": "Darius Cooper",
+     "playerId": 4869645,
+     "name": "Caleb Douglas",
      "pos": "WR",
-     "team": "PHI",
+     "team": "MIA",
      "touches": [
-      5,
-      2,
-      3
+      10,
+      9,
+      6
      ],
      "share": 0.375,
-     "shareBefore": 0.15904761904761905,
+     "shareBefore": 0.30729166666666663,
+     "flags": [
+      "INHERITS 13% (Malik Washington)"
+     ],
+     "verdict": "PASS",
+     "reason": "Carried: inherits Malik Washington's targets but from Kyle McCord, Miami ~14 points a game in his starts (FantasyLife 3 Dec); 4 touches on Sunday.",
+     "falsifiedIf": "He draws 8+ targets in Week 14 vs Chicago.",
+     "drop": null
+    },
+    {
+     "playerId": 4600981,
+     "name": "Pat Bryant",
+     "pos": "WR",
+     "team": "DEN",
+     "touches": [
+      4,
+      7,
+      8
+     ],
+     "share": 0.36363636363636365,
+     "shareBefore": 0.17407407407407408,
      "flags": [],
      "verdict": "PASS",
-     "reason": "New. Philadelphia's depth receiver with Joe Milton at QB and Hurts out (Northeast Times 1 Dec); 3 touches today, 1.9 points.",
-     "falsifiedIf": "He draws 6+ targets in Week 14 vs Indianapolis.",
+     "reason": "New. 8 of 8 for 115 and 2 TD; NBC says he could take Denver's No. 1 role (01:16Z 7 Dec). Efficiency made the points; Wilson or Rice covers Pickens' bye without spending priority.",
+     "falsifiedIf": "Golden is ruled out and Bryant draws 8+ targets at the Jets.",
      "drop": null
     },
     {
@@ -3989,62 +4003,44 @@
       "INHERITS 13% (Antonio Williams)"
      ],
      "verdict": "PASS",
-     "reason": "New. Inherits some of Antonio Williams' work, but Washington's passer is now Mariota after Daniels' ankle injury (ESPN 6 Dec); 3 touches.",
+     "reason": "Carried from the Sun 16:00 run. New. Inherits some of Antonio Williams' work, but Washington's passer is now Mariota after Daniels' ankle injury (ESPN 6 Dec); 3 touches.",
      "falsifiedIf": "He draws 6+ targets in Week 14 vs Houston.",
      "drop": null
     },
     {
-     "playerId": 4879194,
-     "name": "Josh Cameron",
+     "playerId": 4427095,
+     "name": "DeMario Douglas",
      "pos": "WR",
-     "team": "JAX",
-     "touches": [
-      null,
-      6,
-      6
-     ],
-     "share": 0.18181818181818182,
-     "shareBefore": 0.23076923076923078,
-     "flags": [],
-     "verdict": "PASS",
-     "reason": "Carried: Jacksonville's slot receiver with Parker Washington out; 6 targets, 2 catches for 3.5 today with Lawrence throwing 3 interceptions (NerdSports).",
-     "falsifiedIf": "He draws 8+ targets in Week 14 vs Pittsburgh.",
-     "drop": null
-    },
-    {
-     "playerId": 4372780,
-     "name": "Tommy Tremble",
-     "pos": "TE",
-     "team": "CAR",
-     "touches": [
-      1,
-      2,
-      1
-     ],
-     "share": 0.3333333333333333,
-     "shareBefore": 0.06847826086956521,
-     "flags": [],
-     "verdict": "PASS",
-     "reason": "New. Carolina's second tight end, 1 touch so far today in a live game; no reporting found on a role change. Likely is your tight end.",
-     "falsifiedIf": "He draws 5+ targets in Week 14 vs New Orleans.",
-     "drop": null
-    },
-    {
-     "playerId": 4831959,
-     "name": "Eli Raridon",
-     "pos": "TE",
      "team": "NE",
      "touches": [
       null,
-      3,
-      2
+      4,
+      7
      ],
-     "share": 0.3333333333333333,
+     "share": 0.28,
      "shareBefore": 0.15,
      "flags": [],
      "verdict": "PASS",
-     "reason": "New. Rookie tight end behind Hunter Henry (Patriots.com position snapshot); 2 touches today, the points came on one play. Likely is your tight end.",
-     "falsifiedIf": "He outscores Likely in Week 14.",
+     "reason": "New. Led New England with 76 yards on 7 targets with Romeo Doubs back on limited snaps (NBC 6 Dec). Week 14 vs Minnesota; would not start for you.",
+     "falsifiedIf": "He draws 8+ targets again in Week 14.",
+     "drop": null
+    },
+    {
+     "playerId": 4361411,
+     "name": "Pat Freiermuth",
+     "pos": "TE",
+     "team": "PIT",
+     "touches": [
+      6,
+      1,
+      6
+     ],
+     "share": 0.25,
+     "shareBefore": 0.10790598290598291,
+     "flags": [],
+     "verdict": "PASS",
+     "reason": "New. Played through an illness tag (NBC 6 Dec); 6 targets and a TD Sunday night (NBC 7 Dec). Likely is TE2 for Week 14 (The Big Lead).",
+     "falsifiedIf": "Likely misses Week 14.",
      "drop": null
     },
     {
@@ -4081,7 +4077,7 @@
       "INHERITS 19% (Brenton Strange)"
      ],
      "verdict": "PASS",
-     "reason": "New. Inherits Brenton Strange's snaps (Strange out, ESPN recap) but drew 3 touches for 3 points in a 27-9 loss.",
+     "reason": "Carried from the Sun 16:00 run. New. Inherits Brenton Strange's snaps (Strange out, ESPN recap) but drew 3 touches for 3 points in a 27-9 loss.",
      "falsifiedIf": "He draws 5+ targets in Week 14 vs Pittsburgh.",
      "drop": null
     },
@@ -4099,8 +4095,26 @@
      "shareBefore": 0.13846153846153847,
      "flags": [],
      "verdict": "PASS",
-     "reason": "New. 5 touches today after a zero against New England (Fantasy Footballers); the Chargers' passer situation turns on Herbert's hand (Chargers.com).",
+     "reason": "Carried from the Sun 16:00 run. New. 5 touches on Sunday after a zero against New England (Fantasy Footballers); the Chargers' passer situation turns on Herbert's hand (Chargers.com).",
      "falsifiedIf": "He outscores Likely in Week 14.",
+     "drop": null
+    },
+    {
+     "playerId": 4372780,
+     "name": "Tommy Tremble",
+     "pos": "TE",
+     "team": "CAR",
+     "touches": [
+      1,
+      2,
+      5
+     ],
+     "share": 0.16129032258064516,
+     "shareBefore": 0.06847826086956521,
+     "flags": [],
+     "verdict": "PASS",
+     "reason": "Carried from the Sun 16:00 run. New. Carolina's second tight end, 1 touch on Sunday in a live game; no reporting found on a role change. Likely is your tight end.",
+     "falsifiedIf": "He draws 5+ targets in Week 14 vs New Orleans.",
      "drop": null
     },
     {
@@ -4119,7 +4133,7 @@
       "NEW STARTER"
      ],
      "verdict": "PASS",
-     "reason": "New. A spot start with Penix out (back) (AJC). If Daniels misses Week 14, Love is the better fallback.",
+     "reason": "Carried from the Sun 16:00 run. New. A spot start with Penix out (back) (AJC). If Daniels misses Week 14, Love is the better fallback.",
      "falsifiedIf": "Daniels out and Love and Mariota both gone.",
      "drop": null
     },
@@ -4139,7 +4153,25 @@
       "NEW STARTER"
      ],
      "verdict": "PASS",
-     "reason": "New. Cleveland's new starter (Browns.com). If Daniels misses Week 14, Love is the better fallback.",
+     "reason": "Carried from the Sun 16:00 run. New. Cleveland's new starter (Browns.com). If Daniels misses Week 14, Love is the better fallback.",
+     "falsifiedIf": "Daniels out and Love and Mariota both gone.",
+     "drop": null
+    },
+    {
+     "playerId": 3116407,
+     "name": "Mason Rudolph",
+     "pos": "QB",
+     "team": "PIT",
+     "touches": [
+      null,
+      15,
+      34
+     ],
+     "share": null,
+     "shareBefore": null,
+     "flags": [],
+     "verdict": "PASS",
+     "reason": "New. 20 of 29 for 286 in a 13-10 win (FOX). Pittsburgh go to Jacksonville; Love ranks far higher as the Daniels fallback.",
      "falsifiedIf": "Daniels out and Love and Mariota both gone.",
      "drop": null
     },
@@ -4159,8 +4191,8 @@
       "NEW STARTER"
      ],
      "verdict": "WATCH",
-     "reason": "New. Daniels' direct replacement: 18.5 in relief today (archive) after Daniels' ankle exit (ESPN 6 Dec). Not on the published wire. Jordan Love is the stronger fallback; see Worth a look.",
-     "falsifiedIf": "Daniels is ruled out for Week 14 and Love is gone on Wednesday's waiver run.",
+     "reason": "Washington's likely Week 14 starter: 240 yards in relief, and the opening line expects him (SI 7 Dec). QB31 in The Big Lead — a free fallback only if a rival claims Love.",
+     "falsifiedIf": "Daniels is cleared for Week 14, or Love is yours.",
      "drop": null
     },
     {
@@ -4179,7 +4211,7 @@
       "NEW STARTER"
      ],
      "verdict": "PASS",
-     "reason": "New. Starting with Shough out (Packers.com). If Daniels misses Week 14, Love is the better fallback.",
+     "reason": "Carried from the Sun 16:00 run. New. Starting with Shough out (Packers.com). If Daniels misses Week 14, Love is the better fallback.",
      "falsifiedIf": "Daniels out and Love and Mariota both gone.",
      "drop": null
     },
@@ -4191,7 +4223,7 @@
      "touches": [
       26,
       34,
-      12
+      33
      ],
      "share": null,
      "shareBefore": null,
@@ -4199,8 +4231,28 @@
       "NEW STARTER"
      ],
      "verdict": "PASS",
-     "reason": "New. Starting with Hurts out (Northeast Times 1 Dec); 6.5 today. If Daniels misses Week 14, Love is the better fallback.",
+     "reason": "Carried from the Sun 16:00 run. New. Starting with Hurts out (Northeast Times 1 Dec); 6.5 on Sunday. If Daniels misses Week 14, Love is the better fallback.",
      "falsifiedIf": "Daniels out and Love and Mariota both gone.",
+     "drop": null
+    },
+    {
+     "playerId": 4428512,
+     "name": "Kedon Slovis",
+     "pos": "QB",
+     "team": "ARI",
+     "touches": [
+      null,
+      null,
+      26
+     ],
+     "share": null,
+     "shareBefore": null,
+     "flags": [
+      "NEW STARTER"
+     ],
+     "verdict": "PASS",
+     "reason": "New. A new starter for Arizona, who are on bye in Week 14 (league file proTeams) — he cannot help in the last regular-season week.",
+     "falsifiedIf": "Arizona's bye — this cannot turn before Week 15.",
      "drop": null
     }
    ]
@@ -4209,31 +4261,35 @@
  "notes": {
   "cannotSee": [
    {
-    "label": "Daniels' ankle",
-    "body": "No imaging or timeline reported by this snapshot. Rotowire and ESPN both call the severity unknown."
+    "label": "Daniels' tests",
+    "body": "Today, after this snapshot. Until Washington speak, the betting line (Mariota) is the only read."
    },
    {
-    "label": "Tonight and Monday",
-    "body": "Pittsburgh–Houston inactives post 17:50 CDMX; Dallas–Seattle Monday at 17:45 CDMX. Boswell and Pickens have no designation."
+    "label": "Tonight",
+    "body": "Dallas–Seattle at 19:15 CDMX. Pickens has no designation; nothing on the bench can replace him."
+   },
+   {
+    "label": "Golden's and Gordon's ankles",
+    "body": "No practice reports until Wednesday. Golden returned Sunday; Gordon did not."
    },
    {
     "label": "Rival claims",
     "body": "Invisible. Maye-day have Drake Maye out and could claim Love; ESPN returns only your own claims."
    },
    {
+    "label": "Week 14 projections",
+    "body": "The league file still carries Week 13's numbers; Week 14's arrive when the week rolls over after Monday night."
+   },
+   {
     "label": "Playoff format",
-    "body": "Week 14 is the last regular-season week. The file has no playoff-team count; at 3-9 it cannot say whether Bloodsports are alive."
+    "body": "Week 14 is the last regular-season week (regularSeasonWeeks 14). The file has no playoff-team count; at 3-9 it cannot say whether Bloodsports are alive."
    },
    {
     "label": "Waivers",
     "body": "Priority never resets; you are 8th. Claims clear Wed 9 Dec 08:00 UTC (02:00 CDMX), per the wire's clearsAt."
-   },
-   {
-    "label": "Live games",
-    "body": "The Bills D/ST and Gordon were mid-game at the 22:06Z snapshot; their actuals will move."
    }
   ],
   "lastWeek": "Week 12 left 43.3 points on the bench. The lineup scored 98.7 against 142.0 available — from the archive, not articles.",
-  "sources": "ESPN · NBC/PFT · Rotowire · Rotoballer · Statmuse · NerdSports · WTMJ · Packers.com · Seahawks.com · Steelers Depot · CBS · league file"
+  "sources": "Built from 40 searches across both leagues (+~25 page reads) · NBC Sports/Rotoworld, PFT, SI, Packers.com, Jaguars.com, Seahawks.com, FOX Sports, theScore, The Big Lead, Rotoballer, CBS/Rotowire"
  }
 }
