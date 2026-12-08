@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "edition": {
-  "id": "1237544639-w14-20261208T1319Z",
+  "id": "1237544639-w14-20261208T2228Z",
   "leagueId": "1237544639",
   "leagueName": "Chem",
   "teamName": "AVIATO",
@@ -9,9 +9,9 @@
   "week": 14,
   "record": "5–8",
   "dateline": "TUESDAY, DECEMBER 8, 2026",
-  "time": "07:19",
+  "time": "16:28",
   "state": "BEFORE INACTIVES",
-  "generatedAt": "2026-12-08T13:19:40Z",
+  "generatedAt": "2026-12-08T22:28:07Z",
   "dryRun": false
  },
  "chart": {
@@ -21,17 +21,17 @@
  },
  "front": {
   "lead": {
-   "kicker": "TUESDAY REVIEW",
-   "headline": "Week 13 won; Gordon's ankle and Tuten's foot cloud the last regular-season week",
-   "deck": "One projection move: Wilson for Diggs. A 49% game against Los Gigantes.",
-   "byline": "Fantasy Brief · Tuesday 07:00 CDMX",
+   "kicker": "WAIVER WIRE",
+   "headline": "No claim tonight — Gordon's ankle and Tuten's foot are the week's risks",
+   "deck": "One projection move: Wilson for Diggs. Waivers close at 02:00 CDMX with nothing worth claiming.",
+   "byline": "Fantasy Brief · Tuesday 16:00 CDMX",
    "dateline": "MEXICO CITY, Tue 8 Dec —",
-   "body": "Bad news first: Ollie Gordon's ankle is still 'sore' and he hasn't practised, Bhayshul Tuten has missed two games and is expected to miss a third, and Stefon Diggs' quarterback is a questionable Jayden Daniels. Week 13 was won 128.98 to 108.70; the only bench points were Waddle's 10.6 against Gordon's 5.6 after his ankle exit. For Week 14 ESPN makes it 116.9 to 118.9 against Los Gigantes de Teca. Start Garrett Wilson over Diggs (2.5 points). Settle Tuten against Etienne on Friday's number. Nothing on the wire would start for you.",
+   "body": "Bad news first: Ollie Gordon's ankle is still sore and Miami may manage his practice; Bhayshul Tuten hasn't practised in two weeks; Stefon Diggs' quarterback, Jayden Daniels, is questionable. Week 13 was won 128.98 to 108.70. ESPN makes the last regular-season game 117.1 to 118.9 against Los Gigantes. The wire was screened in full — 22 players — and nothing would start for you, so there is no claim before tonight's 02:00 window. Start Garrett Wilson over Diggs; settle Tuten against Etienne on ESPN's number before Sunday's 12:00 kickoff.",
    "players": [
     {
      "playerId": 4711533,
      "name": "Ollie Gordon II",
-     "caption": "FLEX · Miami. Ankle sore; no practice yet.",
+     "caption": "FLEX · Miami. Ankle sore; practice managed.",
      "logo": "mia"
     },
     {
@@ -46,7 +46,7 @@
    "me": {
     "name": "AVIATO",
     "live": 0,
-    "proj": 116.9
+    "proj": 117.1
    },
    "them": {
     "name": "Los Gigantes de Teca",
@@ -146,8 +146,8 @@
       "id": 4361050,
       "name": "Likely",
       "pos": "TE",
-      "proj": 11.1,
-      "value": 11.1,
+      "proj": 11.3,
+      "value": 11.3,
       "final": false
      },
      "theirs": {
@@ -299,13 +299,13 @@
     }
    }
   ],
-  "note": "No claim tonight — nothing on the wire would start. Gordon: if inactive at Sun 10:30, start Justice Hill. Tuten vs Etienne: follow ESPN after Friday's report.",
+  "note": "No claim tonight — nothing on the wire would start. Gordon: if inactive at Sun 10:30, start Justice Hill. Tuten vs Etienne: ESPN's number before 12:00 Sunday.",
   "empty": null
  },
  "roster": {
-  "deck": "3.5 below the projection lineup: Wilson over Diggs (2.5); Tuten over Etienne is a coin flip — settle it Saturday.",
-  "asSet": 117.0,
-  "best": 120.5,
+  "deck": "3.5 below the projection lineup: Wilson over Diggs (2.5); Tuten over Etienne is a coin flip — take ESPN's number on Sunday.",
+  "asSet": 117.2,
+  "best": 120.7,
   "lines": [
    {
     "playerId": 3918298,
@@ -322,7 +322,7 @@
     "normalEstimated": false,
     "pct": -12,
     "tag": "TOUGH",
-    "reason": "Green Bay 5th-fewest to QBs; priced",
+    "reason": "Green Bay 6th-fewest to QBs",
     "sheet": {
      "slotLine": "STARTING · QB",
      "opponent": "BUF @ GB",
@@ -334,11 +334,15 @@
      },
      "flags": [],
      "figures": {
-      "experts": null,
+      "experts": "QB3 (1–5)",
       "projMove": "20.6 → 19.5",
-      "matchup": "POOR · 5th vs QB (GridironAI PPR; 1st = fewest allowed)"
+      "matchup": "POOR · 6th vs QB (fantasytools.ai half-PPR allowed, through Wk 13; 1st = fewest)"
      },
-     "range": null,
+     "range": {
+      "rank": 3,
+      "best": 1,
+      "worst": 5
+     },
      "weeks": [
       {
        "week": 1,
@@ -518,7 +522,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Tue 8 Dec 07:00: Yahoo Bills–Packers injury update (12:40Z 7 Dec); The Big Lead Week 14 ranks (12:14Z 7 Dec) — no change",
+       "value": "Tue 8 Dec 16:00: DraftKings Network Week 14 injury report (14:08Z 8 Dec); NBC league report (Palmer to IR); The Big Lead QB3 — no change",
        "style": "italic"
       }
      ],
@@ -574,11 +578,15 @@
       "QB_CHANGE"
      ],
      "figures": {
-      "experts": null,
+      "experts": "RB23 (17–28)",
       "projMove": "14.0 → 13.0",
-      "matchup": "POOR · 1st vs RB (GridironAI PPR; 1st = fewest allowed)"
+      "matchup": "POOR · 1st vs RB (fantasytools.ai half-PPR allowed, through Wk 13; 1st = fewest)"
      },
-     "range": null,
+     "range": {
+      "rank": 23,
+      "best": 17,
+      "worst": 28
+     },
      "weeks": [
       {
        "week": 1,
@@ -762,12 +770,12 @@
       },
       {
        "label": "COMPETITION",
-       "value": "Rico Dowdle in concussion protocol, no timeline (Yahoo/Athlon 23:00Z 7 Dec) — if he sits, Warren keeps the ~35% share Dowdle had been taking",
+       "value": "Rico Dowdle in concussion protocol — McCarthy: 'he looks good', Monday kickoff gives an extra day (SteelerNation 00:46Z 8 Dec). If he clears, Warren's share falls back toward 65%",
        "style": "plain"
       },
       {
        "label": "PASSER",
-       "value": "Mason Rudolph — starting since Pittsburgh benched Aaron Rodgers in late November (Yahoo 25 Nov); 286 yards in Week 13's win (Yahoo 7 Dec)",
+       "value": "Mason Rudolph — Pittsburgh plan to limit his pre-snap checks at Jacksonville (SteelerNation 8 Dec)",
        "style": "plain"
       },
       {
@@ -777,7 +785,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Tue 8 Dec 07:00: Steelers injury reporting (Yahoo/Athlon 7 Dec, Fantasy Alarm 7 Dec 'Warren is the starter while Dowdle clears protocol')",
+       "value": "Tue 8 Dec 16:00: DK Network (Dowdle must clear all five protocol steps, 14:08Z 8 Dec); SteelerNation (McCarthy 00:46Z 8 Dec; Rudolph plan 8 Dec)",
        "style": "italic"
       }
      ],
@@ -817,7 +825,7 @@
     "normalEstimated": false,
     "pct": 0,
     "tag": "NEUTRAL",
-    "reason": "Carolina 32nd vs RBs; three-way Saints split",
+    "reason": "Carolina softest vs backs; Estime splits",
     "sheet": {
      "slotLine": "STARTING · RB",
      "opponent": "NO @ CAR",
@@ -831,11 +839,15 @@
       "QB_CHANGE"
      ],
      "figures": {
-      "experts": null,
+      "experts": "RB26 (22–30)",
       "projMove": "13.0 → 12.4",
-      "matchup": "GREAT · 32nd vs RB (GridironAI PPR; 1st = fewest allowed)"
+      "matchup": "GREAT · 32nd vs RB (fantasytools.ai half-PPR allowed, through Wk 13; 1st = fewest)"
      },
-     "range": null,
+     "range": {
+      "rank": 26,
+      "best": 22,
+      "worst": 30
+     },
      "weeks": [
       {
        "week": 1,
@@ -964,7 +976,7 @@
       },
       {
        "label": "COMPETITION",
-       "value": "Audric Estime had a career-high 19 carries with Rattler starting (Yahoo FAAB 13:48Z 7 Dec); Kamara two touches (Rotowire)",
+       "value": "Audric Estime has out-snapped him two weeks running (FantasyPros 8 Dec); Kamara a non-factor",
        "style": "plain"
       },
       {
@@ -974,7 +986,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Tue 8 Dec 07:00: Saints backfield and QB reporting (Yahoo 7 Dec; Rotowire Kamara note) — no new injury",
+       "value": "Tue 8 Dec 16:00: DraftSharks (7 Dec); FantasyPros waiver column (8 Dec); DK Network (Shough out 'a few weeks', 8 Dec)",
        "style": "italic"
       }
      ],
@@ -1029,11 +1041,15 @@
       "QB_CHANGE"
      ],
      "figures": {
-      "experts": null,
+      "experts": "WR3 (3–4)",
       "projMove": "18.4 → 19.9",
-      "matchup": "GREAT · 29th vs WR (GridironAI PPR; 1st = fewest allowed)"
+      "matchup": "GREAT · 29th vs WR (fantasytools.ai half-PPR allowed, through Wk 13; 1st = fewest)"
      },
-     "range": null,
+     "range": {
+      "rank": 3,
+      "best": 3,
+      "worst": 4
+     },
      "weeks": [
       {
        "week": 1,
@@ -1216,7 +1232,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Tue 8 Dec 07:00: Vikings–Patriots Monday estimated report (Yahoo 00:19Z 8 Dec; AtoZ 23:46Z 7 Dec)",
+       "value": "Tue 8 Dec 16:00: Vikings.com initial Week 14 report (7 Dec); DK Network (Addison thumb TBD, 8 Dec); The Big Lead",
        "style": "italic"
       }
      ],
@@ -1256,7 +1272,7 @@
     "normalEstimated": false,
     "pct": -12,
     "tag": "TOUGH",
-    "reason": "Daniels questionable; Houston 23rd vs WRs",
+    "reason": "Daniels questionable; Houston 22nd vs WRs",
     "sheet": {
      "slotLine": "STARTING · WR",
      "opponent": "WSH vs HOU",
@@ -1270,11 +1286,15 @@
       "QB_CHANGE"
      ],
      "figures": {
-      "experts": null,
+      "experts": "WR30 (27–33)",
       "projMove": "12.9 → 10.6",
-      "matchup": "GOOD · 23rd vs WR (GridironAI PPR; 1st = fewest allowed)"
+      "matchup": "GOOD · 22nd vs WR (fantasytools.ai half-PPR allowed, through Wk 13; 1st = fewest)"
      },
-     "range": null,
+     "range": {
+      "rank": 30,
+      "best": 27,
+      "worst": 33
+     },
      "weeks": [
       null,
       {
@@ -1441,7 +1461,7 @@
       },
       {
        "label": "PASSER",
-       "value": "Jayden Daniels QUESTIONABLE (left ankle, clean MRI, 'on track to play' — DraftSharks 20:35Z 7 Dec); Marcus Mariota if he can't",
+       "value": "Jayden Daniels QUESTIONABLE — clean MRI, plan is to practise and play Houston, limits unknown (Athlon 13:22Z 8 Dec); Marcus Mariota if not",
        "style": "plain"
       },
       {
@@ -1451,7 +1471,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Tue 8 Dec 07:00: Commanders QB and WR reporting (DraftSharks, ESPN, Yahoo 7 Dec; Washington Times 2 Dec)",
+       "value": "Tue 8 Dec 16:00: Athlon on Daniels (13:22Z 8 Dec); DK Network (Antonio Williams out 'weeks, not months', 8 Dec)",
        "style": "italic"
       }
      ],
@@ -1486,12 +1506,12 @@
     "slotLine": "TE · NYG",
     "starting": true,
     "questionable": false,
-    "proj": 11.1,
+    "proj": 11.3,
     "normal": 12.4,
     "normalEstimated": false,
-    "pct": -10,
+    "pct": -9,
     "tag": "TOUGH",
-    "reason": "Seattle 8th-fewest to TEs; McCarthy throwing",
+    "reason": "Seattle 6th-fewest to TEs; McCarthy at QB",
     "sheet": {
      "slotLine": "STARTING · TE",
      "opponent": "NYG @ SEA",
@@ -1505,11 +1525,15 @@
       "QB_CHANGE"
      ],
      "figures": {
-      "experts": null,
-      "projMove": "11.2 → 11.1",
-      "matchup": "POOR · 8th vs TE (GridironAI PPR; 1st = fewest allowed)"
+      "experts": "TE5 (4–7)",
+      "projMove": "11.2 → 11.3",
+      "matchup": "POOR · 6th vs TE (fantasytools.ai half-PPR allowed, through Wk 13; 1st = fewest)"
      },
-     "range": null,
+     "range": {
+      "rank": 5,
+      "best": 4,
+      "worst": 7
+     },
      "weeks": [
       {
        "week": 1,
@@ -1659,7 +1683,7 @@
      ],
      "current": {
       "week": 14,
-      "proj": 11.1
+      "proj": 11.3
      },
      "shareKey": "targets",
      "series": {
@@ -1703,20 +1727,20 @@
       },
       {
        "label": "CHECKED",
-       "value": "Tue 8 Dec 07:00: Giants reporting (WaPo 7 Dec; Skattebo notes NBC 7 Dec) — nothing on Likely",
+       "value": "Tue 8 Dec 16:00: DK Network (McCarthy starting with Dart on IR, 8 Dec); The Big Lead TE2 — nothing on Likely",
        "style": "italic"
       }
      ],
      "challengers": {
       "title": "CLOSEST CHALLENGER",
-      "self": 11.1,
+      "self": 11.3,
       "rows": [
        {
         "where": "FREE AGENT",
         "playerId": 4576297,
         "name": "AJ Barner",
-        "proj": 8.2,
-        "gap": 2.9,
+        "proj": 8.6,
+        "gap": 2.7,
         "gapLabel": null
        }
       ]
@@ -1743,7 +1767,7 @@
     "normalEstimated": false,
     "pct": 5,
     "tag": "NEUTRAL",
-    "reason": "Day-to-day ankle; Chicago 19th vs RBs",
+    "reason": "Day-to-day ankle; Chicago 18th vs RBs",
     "sheet": {
      "slotLine": "STARTING · FLEX",
      "opponent": "MIA vs CHI",
@@ -1760,11 +1784,15 @@
       "QB_CHANGE"
      ],
      "figures": {
-      "experts": null,
+      "experts": "RB21 (15–24)",
       "projMove": "13.6 → 13.9",
-      "matchup": "AVERAGE · 19th vs RB (GridironAI PPR; 1st = fewest allowed)"
+      "matchup": "AVERAGE · 18th vs RB (fantasytools.ai half-PPR allowed, through Wk 13; 1st = fewest)"
      },
-     "range": null,
+     "range": {
+      "rank": 21,
+      "best": 15,
+      "worst": 24
+     },
      "weeks": [
       null,
       {
@@ -1927,7 +1955,7 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "QUESTIONABLE — left ankle; 'sore' per Jeff Hafley, day-to-day (NBC 7 Dec, carried); returned in Week 13 but drew fewer second-half touches (Fantasy Alarm 7 Dec). No practice yet this week",
+       "value": "QUESTIONABLE — left ankle, 'sore', day-to-day; Miami may cut his practice load to have him ready (Rotowire 7 Dec)",
        "style": "plain"
       },
       {
@@ -1952,7 +1980,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Tue 8 Dec 07:00: Fantasy Alarm Week 14 report (7 Dec); NBC Hafley quote (7 Dec, carried); no Tuesday update found — first practice report Wednesday",
+       "value": "Tue 8 Dec 16:00: Rotowire (Hafley, 7 Dec); DK Network (TBD, 8 Dec); NBC league report (8 Dec) — no Tuesday practice news",
        "style": "italic"
       }
      ],
@@ -2004,11 +2032,15 @@
      },
      "flags": [],
      "figures": {
-      "experts": null,
+      "experts": "D/ST11 (3–15)",
       "projMove": "8.3 → 7.1",
       "matchup": null
      },
-     "range": null,
+     "range": {
+      "rank": 11,
+      "best": 3,
+      "worst": 15
+     },
      "weeks": [
       {
        "week": 1,
@@ -2088,7 +2120,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Tue 8 Dec 07:00: Jets injury report (SI 12:00Z 8 Dec) — QB not named; compared against the wire: Bears D/ST 8.9, Browns 8.1",
+       "value": "Tue 8 Dec 16:00: DK Network (Denver: no lineup injuries; Jets QB Geno Smith active); The Big Lead DST7; wire: Bears D/ST 8.9, Raiders 8.3",
        "style": "italic"
       }
      ],
@@ -2140,11 +2172,15 @@
      },
      "flags": [],
      "figures": {
-      "experts": null,
+      "experts": "K5 (1–5)",
       "projMove": "7.6 → 9.5",
       "matchup": null
      },
-     "range": null,
+     "range": {
+      "rank": 5,
+      "best": 1,
+      "worst": 5
+     },
      "weeks": [
       {
        "week": 1,
@@ -2239,7 +2275,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Tue 8 Dec 07:00: The Big Lead K4 at Washington (12:14Z 7 Dec) — missed a 56-yarder in Week 13; best wire kicker Jason Sanders 10.0",
+       "value": "Tue 8 Dec 16:00: The Big Lead K4 at Washington; DK Network (Boutte ruled out); best wire kicker Jason Sanders 10.0",
        "style": "italic"
       }
      ],
@@ -2293,11 +2329,15 @@
       "OWN_QUESTIONABLE"
      ],
      "figures": {
-      "experts": null,
+      "experts": "RB21 (17–22)",
       "projMove": "17.0 → 13.4",
-      "matchup": "AVERAGE · 15th vs RB (GridironAI PPR; 1st = fewest allowed)"
+      "matchup": null
      },
-     "range": null,
+     "range": {
+      "rank": 21,
+      "best": 17,
+      "worst": 22
+     },
      "weeks": [
       {
        "week": 1,
@@ -2474,7 +2514,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Tue 8 Dec 07:00: Yahoo Dobbins/Tuten (17:33Z 7 Dec); Yahoo injury report (18:37Z 7 Dec); Fantasy Alarm (7 Dec)",
+       "value": "Tue 8 Dec 16:00: DK Network (8 Dec); CBS on the Dobbins signing (16:34Z 7 Dec); The Big Lead RB16",
        "style": "italic"
       }
      ],
@@ -2530,7 +2570,7 @@
     "normalEstimated": false,
     "pct": -12,
     "tag": "TOUGH",
-    "reason": "Denver 8th-fewest to WRs; Geno Smith throwing",
+    "reason": "Denver 6th-fewest to WRs; Geno Smith throwing",
     "sheet": {
      "slotLine": "BENCH · WR",
      "opponent": "NYJ vs DEN",
@@ -2544,11 +2584,15 @@
       "RIVAL_QUESTIONABLE"
      ],
      "figures": {
-      "experts": null,
+      "experts": "WR19 (19–24)",
       "projMove": "14.3 → 13.1",
-      "matchup": "POOR · 8th vs WR (GridironAI PPR; 1st = fewest allowed)"
+      "matchup": "POOR · 6th vs WR (fantasytools.ai half-PPR allowed, through Wk 13; 1st = fewest)"
      },
-     "range": null,
+     "range": {
+      "rank": 19,
+      "best": 19,
+      "worst": 24
+     },
      "weeks": [
       {
        "week": 1,
@@ -2721,7 +2765,7 @@
       },
       {
        "label": "COMPETITION",
-       "value": "Omar Cooper Jr. (ankle) has missed two games and not practised; his status depends on this week's practices (SI 12:00Z 8 Dec)",
+       "value": "Omar Cooper Jr. (ankle/hip) set to practise Tuesday (NBC 8 Dec) — news after the projection; if he plays, Wilson's share may dip",
        "style": "plain"
       },
       {
@@ -2730,8 +2774,13 @@
        "style": "plain"
       },
       {
+       "label": "VS PROJECTION",
+       "value": "Not priced. Cooper practising Tuesday came after the 13.1; it could trim Wilson's share, not close a 2.5 gap.",
+       "style": "priced"
+      },
+      {
        "label": "CHECKED",
-       "value": "Tue 8 Dec 07:00: SI Jets Week 14 injury report (12:00Z 8 Dec)",
+       "value": "Tue 8 Dec 16:00: NBC 'Glenn: Omar Cooper practising Tuesday' (8 Dec); DK Network (8 Dec)",
        "style": "italic"
       }
      ],
@@ -2765,7 +2814,7 @@
        }
       ]
      },
-     "logic": "13.1 against Diggs 10.6 — 2.5, outside the coin-flip line, so he starts. Cooper's ankle may leave him more targets. Would change: Wilson listed out.",
+     "logic": "13.1 against Diggs 10.6 — 2.5, outside the coin-flip line, so he starts. Cooper's return could trim his share. Would change: Wilson listed out.",
      "next": {
       "playerId": 4038441,
       "surname": "Hill"
@@ -2787,7 +2836,7 @@
     "normalEstimated": false,
     "pct": 11,
     "tag": "FAVORABLE",
-    "reason": "Tampa Bay 6th-fewest to RBs; Brissett throwing",
+    "reason": "Tampa Bay 4th-fewest to RBs; Brissett throwing",
     "sheet": {
      "slotLine": "BENCH · RB",
      "opponent": "BAL vs TB",
@@ -2801,11 +2850,15 @@
       "QB_CHANGE"
      ],
      "figures": {
-      "experts": null,
+      "experts": "RB32 (30–35)",
       "projMove": "9.4 → 10.4",
-      "matchup": "POOR · 6th vs RB (GridironAI PPR; 1st = fewest allowed)"
+      "matchup": "POOR · 4th vs RB (fantasytools.ai half-PPR allowed, through Wk 13; 1st = fewest)"
      },
-     "range": null,
+     "range": {
+      "rank": 32,
+      "best": 30,
+      "worst": 35
+     },
      "weeks": [
       {
        "week": 1,
@@ -2999,7 +3052,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Tue 8 Dec 07:00: SI Buccaneers–Ravens preview (11:30Z 8 Dec): Ravens -2.5, total 43.5",
+       "value": "Tue 8 Dec 16:00: FantasyPros (8 Dec: ~half of Baltimore's snaps as Henry's complement); DK Network (Lamar on IR)",
        "style": "italic"
       }
      ],
@@ -3055,12 +3108,12 @@
     "normalEstimated": false,
     "pct": -14,
     "tag": "TOUGH",
-    "reason": "At the Jets, 6th-fewest to WRs",
+    "reason": "At the Jets, 5th-fewest to WRs",
     "sheet": {
      "slotLine": "BENCH · WR",
      "opponent": "DEN @ NYJ",
      "kickoff": "Sun 12:00",
-     "deck": "Third receiver; Bryant ate his share.",
+     "deck": "Fourth receiver; Bryant took his snaps.",
      "verdict": {
       "kind": "BENCH",
       "text": "BENCH"
@@ -3069,11 +3122,15 @@
       "ROLE_UP"
      ],
      "figures": {
-      "experts": null,
+      "experts": "WR38 (33–40)",
       "projMove": "9.4 → 9.7",
-      "matchup": "POOR · 6th vs WR (GridironAI PPR; 1st = fewest allowed)"
+      "matchup": "POOR · 5th vs WR (fantasytools.ai half-PPR allowed, through Wk 13; 1st = fewest)"
      },
-     "range": null,
+     "range": {
+      "rank": 38,
+      "best": 33,
+      "worst": 40
+     },
      "weeks": [
       {
        "week": 1,
@@ -3252,7 +3309,7 @@
       },
       {
        "label": "ROLE",
-       "value": "23% of Denver's targets in Weeks 12 and 13 (archive); WR40 in The Big Lead's ranks",
+       "value": "43% of Denver's snaps in Week 13 to Bryant's 61% (Fantasy Footballers 8 Dec); 23% of targets (archive)",
        "style": "plain"
       },
       {
@@ -3267,7 +3324,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Tue 8 Dec 07:00: Bryant waiver coverage (Yahoo 19:13Z 7 Dec; NFL.com) — no Waddle news",
+       "value": "Tue 8 Dec 16:00: Fantasy Footballers snap counts (8 Dec); DK Network (Denver no injuries)",
        "style": "italic"
       }
      ],
@@ -3339,7 +3396,7 @@
      "figures": {
       "experts": null,
       "projMove": "8.6 → 0.0",
-      "matchup": "AVERAGE · 15th vs RB (GridironAI PPR; 1st = fewest allowed)"
+      "matchup": null
      },
      "range": null,
      "weeks": [
@@ -3518,7 +3575,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Tue 8 Dec 07:00: NBC 'Jaguars sign Dobbins' (7 Dec); Yahoo (17:33Z 7 Dec); CBS Cummings (20:44Z 7 Dec: may try to have him ready for Week 14)",
+       "value": "Tue 8 Dec 16:00: CBS (16:34Z 7 Dec); Yahoo/ESPN signing reports (7 Dec) — no Tuesday role update",
        "style": "italic"
       }
      ],
@@ -3559,7 +3616,7 @@
   ]
  },
  "wire": {
-  "headline": "Nothing worth adding",
+  "headline": "Nothing worth claiming before 02:00",
   "deck": "22 screened on the Tuesday pass: one WATCH (Vaki, if Gibbs sits), 21 PASS.",
   "candidates": [
    {
@@ -3577,12 +3634,12 @@
     "normalEstimated": true,
     "pct": 259,
     "tag": "ELITE",
-    "reason": "Gibbs day-to-day; plays if cleared",
+    "reason": "Gibbs day-to-day; Pacheco activated if he can't go",
     "sheet": {
      "slotLine": "FREE AGENT · RB",
      "opponent": "DET vs TEN",
      "kickoff": "Sun 12:00",
-     "deck": "Gibbs' back-up; Gibbs expected to play.",
+     "deck": "Gibbs' back-up; Pacheco returns if Gibbs sits.",
      "verdict": {
       "kind": "WATCH",
       "text": "WATCH — NOT ADDING THIS WEEK"
@@ -3777,7 +3834,7 @@
       },
       {
        "label": "COMPETITION",
-       "value": "Gibbs (low-ankle sprain); Pacheco may be activated",
+       "value": "Gibbs (minor low-ankle sprain); Pacheco activated from IR if Gibbs sits (NBC 8 Dec)",
        "style": "plain"
       },
       {
@@ -3787,7 +3844,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Tue 07:00: Fantasy Alarm; TLDR (Campbell 22:46Z 7 Dec); Rotowire",
+       "value": "Tue 8 Dec 16:00: NBC (Pacheco to be activated if Gibbs can't go, 13:42Z 8 Dec)",
        "style": "italic"
       },
       {
@@ -3797,7 +3854,7 @@
       },
       {
        "label": "ADD IF",
-       "value": "Gibbs ruled out and Pacheco not activated",
+       "value": "Gibbs ruled out and Tuten out again",
        "style": "plain"
       }
      ],
@@ -3831,11 +3888,11 @@
        }
       ]
      },
-     "logic": "2.6 projected; a handcuff, not a starter. Would change: Gibbs ruled out and Pacheco left on IR."
+     "logic": "2.6 projected; a handcuff, not a starter. Would change: Gibbs ruled out — and even then Pacheco splits it."
     },
     "fa": {
-     "owned": 1.86,
-     "chg": 0.03,
+     "owned": 1.99,
+     "chg": 0.16,
      "chip": "WATCH"
     }
    }
@@ -3899,14 +3956,33 @@
   },
   "screen": {
    "injured": [
+    "a.j. brown",
+    "alec pierce",
     "antonio williams",
+    "chimere dike",
+    "colston loveland",
+    "davante adams",
     "de'von achane",
     "deshaun watson",
     "drake maye",
+    "durham smythe",
+    "erick all",
     "jadarian price",
+    "jalen hurts",
+    "jayden higgins",
+    "jaylin noel",
+    "joshua palmer",
+    "kayshon boutte",
+    "kimani vidal",
     "lamar jackson",
-    "michael penix jr.",
-    "tyler shough"
+    "malik mustapha",
+    "malik washington",
+    "seth mcgowan",
+    "treveyon henderson",
+    "tyjae spears",
+    "tyler shough",
+    "tyquan thornton",
+    "wan'dale robinson"
    ],
    "exposure": [
     "Stefon Diggs"
@@ -3928,7 +4004,7 @@
       "INHERITS 13% (Jadarian Price)"
      ],
      "verdict": "PASS",
-     "reason": "No. 2 behind Charbonnet with Price (ACL) and Holani on IR; 14 for 87 Monday night, a 'complementary role' vs the Giants (CBS 05:28Z 8 Dec).",
+     "reason": "14 for 87 Monday night; Charbonnet leads and Wilson stays complementary vs the Giants (CBS 05:28Z 8 Dec).",
      "falsifiedIf": "Charbonnet misses Week 14 and Wilson draws 15+ touches.",
      "drop": null
     },
@@ -3946,7 +4022,7 @@
      "shareBefore": 0.4,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Led Jacksonville with 12 carries (Rotowire), but Dobbins signed Monday and Yahoo expects Abdullah's volume to be minimal.",
+     "reason": "Most Jacksonville snaps with Tuten out (FantasyPros 8 Dec), but Dobbins signed Monday (CBS 7 Dec).",
      "falsifiedIf": "He leads Jacksonville's backfield again in Week 14.",
      "drop": null
     },
@@ -3964,7 +4040,7 @@
      "shareBefore": 0.35,
      "flags": [],
      "verdict": "PASS",
-     "reason": "10 carries to Montgomery's 7, mostly late in a loss; NBC calls him not a recommended start vs Washington.",
+     "reason": "Led Houston with 10 carries in Week 13 (NBC 6 Dec), mostly late in a loss; a committee with Montgomery.",
      "falsifiedIf": "Montgomery ruled out and Marks draws 15+ touches.",
      "drop": null
     },
@@ -3982,26 +4058,26 @@
      "shareBefore": 0.13194444444444445,
      "flags": [],
      "verdict": "WATCH",
-     "reason": "Gibbs (low-ankle sprain) expected to play barring a setback (Fantasy Alarm); Campbell won't rest him if cleared. Pacheco may be activated.",
-     "falsifiedIf": "Gibbs ruled out and Pacheco not activated — then add him for Tuten.",
+     "reason": "Gibbs (minor low-ankle sprain) could sit as a precaution, but Pacheco is activated if he does (NBC 13:42Z 8 Dec).",
+     "falsifiedIf": "Gibbs ruled out and Vaki still draws 15+ touches alongside Pacheco.",
      "drop": null
     },
     {
-     "playerId": 4682745,
-     "name": "Jaylen Wright",
+     "playerId": 4596334,
+     "name": "Keaton Mitchell",
      "pos": "RB",
-     "team": "MIA",
+     "team": "LAC",
      "touches": [
-      5,
-      3,
+      1,
+      0,
       7
      ],
-     "share": 0.36363636363636365,
-     "shareBefore": 0.21180555555555555,
+     "share": 0.15789473684210525,
+     "shareBefore": 0.0,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Shared Miami's second half with Kaytron Allen after Gordon's ankle (Fantasy Alarm); your own Gordon is the back to hold.",
-     "falsifiedIf": "Gordon inactive and Wright leads Miami's backfield.",
+     "reason": "Back from a knee: 4 touches in Week 13; Vidal (MCL) out 'a game or two', but NBC says no contingency value 'in this wretched offense' (6 Dec).",
+     "falsifiedIf": "15+ touches against Las Vegas.",
      "drop": null
     },
     {
@@ -4023,6 +4099,44 @@
      "drop": null
     },
     {
+     "playerId": 4869645,
+     "name": "Caleb Douglas",
+     "pos": "WR",
+     "team": "MIA",
+     "touches": [
+      10,
+      9,
+      6
+     ],
+     "share": 0.375,
+     "shareBefore": 0.30729166666666663,
+     "flags": [
+      "INHERITS 13% (Malik Washington)"
+     ],
+     "verdict": "PASS",
+     "reason": "Inherits Malik Washington's targets (ACL, NBC 8 Dec) — FantasyPros' likely Miami target leader — but from McCord or a returning Willis. Would not start over Wilson or Diggs.",
+     "falsifiedIf": "Double-digit targets in Week 14.",
+     "drop": null
+    },
+    {
+     "playerId": 4600981,
+     "name": "Pat Bryant",
+     "pos": "WR",
+     "team": "DEN",
+     "touches": [
+      4,
+      7,
+      8
+     ],
+     "share": 0.36363636363636365,
+     "shareBefore": 0.17407407407407408,
+     "flags": [],
+     "verdict": "PASS",
+     "reason": "31.5 on 8 touches; Yahoo wouldn't start him at the Jets (5th-fewest to WRs). Would not start over Jefferson, Wilson or Diggs.",
+     "falsifiedIf": "8+ targets again and Wilson or Jefferson out.",
+     "drop": null
+    },
+    {
      "playerId": 4567156,
      "name": "Treylon Burks",
      "pos": "WR",
@@ -4040,42 +4154,6 @@
      "verdict": "PASS",
      "reason": "79% of snaps but 3 targets in Week 13 (Rotowire); inherits Antonio Williams' slot role, behind Diggs, with a questionable Daniels.",
      "falsifiedIf": "Seven or more targets in Week 14.",
-     "drop": null
-    },
-    {
-     "playerId": 4600981,
-     "name": "Pat Bryant",
-     "pos": "WR",
-     "team": "DEN",
-     "touches": [
-      4,
-      7,
-      8
-     ],
-     "share": 0.36363636363636365,
-     "shareBefore": 0.17407407407407408,
-     "flags": [],
-     "verdict": "PASS",
-     "reason": "31.5 on 8 touches; Yahoo wouldn't start him at the Jets (6th-fewest to WRs). Would not start over Jefferson, Wilson or Diggs.",
-     "falsifiedIf": "8+ targets again and Wilson or Jefferson out.",
-     "drop": null
-    },
-    {
-     "playerId": 4869645,
-     "name": "Caleb Douglas",
-     "pos": "WR",
-     "team": "MIA",
-     "touches": [
-      10,
-      9,
-      6
-     ],
-     "share": 0.375,
-     "shareBefore": 0.30729166666666663,
-     "flags": [],
-     "verdict": "PASS",
-     "reason": "Malik Washington's targets, but from Kyle McCord; low catch rate (NFL.com). Chicago next.",
-     "falsifiedIf": "Double-digit targets in Week 14.",
      "drop": null
     },
     {
@@ -4204,7 +4282,7 @@
       "NEW STARTER"
      ],
      "verdict": "PASS",
-     "reason": "Starting at Cleveland with Penix (shoulder) ruled out (Fantasy Alarm). Allen starts for you.",
+     "reason": "Starting at Cleveland with Penix ruled out (The Falcoholic 7 Dec). Allen starts for you.",
      "falsifiedIf": "Allen ruled out.",
      "drop": null
     },
@@ -4262,7 +4340,7 @@
       "NEW STARTER"
      ],
      "verdict": "PASS",
-     "reason": "Plays only if Daniels can't (DraftSharks: Daniels on track).",
+     "reason": "Plays only if Daniels can't; QB31 in The Big Lead. Not over Allen.",
      "falsifiedIf": "Daniels ruled out — still not over Allen.",
      "drop": null
     },
@@ -4349,7 +4427,7 @@
    },
    {
     "label": "Matchup grades",
-    "body": "GridironAI's 2026 PPR table doesn't state its cut-off week. Grades are a judgement, not data."
+    "body": "Grades use fantasytools.ai's half-PPR table through Week 13 — a proxy for full PPR, and a judgement, not data."
    },
    {
     "label": "Rival claims",
@@ -4361,6 +4439,6 @@
    }
   ],
   "lastWeek": "Week 13 left 5.0 points on the bench. The lineup scored 129.0 against 134.0 available — from the archive, not articles.",
-  "sources": "Built from 37 searches across both leagues (+~30 page reads) · ESPN league file · Yahoo · NBC Sports · DraftSharks · Fantasy Alarm · CBS · SI · Rotowire · The Big Lead · GridironAI · NFL.com"
+  "sources": "Built from 39 searches across both leagues (+~25 page reads) · ESPN league file · DraftKings Network · NBC Sports · Athlon · CBS · Yahoo · FantasyPros · The Big Lead · Fantasy Alarm · Vikings.com · SteelerNation · DraftSharks · fantasytools.ai · Fantasy Footballers"
  }
 }
