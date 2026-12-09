@@ -1,17 +1,17 @@
 {
  "schema": 1,
  "edition": {
-  "id": "1325565673-w14-20261208T2229Z",
+  "id": "1325565673-w14-20261209T1320Z",
   "leagueId": "1325565673",
   "leagueName": "IPADE Football Leagu",
   "teamName": "Bloodsports",
   "label": "IPADE EDITION",
   "week": 14,
   "record": "4–9",
-  "dateline": "TUESDAY, DECEMBER 8, 2026",
-  "time": "16:29",
+  "dateline": "WEDNESDAY, DECEMBER 9, 2026",
+  "time": "07:20",
   "state": "BEFORE INACTIVES",
-  "generatedAt": "2026-12-08T22:29:37Z",
+  "generatedAt": "2026-12-09T13:20:16Z",
   "dryRun": false
  },
  "chart": {
@@ -21,24 +21,24 @@
  },
  "front": {
   "lead": {
-   "kicker": "WAIVER WIRE",
-   "headline": "Claim Mendoza tonight — Daniels has no backup and your priority is worth nothing after Sunday",
-   "deck": "Then fix the 26.9-point hole: Taylor in for Rodriguez, Gordon in for Pickens' bye.",
-   "byline": "Fantasy Brief · Tuesday 16:00 CDMX",
-   "dateline": "MEXICO CITY, Tue 8 Dec —",
-   "body": "Bad news first: at 22:06Z your lineup still starts George Pickens on Dallas' bye and Chris Rodriguez Jr. at 4.3 while Jonathan Taylor sits. Your only quarterback, Jayden Daniels, is questionable — Washington plan for him to play but aren't sure he won't be limited. Ollie Gordon's ankle is still sore. At 4-9 this is the last game, so the waiver priority a claim costs has no further use: claim Fernando Mendoza before 02:00 CDMX and drop Rodriguez. Mendoza projects 16.9 to Daniels' 16.6 and kicks off at 15:05, after Sunday's inactives. Set right, you project about 120 to 78.",
+   "kicker": "MIDWEEK",
+   "headline": "Both claims landed — and Tuten is in your FLEX on no practice",
+   "deck": "Set the projection lineup: Mendoza, Wilson, Gordon. All coin flips; ESPN's number decides.",
+   "byline": "Fantasy Brief · Wednesday 07:00 CDMX",
+   "dateline": "MEXICO CITY, Wed 9 Dec —",
+   "body": "Bad news first: Bhayshul Tuten went into your FLEX at 06:19 without a practice since Week 11, and Jacksonville play Monday night — if he sits, every other player has already played and the seat scores 0.0. Jayden Daniels is still questionable; Ollie Gordon's ankle is sore. Mendoza (for Rodriguez) and the Seahawks D/ST (for the Bills) landed overnight. ESPN makes your last game 120.6 to 77.9 — 73% — partly because Kings start two Cowboys on bye. Three coin flips separate you from the projection lineup: Gordon for Tuten, Mendoza for Daniels, Wilson for Odunze.",
    "players": [
     {
-     "playerId": 4426348,
-     "name": "Jayden Daniels",
-     "caption": "QB · Washington. Questionable; no backup until tonight's claim.",
-     "logo": "wsh"
+     "playerId": 4882093,
+     "name": "Bhayshul Tuten",
+     "caption": "FLEX · Jacksonville. In your FLEX; plays Monday, no practice.",
+     "logo": "jax"
     },
     {
-     "playerId": 4426354,
-     "name": "George Pickens",
-     "caption": "FLEX · Dallas. On bye in your FLEX.",
-     "logo": "dal"
+     "playerId": 4837248,
+     "name": "Fernando Mendoza",
+     "caption": "BE · Las Vegas. Claimed; ESPN's QB by 0.3.",
+     "logo": "lv"
     }
    ]
   },
@@ -46,14 +46,14 @@
    "me": {
     "name": "Bloodsports",
     "live": 0,
-    "proj": 93.2
+    "proj": 120.6
    },
    "them": {
     "name": "Kings of the North",
     "live": 0,
     "proj": 77.9
    },
-   "winProb": 0.6,
+   "winProb": 0.73,
    "slots": [
     {
      "slot": "QB",
@@ -75,11 +75,11 @@
     {
      "slot": "RB",
      "mine": {
-      "id": 4047365,
-      "name": "Jacobs",
+      "id": 4242335,
+      "name": "Taylor",
       "pos": "RB",
-      "proj": 15.6,
-      "value": 15.6,
+      "proj": 17.1,
+      "value": 17.1,
       "final": false
      },
      "theirs": {
@@ -92,11 +92,11 @@
     {
      "slot": "RB",
      "mine": {
-      "id": 4362619,
-      "name": "Rodriguez",
+      "id": 4047365,
+      "name": "Jacobs",
       "pos": "RB",
-      "proj": 4.3,
-      "value": 4.3,
+      "proj": 15.6,
+      "value": 15.6,
       "final": false
      },
      "theirs": {
@@ -160,11 +160,11 @@
     {
      "slot": "FLEX",
      "mine": {
-      "id": 4426354,
-      "name": "Pickens",
-      "pos": "WR",
-      "proj": 0,
-      "value": 0,
+      "id": 4882093,
+      "name": "Tuten",
+      "pos": "RB",
+      "proj": 13.4,
+      "value": 13.4,
       "final": false
      },
      "theirs": {
@@ -177,11 +177,11 @@
     {
      "slot": "D/ST",
      "mine": {
-      "id": -16002,
-      "name": "Bills D/ST",
+      "id": -16026,
+      "name": "Seahawks D/ST",
       "pos": "DST",
-      "proj": 7.1,
-      "value": 7.1,
+      "proj": 8.3,
+      "value": 8.3,
       "final": false
      },
      "theirs": {
@@ -214,19 +214,27 @@
      "time": "Sun 12:00",
      "starters": [
       "Daniels",
+      "Taylor",
       "Odunze"
      ],
      "bench": [
-      "Taylor",
       "Rice",
       "Wilson",
       "Gordon"
      ]
     },
     {
+     "time": "Sun 15:05",
+     "starters": [],
+     "bench": [
+      "Mendoza"
+     ]
+    },
+    {
      "time": "Sun 15:25",
      "starters": [
-      "Likely"
+      "Likely",
+      "Seahawks D/ST"
      ],
      "bench": []
     },
@@ -234,116 +242,33 @@
      "time": "Sun 19:20",
      "starters": [
       "Jacobs",
-      "Golden",
-      "Bills D/ST"
+      "Golden"
      ],
      "bench": []
     },
     {
      "time": "Mon 19:15",
      "starters": [
-      "Rodriguez",
+      "Tuten",
       "Boswell"
      ],
-     "bench": [
-      "Tuten"
-     ]
+     "bench": []
     }
    ]
   }
  },
  "doFirst": {
-  "headline": "A claim tonight, two swaps by Sunday",
-  "deck": "Mendoza for Rodriguez; Taylor in; Gordon for Pickens.",
+  "headline": "Set the projection lineup before Sunday",
+  "deck": "Gordon into the FLEX for Tuten; Mendoza and Wilson in.",
   "cards": [
-   {
-    "id": "w14-pickens-bye-taylor",
-    "headline": "Pickens is on bye; Taylor is on your bench",
-    "reason": "Dallas don't play in Week 14. Taylor (17.1) is benched behind Rodriguez (4.3).",
-    "rows": [
-     {
-      "label": "COVER",
-      "value": null
-     },
-     {
-      "label": "START",
-      "value": "Jonathan Taylor for Chris Rodriguez Jr."
-     },
-     {
-      "label": "FLEX",
-      "value": "Ollie Gordon II for George Pickens"
-     },
-     {
-      "label": "WR",
-      "value": "Garrett Wilson for Rome Odunze (0.2, the projection)"
-     }
-    ],
-    "playerId": null,
-    "urgency": "ahead",
-    "due": "2026-12-08",
-    "tag": "PLAN AHEAD · BY TUE 8 DEC",
-    "short": "BY TUE 8 DEC",
-    "primary": {
-     "label": "BROWSE FREE AGENTS",
-     "action": {
-      "type": "tab",
-      "tab": "wire"
-     }
-    },
-    "secondary": {
-     "label": "BYES AHEAD",
-     "action": {
-      "type": "byes"
-     }
-    }
-   },
-   {
-    "id": "w14-claim-mendoza",
-    "headline": "Claim Mendoza, drop Rodriguez",
-    "reason": "Daniels has no backup; priority is worthless after your last game. Waivers clear Wed 02:00 CDMX.",
-    "rows": [
-     {
-      "label": "THE DROP",
-      "value": "Chris Rodriguez Jr."
-     },
-     {
-      "label": "KICKOFF",
-      "value": "Sun 15:05 vs Chargers — after 10:30 inactives"
-     },
-     {
-      "label": "IF CLAIMED BY A RIVAL",
-      "value": "Jordan Love as a free agent, only if Daniels is downgraded"
-     }
-    ],
-    "playerId": 4837248,
-    "urgency": "week",
-    "due": "2026-12-09",
-    "tag": "THIS WEEK · WED 9 DEC · WAIVERS",
-    "short": "WED 9 DEC",
-    "primary": {
-     "label": "ADD MENDOZA",
-     "action": {
-      "type": "add",
-      "playerId": 4837248,
-      "drop": 4362619
-     }
-    },
-    "secondary": {
-     "label": "MENDOZA'S CARD",
-     "action": {
-      "type": "sheet",
-      "playerId": 4837248
-     }
-    }
-   },
    {
     "id": "w14-gordon-inactive",
     "headline": "Gordon's ankle: check at 10:30 Sunday",
-    "reason": "'Sore'; Miami may manage his practice. ESPN 13.9.",
+    "reason": "Sore, day-to-day; practice may be managed. ESPN 13.9.",
     "rows": [
      {
       "label": "FALLBACK",
-      "value": "Rome Odunze — same game"
+      "value": "Rome Odunze"
      },
      {
       "label": "IF ACTIVE",
@@ -372,13 +297,13 @@
     }
    }
   ],
-  "note": "Tonight before 02:00: claim Mendoza, drop Rodriguez. Before Sunday 12:00: Taylor in, Gordon to FLEX for Pickens, Wilson over Odunze. Sunday 10:30: Gordon inactive → Odunze; Daniels inactive → Mendoza.",
+  "note": "Before Sun 12:00: Gordon for Tuten (FLEX), Mendoza for Daniels, Wilson for Odunze — each a coin flip ESPN's number settles. Gordon inactive at 10:30 → Odunze.",
   "empty": null
  },
  "roster": {
-  "deck": "26.9 below the projection lineup: Taylor for Rodriguez and Gordon for Pickens, plus Wilson over Odunze on a 0.2 coin flip.",
-  "asSet": 93.1,
-  "best": 120.0,
+  "deck": "1.0 below the projection lineup, and all three changes are COIN FLIPS — take ESPN's number: Mendoza over Daniels (0.3), Wilson over Odunze (0.2), Gordon over Tuten at FLEX (0.5). No theses.",
+  "asSet": 120.5,
+  "best": 121.5,
   "lines": [
    {
     "playerId": 4426348,
@@ -395,15 +320,15 @@
     "normalEstimated": false,
     "pct": -13,
     "tag": "TOUGH",
-    "reason": "Ankle sprain; Houston 14th vs QBs",
+    "reason": "Houston 14th vs QBs; ankle TBD",
     "sheet": {
      "slotLine": "STARTING · QB",
      "opponent": "WSH vs HOU",
      "kickoff": "Sun 12:00",
-     "deck": "Plans to play; limits unknown — and no backup until tonight's claim.",
+     "deck": "Questionable; ESPN now prefers Mendoza by 0.3.",
      "verdict": {
-      "kind": "START",
-      "text": "START"
+      "kind": "BENCH",
+      "text": "BENCH"
      },
      "flags": [
       "OWN_QUESTIONABLE"
@@ -565,22 +490,22 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "QUESTIONABLE — left ankle sprain; clean MRI, Quinn plans for him to practise and play Houston but 'isn't sure yet' whether he'll be limited (Athlon 13:22Z 8 Dec); expected to practise in some capacity Wednesday (DK Network 14:08Z)",
+       "value": "QUESTIONABLE — left ankle sprain, TBD; X-rays normal, expected to practise in some capacity Wednesday (Quinn via DK Network Week 14 report (14:08Z 8 Dec))",
        "style": "plain"
       },
       {
        "label": "ROLE",
-       "value": "-0.1 in Week 13 after leaving on Washington's second play; 30 attempts, 5 carries in Week 12 (archive); QB14 in The Big Lead (before the MRI)",
+       "value": "-0.1 in Week 13 after leaving on Washington's second play; 30 attempts, 5 carries in Week 12 (archive)",
        "style": "plain"
       },
       {
        "label": "VS PROJECTION",
-       "value": "Priced. 16.6 assumes he plays, as Quinn says. Whether Washington limit his running isn't known until Wednesday.",
+       "value": "Not priced. 16.6 assumes he plays on the sprained ankle; Wednesday's practice is the first evidence.",
        "style": "priced"
       },
       {
        "label": "CHECKED",
-       "value": "Tue 8 Dec 16:00: Athlon (13:22Z 8 Dec); DK Network (14:08Z 8 Dec); The Big Lead QB14",
+       "value": "Wed 9 Dec 07:00: DK Network Week 14 report (14:08Z 8 Dec) — no Wednesday report yet",
        "style": "italic"
       }
      ],
@@ -589,7 +514,7 @@
       "self": 16.6,
       "rows": [
        {
-        "where": "FREE AGENT",
+        "where": "BENCH",
         "playerId": 4837248,
         "name": "Fernando Mendoza",
         "proj": 16.9,
@@ -598,7 +523,263 @@
        }
       ]
      },
-     "logic": "16.6 to Mendoza's 16.9 — inside the coin-flip line, so if both are rostered on Sunday, start whichever ESPN projects higher, with no thesis. If Daniels is inactive at 10:30, Mendoza. Would change: Daniels limited or out on Wednesday–Friday reports.",
+     "logic": "16.6 vs Mendoza 16.9 — 0.3, a coin flip, so ESPN's number benches him with no thesis. Expected to practise in some capacity Wednesday. Would change: the projection order flipping by Sunday.",
+     "next": {
+      "playerId": 4242335,
+      "surname": "Taylor"
+     }
+    }
+   },
+   {
+    "playerId": 4242335,
+    "name": "Jonathan Taylor",
+    "pos": "RB",
+    "team": "IND",
+    "teamName": "Indianapolis",
+    "logo": "ind",
+    "slotLine": "RB · IND",
+    "starting": true,
+    "questionable": false,
+    "proj": 17.1,
+    "normal": 17.9,
+    "normalEstimated": false,
+    "pct": -5,
+    "tag": "NEUTRAL",
+    "reason": "Philadelphia 16th vs RBs",
+    "sheet": {
+     "slotLine": "STARTING · RB",
+     "opponent": "IND @ PHI",
+     "kickoff": "Sun 12:00",
+     "deck": "RB9, moved in for Rodriguez at 06:19.",
+     "verdict": {
+      "kind": "START",
+      "text": "START"
+     },
+     "flags": [
+      "QB_CHANGE"
+     ],
+     "figures": {
+      "experts": "RB9 (6–10)",
+      "projMove": "14.0 → 17.1",
+      "matchup": "AVERAGE · 16th vs RB (fantasytools.ai half-PPR allowed, through Wk 13; 1st = fewest)"
+     },
+     "range": {
+      "rank": 9,
+      "best": 6,
+      "worst": 10
+     },
+     "weeks": [
+      {
+       "week": 1,
+       "pts": 25.1,
+       "proj": 17.8,
+       "touches": 23,
+       "eff": 1.09,
+       "posAvgPts": 19.0,
+       "posAvgTouches": 20.2,
+       "posAvgEff": 0.9,
+       "posAvgShare": 0.713,
+       "share": 1.0
+      },
+      {
+       "week": 2,
+       "pts": 29.2,
+       "proj": 18.5,
+       "touches": 28,
+       "eff": 1.04,
+       "posAvgPts": 14.2,
+       "posAvgTouches": 19.4,
+       "posAvgEff": 0.75,
+       "posAvgShare": 0.701,
+       "share": 0.923
+      },
+      {
+       "week": 3,
+       "pts": 9.2,
+       "proj": 20.7,
+       "touches": 26,
+       "eff": 0.35,
+       "posAvgPts": 15.3,
+       "posAvgTouches": 20.3,
+       "posAvgEff": 0.73,
+       "posAvgShare": 0.758,
+       "share": 0.852
+      },
+      {
+       "week": 4,
+       "pts": 22.7,
+       "proj": 20.4,
+       "touches": 24,
+       "eff": 0.95,
+       "posAvgPts": 17.3,
+       "posAvgTouches": 19.2,
+       "posAvgEff": 0.86,
+       "posAvgShare": 0.724,
+       "share": 0.769
+      },
+      {
+       "week": 5,
+       "pts": 11.2,
+       "proj": 19,
+       "touches": 19,
+       "eff": 0.59,
+       "posAvgPts": 16.0,
+       "posAvgTouches": 18.9,
+       "posAvgEff": 0.81,
+       "posAvgShare": 0.75,
+       "share": 0.75
+      },
+      {
+       "week": 6,
+       "pts": 21.1,
+       "proj": 19.6,
+       "touches": 25,
+       "eff": 0.84,
+       "posAvgPts": 13.9,
+       "posAvgTouches": 18.4,
+       "posAvgEff": 0.74,
+       "posAvgShare": 0.736,
+       "share": 0.84
+      },
+      {
+       "week": 7,
+       "pts": 19,
+       "proj": 15.3,
+       "touches": 21,
+       "eff": 0.9,
+       "posAvgPts": 17.2,
+       "posAvgTouches": 18.3,
+       "posAvgEff": 1.06,
+       "posAvgShare": 0.643,
+       "share": 0.621
+      },
+      {
+       "week": 8,
+       "pts": 6.7,
+       "proj": 15.7,
+       "touches": 13,
+       "eff": 0.52,
+       "posAvgPts": 16.0,
+       "posAvgTouches": 19.7,
+       "posAvgEff": 0.83,
+       "posAvgShare": 0.684,
+       "share": 0.615
+      },
+      {
+       "week": 9,
+       "pts": 9.4,
+       "proj": 19.6,
+       "touches": 18,
+       "eff": 0.52,
+       "posAvgPts": 13.2,
+       "posAvgTouches": 18.0,
+       "posAvgEff": 0.71,
+       "posAvgShare": 0.689,
+       "share": 0.684
+      },
+      {
+       "week": 10,
+       "pts": 12.3,
+       "proj": 17.9,
+       "touches": 20,
+       "eff": 0.61,
+       "posAvgPts": 18.8,
+       "posAvgTouches": 18.7,
+       "posAvgEff": 1.02,
+       "posAvgShare": 0.691,
+       "share": 0.571
+      },
+      {
+       "week": 11,
+       "pts": 6.7,
+       "proj": 16.6,
+       "touches": 16,
+       "eff": 0.42,
+       "posAvgPts": 15.9,
+       "posAvgTouches": 19.2,
+       "posAvgEff": 0.8,
+       "posAvgShare": 0.754,
+       "share": 0.786
+      },
+      {
+       "week": 12,
+       "pts": 32.9,
+       "proj": 14,
+       "touches": 25,
+       "eff": 1.32,
+       "posAvgPts": 18.8,
+       "posAvgTouches": 20.9,
+       "posAvgEff": 0.87,
+       "posAvgShare": 0.735,
+       "share": 1.0
+      },
+      null
+     ],
+     "current": {
+      "week": 14,
+      "proj": 17.1
+     },
+     "shareKey": "carries",
+     "series": {
+      "points": {
+       "last": 32.9,
+       "avg": 17.12
+      },
+      "touches": {
+       "last": 25,
+       "avg": 21.5
+      },
+      "eff": {
+       "last": 1.32,
+       "avg": 0.76
+      },
+      "share": {
+       "last": 1.0,
+       "avg": 0.78
+      }
+     },
+     "table": [
+      {
+       "label": "AVAILABILITY",
+       "value": "ACTIVE — no designation",
+       "style": "plain"
+      },
+      {
+       "label": "ROLE",
+       "value": "100% of Indianapolis' backfield in Week 12, 21 carries, 4 targets (archive); RB9 in ESPN's expert ranks",
+       "style": "plain"
+      },
+      {
+       "label": "COMPETITION",
+       "value": "Seth McGowan (hamstring) TBD (DK Network Week 14 report (14:08Z 8 Dec)) — the screen lists Taylor as exposed; never a drop",
+       "style": "plain"
+      },
+      {
+       "label": "PASSER",
+       "value": "Anthony Richardson Sr., the starter for the rest of the season (Yahoo 7 Dec, carried); no QB note on the Colts' list",
+       "style": "plain"
+      },
+      {
+       "label": "CHECKED",
+       "value": "Wed 9 Dec 07:00: DK Network Week 14 report (14:08Z 8 Dec) — no change",
+       "style": "italic"
+      }
+     ],
+     "challengers": {
+      "title": "CLOSEST CHALLENGER",
+      "self": 17.1,
+      "rows": [
+       {
+        "where": "BENCH",
+        "playerId": 4711533,
+        "name": "Ollie Gordon II",
+        "proj": 13.9,
+        "gap": 3.2,
+        "gapLabel": null
+       }
+      ]
+     },
+     "logic": "17.1, no challenger. 100% of the backfield in Week 12 (archive). McGowan hurt. Would change: an injury report.",
      "next": {
       "playerId": 4047365,
       "surname": "Jacobs"
@@ -625,7 +806,7 @@
      "slotLine": "STARTING · RB",
      "opponent": "GB vs BUF",
      "kickoff": "Sun 19:20",
-     "deck": "Lead back, finger healed.",
+     "deck": "Lead back; no designation.",
      "verdict": {
       "kind": "START",
       "text": "START"
@@ -726,12 +907,12 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE — returned in Week 13 from a broken right ring finger (Yahoo 12:40Z 7 Dec)",
+       "value": "ACTIVE — no designation; Green Bay's Week 14 list is linemen only (Zeitler, Banks — DK Network Week 14 report (14:08Z 8 Dec))",
        "style": "plain"
       },
       {
        "label": "ROLE",
-       "value": "72% of Green Bay's backfield in Week 13, 18 carries and 4 targets (archive); RB24 in The Big Lead",
+       "value": "72% of Green Bay's backfield in Week 13, 18 carries and 4 targets (archive)",
        "style": "plain"
       },
       {
@@ -746,7 +927,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Tue 8 Dec 16:00: DK Network (Green Bay list: Zeitler, Banks only, 8 Dec); The Big Lead RB24 — no change",
+       "value": "Wed 9 Dec 07:00: DK Network Week 14 report (14:08Z 8 Dec) — no change",
        "style": "italic"
       }
      ],
@@ -756,277 +937,15 @@
       "rows": [
        {
         "where": "BENCH",
-        "playerId": 4242335,
-        "name": "Jonathan Taylor",
-        "proj": 17.1,
-        "gap": -1.5,
+        "playerId": 4711533,
+        "name": "Ollie Gordon II",
+        "proj": 13.9,
+        "gap": 1.7,
         "gapLabel": "coin flip"
        }
       ]
      },
-     "logic": "15.6, second back behind Taylor. 72% of the backfield is description. Would change: an injury report.",
-     "next": {
-      "playerId": 4362619,
-      "surname": "Rodriguez"
-     }
-    }
-   },
-   {
-    "playerId": 4362619,
-    "name": "Chris Rodriguez Jr.",
-    "pos": "RB",
-    "team": "JAX",
-    "teamName": "Jacksonville",
-    "logo": "jax",
-    "slotLine": "RB · JAX",
-    "starting": true,
-    "questionable": false,
-    "proj": 4.3,
-    "normal": 14.1,
-    "normalEstimated": false,
-    "pct": -70,
-    "tag": "AVOID",
-    "reason": "Dobbins signed; FantasyPros calls him droppable",
-    "sheet": {
-     "slotLine": "STARTING · RB",
-     "opponent": "JAX vs PIT",
-     "kickoff": "Mon 19:15",
-     "deck": "Benched for Taylor; tonight's drop.",
-     "verdict": {
-      "kind": "BENCH",
-      "text": "BENCH"
-     },
-     "flags": [
-      "ROLE_UP",
-      "RIVAL_QUESTIONABLE"
-     ],
-     "figures": {
-      "experts": "RB50 (49–50)",
-      "projMove": "12.6 → 4.3",
-      "matchup": null
-     },
-     "range": {
-      "rank": 50,
-      "best": 49,
-      "worst": 50
-     },
-     "weeks": [
-      {
-       "week": 1,
-       "pts": 2.3,
-       "proj": null,
-       "touches": 6,
-       "eff": 0.38,
-       "posAvgPts": 19.0,
-       "posAvgTouches": 20.2,
-       "posAvgEff": 0.9,
-       "posAvgShare": 0.713,
-       "share": 0.24
-      },
-      {
-       "week": 2,
-       "pts": 1.3,
-       "proj": null,
-       "touches": 6,
-       "eff": 0.22,
-       "posAvgPts": 14.2,
-       "posAvgTouches": 19.4,
-       "posAvgEff": 0.75,
-       "posAvgShare": 0.701,
-       "share": 0.273
-      },
-      {
-       "week": 3,
-       "pts": 9.7,
-       "proj": null,
-       "touches": 8,
-       "eff": 1.21,
-       "posAvgPts": 15.3,
-       "posAvgTouches": 20.3,
-       "posAvgEff": 0.73,
-       "posAvgShare": 0.758,
-       "share": 0.348
-      },
-      {
-       "week": 4,
-       "pts": 9.5,
-       "proj": null,
-       "touches": 6,
-       "eff": 1.58,
-       "posAvgPts": 17.3,
-       "posAvgTouches": 19.2,
-       "posAvgEff": 0.86,
-       "posAvgShare": 0.724,
-       "share": 0.261
-      },
-      {
-       "week": 5,
-       "pts": 2.1,
-       "proj": null,
-       "touches": 3,
-       "eff": 0.7,
-       "posAvgPts": 16.0,
-       "posAvgTouches": 18.9,
-       "posAvgEff": 0.81,
-       "posAvgShare": 0.75,
-       "share": 0.083
-      },
-      {
-       "week": 6,
-       "pts": 5.5,
-       "proj": null,
-       "touches": 12,
-       "eff": 0.46,
-       "posAvgPts": 13.9,
-       "posAvgTouches": 18.4,
-       "posAvgEff": 0.74,
-       "posAvgShare": 0.736,
-       "share": 0.458
-      },
-      null,
-      {
-       "week": 8,
-       "pts": 12.8,
-       "proj": null,
-       "touches": 7,
-       "eff": 1.83,
-       "posAvgPts": 16.0,
-       "posAvgTouches": 19.7,
-       "posAvgEff": 0.83,
-       "posAvgShare": 0.684,
-       "share": 0.273
-      },
-      {
-       "week": 9,
-       "pts": 11.2,
-       "proj": null,
-       "touches": 12,
-       "eff": 0.93,
-       "posAvgPts": 13.2,
-       "posAvgTouches": 18.0,
-       "posAvgEff": 0.71,
-       "posAvgShare": 0.689,
-       "share": 0.455
-      },
-      {
-       "week": 10,
-       "pts": 0.5,
-       "proj": null,
-       "touches": 4,
-       "eff": 0.12,
-       "posAvgPts": 18.8,
-       "posAvgTouches": 18.7,
-       "posAvgEff": 1.02,
-       "posAvgShare": 0.691,
-       "share": 0.133
-      },
-      {
-       "week": 11,
-       "pts": 5.1,
-       "proj": null,
-       "touches": 5,
-       "eff": 1.02,
-       "posAvgPts": 15.9,
-       "posAvgTouches": 19.2,
-       "posAvgEff": 0.8,
-       "posAvgShare": 0.754,
-       "share": 0.286
-      },
-      {
-       "week": 12,
-       "pts": 21.8,
-       "proj": 15.7,
-       "touches": 13,
-       "eff": 1.68,
-       "posAvgPts": 18.8,
-       "posAvgTouches": 20.9,
-       "posAvgEff": 0.87,
-       "posAvgShare": 0.735,
-       "share": 0.6
-      },
-      {
-       "week": 13,
-       "pts": 3.2,
-       "proj": 12.6,
-       "touches": 8,
-       "eff": 0.4,
-       "posAvgPts": 13.1,
-       "posAvgTouches": 18.2,
-       "posAvgEff": 0.71,
-       "posAvgShare": 0.661,
-       "share": 0.368
-      }
-     ],
-     "current": {
-      "week": 14,
-      "proj": 4.3
-     },
-     "shareKey": "carries",
-     "series": {
-      "points": {
-       "last": 3.2,
-       "avg": 7.08
-      },
-      "touches": {
-       "last": 8,
-       "avg": 7.5
-      },
-      "eff": {
-       "last": 0.4,
-       "avg": 0.88
-      },
-      "share": {
-       "last": 0.368,
-       "avg": 0.31
-      }
-     },
-     "table": [
-      {
-       "label": "AVAILABILITY",
-       "value": "ACTIVE",
-       "style": "plain"
-      },
-      {
-       "label": "ROLE",
-       "value": "7 carries on 28% of snaps in Week 13 (Rotowire 8 Dec); 37% of the backfield (archive)",
-       "style": "plain"
-      },
-      {
-       "label": "COMPETITION",
-       "value": "J.K. Dobbins signed Monday (CBS 7 Dec); Abdullah led the backfield in snaps (FantasyPros 8 Dec); Tuten questionable",
-       "style": "plain"
-      },
-      {
-       "label": "PASSER",
-       "value": "Trevor Lawrence, active",
-       "style": "plain"
-      },
-      {
-       "label": "VS PROJECTION",
-       "value": "Priced. 4.3 already reflects the Dobbins signing. Believe it.",
-       "style": "priced"
-      },
-      {
-       "label": "CHECKED",
-       "value": "Tue 8 Dec 16:00: CBS (16:34Z 7 Dec); FantasyPros 'droppable with a chance of regret' (8 Dec); The Big Lead RB40",
-       "style": "italic"
-      }
-     ],
-     "challengers": {
-      "title": "CLOSEST CHALLENGER",
-      "self": 4.3,
-      "rows": [
-       {
-        "where": "BENCH",
-        "playerId": 4242335,
-        "name": "Jonathan Taylor",
-        "proj": 17.1,
-        "gap": -12.8,
-        "gapLabel": null
-       }
-      ]
-     },
-     "logic": "4.3 against Taylor's 17.1 — far outside the line. Dobbins signed Monday. The drop for Mendoza. Would change: Dobbins and Tuten both inactive Monday.",
+     "logic": "15.6; no bench back within range who isn't questionable. Would change: an injury report.",
      "next": {
       "playerId": 4701936,
       "surname": "Golden"
@@ -1048,12 +967,12 @@
     "normalEstimated": false,
     "pct": 15,
     "tag": "FAVORABLE",
-    "reason": "No designation; Buffalo 10th vs WRs",
+    "reason": "Buffalo 10th vs WRs",
     "sheet": {
      "slotLine": "STARTING · WR",
      "opponent": "GB vs BUF",
      "kickoff": "Sun 19:20",
-     "deck": "WR4; ankle re-checked, returned.",
+     "deck": "WR6; ankle not on the report.",
      "verdict": {
       "kind": "START",
       "text": "START"
@@ -1242,17 +1161,17 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE — no designation; not on DK Network's Week 14 list (8 Dec). LaFleur 'not concerned' about the ankle (30 Nov)",
+       "value": "ACTIVE — no designation; not on Green Bay's Week 14 list (DK Network Week 14 report (14:08Z 8 Dec)). Limited with an ankle last week and played (25.6, archive)",
        "style": "plain"
       },
       {
        "label": "ROLE",
-       "value": "36% of Green Bay's targets in Week 13 (archive): 136 yards and a TD (The Big Lead); WR4 in The Big Lead's Week 14 ranks",
+       "value": "36% of Green Bay's targets in Week 13 (archive); WR6 in ESPN's expert ranks",
        "style": "plain"
       },
       {
        "label": "COMPETITION",
-       "value": "Christian Watson cleared concussion protocol and played (Yahoo 7 Dec)",
+       "value": "Christian Watson cleared protocol and played (carried); Tucker Kraft 8% (archive)",
        "style": "plain"
       },
       {
@@ -1262,7 +1181,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Tue 8 Dec 16:00: DK Network (8 Dec); The Big Lead WR4 (136 yards and a TD in Week 13); Yardbarker (LaFleur, 30 Nov)",
+       "value": "Wed 9 Dec 07:00: DK Network Week 14 report (14:08Z 8 Dec) — no change",
        "style": "italic"
       }
      ],
@@ -1280,7 +1199,7 @@
        }
       ]
      },
-     "logic": "16.6, the top WR on the roster. Would change: a designation on Friday.",
+     "logic": "16.6, no challenger. 36% of targets in Week 13. Would change: Wednesday's report listing the ankle.",
      "next": {
       "playerId": 4431299,
       "surname": "Odunze"
@@ -1302,12 +1221,12 @@
     "normalEstimated": false,
     "pct": 20,
     "tag": "ELITE",
-    "reason": "Miami 7th-fewest to WRs; Gordon's fallback",
+    "reason": "Miami 7th-fewest to WRs",
     "sheet": {
      "slotLine": "STARTING · WR",
      "opponent": "CHI @ MIA",
      "kickoff": "Sun 12:00",
-     "deck": "Bench by 0.2; Gordon's fallback.",
+     "deck": "Benched by 0.2 for Wilson; Gordon's fallback.",
      "verdict": {
       "kind": "BENCH",
       "text": "BENCH"
@@ -1505,22 +1424,22 @@
       },
       {
        "label": "ROLE",
-       "value": "22-24% of Chicago's targets without Loveland, working the boundary (FantasyLife 7 Dec; Rotowire 7 targets on 69% of routes)",
+       "value": "29% of Chicago's targets in Week 13 (archive) without Loveland",
        "style": "plain"
       },
       {
        "label": "COMPETITION",
-       "value": "Colston Loveland (knee) week-to-week (DK Network 8 Dec); Luther Burden 25% (archive)",
+       "value": "Colston Loveland (knee) week-to-week (DK Network Week 14 report (14:08Z 8 Dec)); Luther Burden 25% (archive)",
        "style": "plain"
       },
       {
        "label": "PASSER",
-       "value": "Caleb Williams — ESPN lists him questionable; played fully in Week 13 and doesn't appear in danger of missing time (DK Network 8 Dec)",
+       "value": "Caleb Williams — finger TBD, played Week 13 without limits and 'does not appear in danger of missing time' (DK Network Week 14 report (14:08Z 8 Dec))",
        "style": "plain"
       },
       {
        "label": "CHECKED",
-       "value": "Tue 8 Dec 16:00: DK Network (Caleb Williams finger 'doesn't appear in danger', 8 Dec; Loveland week-to-week); The Big Lead WR18",
+       "value": "Wed 9 Dec 07:00: DK Network Week 14 report (14:08Z 8 Dec) — no change",
        "style": "italic"
       }
      ],
@@ -1538,7 +1457,7 @@
        }
       ]
      },
-     "logic": "12.9 against Wilson 13.1 — a coin flip, no thesis: the projection benches him. Gordon's 10:30 fallback, from the same game. Would change: Gordon inactive.",
+     "logic": "12.9 vs Wilson 13.1 — a coin flip, ESPN's number decides. Would change: Gordon inactive at 10:30 — then he takes the FLEX.",
      "next": {
       "playerId": 4361050,
       "surname": "Likely"
@@ -1560,12 +1479,12 @@
     "normalEstimated": false,
     "pct": -9,
     "tag": "TOUGH",
-    "reason": "Seattle 6th-fewest to TEs; McCarthy at QB",
+    "reason": "Seattle 6th-fewest to TEs",
     "sheet": {
      "slotLine": "STARTING · TE",
      "opponent": "NYG @ SEA",
      "kickoff": "Sun 15:25",
-     "deck": "TE2; 32% target share.",
+     "deck": "TE5 with McCarthy throwing.",
      "verdict": {
       "kind": "START",
       "text": "START"
@@ -1574,14 +1493,14 @@
       "QB_CHANGE"
      ],
      "figures": {
-      "experts": "TE5 (4–7)",
+      "experts": "TE5 (4–6)",
       "projMove": "11.2 → 11.3",
       "matchup": "POOR · 6th vs TE (fantasytools.ai half-PPR allowed, through Wk 13; 1st = fewest)"
      },
      "range": {
       "rank": 5,
       "best": 4,
-      "worst": 7
+      "worst": 6
      },
      "weeks": [
       {
@@ -1761,22 +1680,22 @@
       },
       {
        "label": "ROLE",
-       "value": "32% of the Giants' targets in Week 13 on 78% of routes (Rotowire); TE2 in The Big Lead",
+       "value": "11 targets, 34% of the Giants' in Week 13 (archive); TE5 in ESPN's expert ranks",
        "style": "plain"
       },
       {
        "label": "COMPETITION",
-       "value": "Malik Nabers and Malachi Fields; no change",
+       "value": "Malik Nabers and Malachi Fields; Cam Skattebo (calf) TBD (DK Network Week 14 report (14:08Z 8 Dec))",
        "style": "plain"
       },
       {
        "label": "PASSER",
-       "value": "J.J. McCarthy — the starter while Jaxson Dart is on IR (DK Network 8 Dec)",
+       "value": "J.J. McCarthy, the starter with Jaxson Dart on IR (DK Network Week 14 report (14:08Z 8 Dec))",
        "style": "plain"
       },
       {
        "label": "CHECKED",
-       "value": "Tue 8 Dec 16:00: DK Network (McCarthy starting with Dart on IR, 8 Dec); The Big Lead TE2 — nothing on Likely",
+       "value": "Wed 9 Dec 07:00: DK Network Week 14 report (14:08Z 8 Dec) — nothing on Likely",
        "style": "italic"
       }
      ],
@@ -1796,6 +1715,1441 @@
      },
      "logic": "11.3, the only TE. Would change: an injury report.",
      "next": {
+      "playerId": 4882093,
+      "surname": "Tuten"
+     }
+    }
+   },
+   {
+    "playerId": 4882093,
+    "name": "Bhayshul Tuten",
+    "pos": "RB",
+    "team": "JAX",
+    "teamName": "Jacksonville",
+    "logo": "jax",
+    "slotLine": "FLEX · RB · JAX",
+    "starting": true,
+    "questionable": true,
+    "proj": 13.4,
+    "normal": 13.7,
+    "normalEstimated": false,
+    "pct": -2,
+    "tag": "NEUTRAL",
+    "reason": "Questionable; Dobbins signed 7 Dec",
+    "sheet": {
+     "slotLine": "STARTING · FLEX",
+     "opponent": "JAX vs PIT",
+     "kickoff": "Mon 19:15",
+     "deck": "Out of the FLEX: Monday, no practice, no cover.",
+     "verdict": {
+      "kind": "BENCH",
+      "text": "BENCH"
+     },
+     "flags": [
+      "OWN_QUESTIONABLE"
+     ],
+     "figures": {
+      "experts": "RB22 (17–22)",
+      "projMove": "17.0 → 13.4",
+      "matchup": null
+     },
+     "range": {
+      "rank": 22,
+      "best": 17,
+      "worst": 22
+     },
+     "weeks": [
+      {
+       "week": 1,
+       "pts": 9.8,
+       "proj": 12,
+       "touches": 16,
+       "eff": 0.61,
+       "posAvgPts": 19.0,
+       "posAvgTouches": 20.2,
+       "posAvgEff": 0.9,
+       "posAvgShare": 0.713,
+       "share": 0.6
+      },
+      {
+       "week": 2,
+       "pts": 14.2,
+       "proj": 10.1,
+       "touches": 15,
+       "eff": 0.95,
+       "posAvgPts": 14.2,
+       "posAvgTouches": 19.4,
+       "posAvgEff": 0.75,
+       "posAvgShare": 0.701,
+       "share": 0.591
+      },
+      {
+       "week": 3,
+       "pts": 17,
+       "proj": 11,
+       "touches": 17,
+       "eff": 1.0,
+       "posAvgPts": 15.3,
+       "posAvgTouches": 20.3,
+       "posAvgEff": 0.73,
+       "posAvgShare": 0.758,
+       "share": 0.652
+      },
+      {
+       "week": 4,
+       "pts": 11.1,
+       "proj": 12.7,
+       "touches": 19,
+       "eff": 0.58,
+       "posAvgPts": 17.3,
+       "posAvgTouches": 19.2,
+       "posAvgEff": 0.86,
+       "posAvgShare": 0.724,
+       "share": 0.739
+      },
+      {
+       "week": 5,
+       "pts": 11.6,
+       "proj": 14,
+       "touches": 25,
+       "eff": 0.46,
+       "posAvgPts": 16.0,
+       "posAvgTouches": 18.9,
+       "posAvgEff": 0.81,
+       "posAvgShare": 0.75,
+       "share": 0.917
+      },
+      {
+       "week": 6,
+       "pts": 24.7,
+       "proj": 12.7,
+       "touches": 16,
+       "eff": 1.54,
+       "posAvgPts": 13.9,
+       "posAvgTouches": 18.4,
+       "posAvgEff": 0.74,
+       "posAvgShare": 0.736,
+       "share": 0.5
+      },
+      null,
+      {
+       "week": 8,
+       "pts": 29.9,
+       "proj": 14.6,
+       "touches": 18,
+       "eff": 1.66,
+       "posAvgPts": 16.0,
+       "posAvgTouches": 19.7,
+       "posAvgEff": 0.83,
+       "posAvgShare": 0.684,
+       "share": 0.727
+      },
+      {
+       "week": 9,
+       "pts": 8.9,
+       "proj": 15.5,
+       "touches": 12,
+       "eff": 0.74,
+       "posAvgPts": 13.2,
+       "posAvgTouches": 18.0,
+       "posAvgEff": 0.71,
+       "posAvgShare": 0.689,
+       "share": 0.545
+      },
+      {
+       "week": 10,
+       "pts": 20.3,
+       "proj": 17.3,
+       "touches": 30,
+       "eff": 0.68,
+       "posAvgPts": 18.8,
+       "posAvgTouches": 18.7,
+       "posAvgEff": 1.02,
+       "posAvgShare": 0.691,
+       "share": 0.867
+      },
+      {
+       "week": 11,
+       "pts": 8.3,
+       "proj": 17,
+       "touches": 13,
+       "eff": 0.64,
+       "posAvgPts": 15.9,
+       "posAvgTouches": 19.2,
+       "posAvgEff": 0.8,
+       "posAvgShare": 0.754,
+       "share": 0.714
+      },
+      null,
+      null
+     ],
+     "current": {
+      "week": 14,
+      "proj": 13.4
+     },
+     "shareKey": "carries",
+     "series": {
+      "points": {
+       "last": 8.3,
+       "avg": 15.58
+      },
+      "touches": {
+       "last": 13,
+       "avg": 18.1
+      },
+      "eff": {
+       "last": 0.64,
+       "avg": 0.89
+      },
+      "share": {
+       "last": 0.714,
+       "avg": 0.69
+      }
+     },
+     "table": [
+      {
+       "label": "AVAILABILITY",
+       "value": "QUESTIONABLE — right ankle and foot, TBD (DK Network Week 14 report (14:08Z 8 Dec)); has not practised since leaving Week 11 (DraftSharks 16:08Z 7 Dec); 'no timetable' (Yahoo 20:40Z 7 Dec). Jacksonville's first Week 14 report comes this afternoon",
+       "style": "plain"
+      },
+      {
+       "label": "ROLE",
+       "value": "No snaps in Weeks 12-13; 71% of Jacksonville's backfield in Week 11 (archive)",
+       "style": "plain"
+      },
+      {
+       "label": "COMPETITION",
+       "value": "J.K. Dobbins signed 7 Dec and 'could play against the Steelers' (DraftSharks 7 Dec); Abdullah led Week 13",
+       "style": "plain"
+      },
+      {
+       "label": "PASSER",
+       "value": "Trevor Lawrence — no quarterback note (DK Network Week 14 report (14:08Z 8 Dec))",
+       "style": "plain"
+      },
+      {
+       "label": "VS PROJECTION",
+       "value": "Not priced. 13.4 assumes a back with no practice since Week 11 plays.",
+       "style": "priced"
+      },
+      {
+       "label": "CHECKED",
+       "value": "Wed 9 Dec 07:00: DraftSharks (16:08Z 7 Dec); Yahoo (20:40Z 7 Dec); DK Network Week 14 report (14:08Z 8 Dec)",
+       "style": "italic"
+      }
+     ],
+     "challengers": {
+      "title": "CLOSEST CHALLENGER",
+      "self": 13.4,
+      "rows": [
+       {
+        "where": "BENCH",
+        "playerId": 4711533,
+        "name": "Ollie Gordon II",
+        "proj": 13.9,
+        "gap": -0.5,
+        "gapLabel": "coin flip"
+       }
+      ]
+     },
+     "logic": "13.4 vs Gordon 13.9 — a coin flip ESPN's number settles. The Monday kickoff means an inactive Tuten leaves a 0.0 seat. Would change: nothing — even a full practice leaves him behind Gordon.",
+     "next": {
+      "playerId": -16026,
+      "surname": "Seahawks D/ST"
+     }
+    }
+   },
+   {
+    "playerId": -16026,
+    "name": "Seahawks D/ST",
+    "pos": "DST",
+    "team": "SEA",
+    "teamName": "Seattle",
+    "logo": "sea",
+    "slotLine": "D/ST · SEA",
+    "starting": true,
+    "questionable": false,
+    "proj": 8.3,
+    "normal": 7.0,
+    "normalEstimated": false,
+    "pct": 18,
+    "tag": "FAVORABLE",
+    "reason": "Giants start a backup QB",
+    "sheet": {
+     "slotLine": "STARTING · D/ST",
+     "opponent": "SEA vs NYG",
+     "kickoff": "Sun 15:25",
+     "deck": "Claimed overnight; DST2 at home to McCarthy.",
+     "verdict": {
+      "kind": "START",
+      "text": "START"
+     },
+     "flags": [],
+     "figures": {
+      "experts": "D/ST2 (1–4)",
+      "projMove": "6.5 → 8.3",
+      "matchup": null
+     },
+     "range": {
+      "rank": 2,
+      "best": 1,
+      "worst": 4
+     },
+     "weeks": [
+      {
+       "week": 1,
+       "pts": 12,
+       "proj": 7.8,
+       "posAvgPts": 6.5
+      },
+      {
+       "week": 2,
+       "pts": 7,
+       "proj": 7.7,
+       "posAvgPts": 5.6
+      },
+      {
+       "week": 3,
+       "pts": 2,
+       "proj": 7.9,
+       "posAvgPts": 5.7
+      },
+      {
+       "week": 4,
+       "pts": 12,
+       "proj": 8.1,
+       "posAvgPts": 5.2
+      },
+      {
+       "week": 5,
+       "pts": 9,
+       "proj": 6,
+       "posAvgPts": 6.3
+      },
+      {
+       "week": 6,
+       "pts": 4,
+       "proj": 6.4,
+       "posAvgPts": 7.2
+      },
+      {
+       "week": 7,
+       "pts": 7,
+       "proj": 5.9,
+       "posAvgPts": 3.5
+      },
+      {
+       "week": 8,
+       "pts": 2,
+       "proj": 6.7,
+       "posAvgPts": 8.3
+      },
+      null,
+      {
+       "week": 10,
+       "pts": 9,
+       "proj": 7.4,
+       "posAvgPts": 7.4
+      },
+      null,
+      {
+       "week": 12,
+       "pts": 4,
+       "proj": 6.5,
+       "posAvgPts": 8
+      },
+      null
+     ],
+     "current": {
+      "week": 14,
+      "proj": 8.3
+     },
+     "shareKey": null,
+     "series": {
+      "points": {
+       "last": 4,
+       "avg": 6.8
+      }
+     },
+     "table": [
+      {
+       "label": "AVAILABILITY",
+       "value": "ACTIVE (team defence) — your claim landed at 02:56 CDMX, Bills D/ST dropped",
+       "style": "plain"
+      },
+      {
+       "label": "CHECKED",
+       "value": "Wed 9 Dec 07:00: DK Network Week 14 report (14:08Z 8 Dec) (Giants: McCarthy starting, Dart on IR; Skattebo TBD; Seattle's Lucas and Reed TBD); wire: Raiders D/ST 8.1",
+       "style": "italic"
+      }
+     ],
+     "challengers": {
+      "title": "CLOSEST CHALLENGER",
+      "self": 8.3,
+      "rows": [
+       {
+        "where": "FREE AGENT",
+        "playerId": -16013,
+        "name": "Raiders D/ST",
+        "proj": 8.1,
+        "gap": 0.2,
+        "gapLabel": "coin flip"
+       }
+      ]
+     },
+     "logic": "8.3 vs Raiders 8.1 on the wire. Hold.",
+     "next": {
+      "playerId": 17372,
+      "surname": "Boswell"
+     }
+    }
+   },
+   {
+    "playerId": 17372,
+    "name": "Chris Boswell",
+    "pos": "K",
+    "team": "PIT",
+    "teamName": "Pittsburgh",
+    "logo": "pit",
+    "slotLine": "K · PIT",
+    "starting": true,
+    "questionable": false,
+    "proj": 8.7,
+    "normal": 9.5,
+    "normalEstimated": false,
+    "pct": -9,
+    "tag": "TOUGH",
+    "reason": "Exactly the coin-flip line",
+    "sheet": {
+     "slotLine": "STARTING · K",
+     "opponent": "PIT @ JAX",
+     "kickoff": "Mon 19:15",
+     "deck": "K13; Sanders 2.0 higher as a free agent.",
+     "verdict": {
+      "kind": "START",
+      "text": "START"
+     },
+     "flags": [],
+     "figures": {
+      "experts": "K13 (10–17)",
+      "projMove": "8.1 → 8.7",
+      "matchup": null
+     },
+     "range": {
+      "rank": 13,
+      "best": 10,
+      "worst": 17
+     },
+     "weeks": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+       "week": 6,
+       "pts": 17,
+       "proj": 8.7,
+       "posAvgPts": 8.4
+      },
+      {
+       "week": 7,
+       "pts": 11,
+       "proj": 11.3,
+       "posAvgPts": 7.4
+      },
+      {
+       "week": 8,
+       "pts": 8,
+       "proj": 10.4,
+       "posAvgPts": 7.2
+      },
+      null,
+      null,
+      {
+       "week": 11,
+       "pts": 13,
+       "proj": 10.1,
+       "posAvgPts": 8.8
+      },
+      {
+       "week": 12,
+       "pts": 10,
+       "proj": 8.6,
+       "posAvgPts": 9.9
+      },
+      {
+       "week": 13,
+       "pts": 7,
+       "proj": 8.1,
+       "posAvgPts": 6.3
+      }
+     ],
+     "current": {
+      "week": 14,
+      "proj": 8.7
+     },
+     "shareKey": null,
+     "series": {
+      "points": {
+       "last": 7,
+       "avg": 11
+      }
+     },
+     "table": [
+      {
+       "label": "AVAILABILITY",
+       "value": "ACTIVE",
+       "style": "plain"
+      },
+      {
+       "label": "CHECKED",
+       "value": "Wed 9 Dec 07:00: wire: Jason Sanders 10.7, now a free agent (no priority cost)",
+       "style": "italic"
+      }
+     ],
+     "challengers": {
+      "title": "CLOSEST CHALLENGER",
+      "self": 8.7,
+      "rows": [
+       {
+        "where": "FREE AGENT",
+        "playerId": 3124679,
+        "name": "Jason Sanders",
+        "proj": 10.7,
+        "gap": -2.0,
+        "gapLabel": "on the line"
+       }
+      ]
+     },
+     "logic": "8.7 vs Jason Sanders 10.7 — 2.0, on the coin-flip line in the noisiest slot. Hold.",
+     "next": {
+      "playerId": 4837248,
+      "surname": "Mendoza"
+     }
+    }
+   },
+   {
+    "playerId": 4837248,
+    "name": "Fernando Mendoza",
+    "pos": "QB",
+    "team": "LV",
+    "teamName": "Las Vegas",
+    "logo": "lv",
+    "slotLine": "BE · QB · LV",
+    "starting": false,
+    "questionable": false,
+    "proj": 16.9,
+    "normal": 4.7,
+    "normalEstimated": true,
+    "pct": 259,
+    "tag": "ELITE",
+    "reason": "Bowers expected back vs the Chargers",
+    "sheet": {
+     "slotLine": "BENCH · QB",
+     "opponent": "LV vs LAC",
+     "kickoff": "Sun 15:05",
+     "deck": "Start — ESPN's number by 0.3.",
+     "verdict": {
+      "kind": "START",
+      "text": "START"
+     },
+     "flags": [],
+     "figures": {
+      "experts": "QB9 (8–17)",
+      "projMove": null,
+      "matchup": null
+     },
+     "range": {
+      "rank": 9,
+      "best": 8,
+      "worst": 17
+     },
+     "weeks": [
+      null,
+      null,
+      null,
+      null,
+      {
+       "week": 5,
+       "pts": 2.2,
+       "proj": null,
+       "touches": 9,
+       "eff": 0.24,
+       "posAvgPts": 17.2,
+       "posAvgTouches": 35.9,
+       "posAvgEff": 0.48,
+       "posAvgShare": null,
+       "share": null
+      },
+      null,
+      null,
+      null,
+      null,
+      {
+       "week": 10,
+       "pts": 10.9,
+       "proj": null,
+       "touches": 35,
+       "eff": 0.31,
+       "posAvgPts": 18.1,
+       "posAvgTouches": 33.3,
+       "posAvgEff": 0.54,
+       "posAvgShare": null,
+       "share": null
+      },
+      {
+       "week": 11,
+       "pts": 20.4,
+       "proj": null,
+       "touches": 41,
+       "eff": 0.5,
+       "posAvgPts": 17.1,
+       "posAvgTouches": 37.8,
+       "posAvgEff": 0.48,
+       "posAvgShare": null,
+       "share": null
+      },
+      {
+       "week": 12,
+       "pts": 9,
+       "proj": null,
+       "touches": 23,
+       "eff": 0.39,
+       "posAvgPts": 13.4,
+       "posAvgTouches": 34.3,
+       "posAvgEff": 0.39,
+       "posAvgShare": null,
+       "share": null
+      },
+      null
+     ],
+     "current": {
+      "week": 14,
+      "proj": 16.9
+     },
+     "shareKey": null,
+     "series": {
+      "points": {
+       "last": 9,
+       "avg": 10.62
+      },
+      "touches": {
+       "last": 23,
+       "avg": 27
+      },
+      "eff": {
+       "last": 0.39,
+       "avg": 0.36
+      }
+     },
+     "table": [
+      {
+       "label": "AVAILABILITY",
+       "value": "ACTIVE — Las Vegas' rookie starter since Week 10 (Fox5 Vegas 13 Nov); no QB note on the Raiders' Week 14 list (DK Network Week 14 report (14:08Z 8 Dec))",
+       "style": "plain"
+      },
+      {
+       "label": "ROLE",
+       "value": "29, 37 and 15 pass attempts in Weeks 10-12 (archive); Raiders were on bye in Week 13. QB9 in ESPN's expert ranks (8-17)",
+       "style": "plain"
+      },
+      {
+       "label": "CHECKED",
+       "value": "Wed 9 Dec 07:00: DK Network Week 14 report (14:08Z 8 Dec) (Bowers expected ready for the Chargers, per Kubiak); Raiders starter reports — no change",
+       "style": "italic"
+      }
+     ],
+     "challengers": {
+      "title": "COULD START OVER",
+      "self": 16.9,
+      "rows": [
+       {
+        "where": "QB",
+        "playerId": 4426348,
+        "name": "Jayden Daniels",
+        "proj": 16.6,
+        "gap": 0.3,
+        "gapLabel": "coin flip"
+       }
+      ]
+     },
+     "logic": "16.9 vs Daniels 16.6 — a coin flip, ESPN's number decides, no thesis. Plays 15:05, so he is also Daniels' cover if you keep Daniels in. Would change: a Raiders QB change.",
+     "next": {
+      "playerId": 4711533,
+      "surname": "Gordon"
+     }
+    }
+   },
+   {
+    "playerId": 4711533,
+    "name": "Ollie Gordon II",
+    "pos": "RB",
+    "team": "MIA",
+    "teamName": "Miami",
+    "logo": "mia",
+    "slotLine": "BE · RB · MIA",
+    "starting": false,
+    "questionable": true,
+    "proj": 13.9,
+    "normal": 13.3,
+    "normalEstimated": false,
+    "pct": 5,
+    "tag": "NEUTRAL",
+    "reason": "Sore ankle; Chicago 18th vs RBs",
+    "sheet": {
+     "slotLine": "BENCH · RB",
+     "opponent": "MIA vs CHI",
+     "kickoff": "Sun 12:00",
+     "deck": "FLEX if active — ESPN's pick for the seat.",
+     "verdict": {
+      "kind": "IF_ACTIVE",
+      "text": "START IF ACTIVE — ELSE ROME ODUNZE AT 10:30"
+     },
+     "flags": [
+      "OWN_QUESTIONABLE",
+      "ROLE_UP",
+      "VACATED",
+      "QB_CHANGE"
+     ],
+     "figures": {
+      "experts": "RB21 (20–24)",
+      "projMove": "13.6 → 13.9",
+      "matchup": "AVERAGE · 18th vs RB (fantasytools.ai half-PPR allowed, through Wk 13; 1st = fewest)"
+     },
+     "range": {
+      "rank": 21,
+      "best": 20,
+      "worst": 24
+     },
+     "weeks": [
+      null,
+      {
+       "week": 2,
+       "pts": 0.7,
+       "proj": null,
+       "touches": 3,
+       "eff": 0.23,
+       "posAvgPts": 14.2,
+       "posAvgTouches": 19.4,
+       "posAvgEff": 0.75,
+       "posAvgShare": 0.701,
+       "share": 0.12
+      },
+      {
+       "week": 3,
+       "pts": 14.5,
+       "proj": null,
+       "touches": 20,
+       "eff": 0.72,
+       "posAvgPts": 15.3,
+       "posAvgTouches": 20.3,
+       "posAvgEff": 0.73,
+       "posAvgShare": 0.758,
+       "share": 0.85
+      },
+      {
+       "week": 4,
+       "pts": 18,
+       "proj": 9,
+       "touches": 11,
+       "eff": 1.64,
+       "posAvgPts": 17.3,
+       "posAvgTouches": 19.2,
+       "posAvgEff": 0.86,
+       "posAvgShare": 0.724,
+       "share": 0.529
+      },
+      {
+       "week": 5,
+       "pts": 14.8,
+       "proj": 10.9,
+       "touches": 18,
+       "eff": 0.82,
+       "posAvgPts": 16.0,
+       "posAvgTouches": 18.9,
+       "posAvgEff": 0.81,
+       "posAvgShare": 0.75,
+       "share": 0.75
+      },
+      null,
+      {
+       "week": 7,
+       "pts": 17.3,
+       "proj": 11.9,
+       "touches": 28,
+       "eff": 0.62,
+       "posAvgPts": 17.2,
+       "posAvgTouches": 18.3,
+       "posAvgEff": 1.06,
+       "posAvgShare": 0.643,
+       "share": 0.806
+      },
+      {
+       "week": 8,
+       "pts": 6.9,
+       "proj": 14.2,
+       "touches": 20,
+       "eff": 0.35,
+       "posAvgPts": 16.0,
+       "posAvgTouches": 19.7,
+       "posAvgEff": 0.83,
+       "posAvgShare": 0.684,
+       "share": 0.905
+      },
+      {
+       "week": 9,
+       "pts": 7.4,
+       "proj": 16.5,
+       "touches": 17,
+       "eff": 0.44,
+       "posAvgPts": 13.2,
+       "posAvgTouches": 18.0,
+       "posAvgEff": 0.71,
+       "posAvgShare": 0.689,
+       "share": 0.941
+      },
+      {
+       "week": 10,
+       "pts": 15.5,
+       "proj": 15.7,
+       "touches": 25,
+       "eff": 0.62,
+       "posAvgPts": 18.8,
+       "posAvgTouches": 18.7,
+       "posAvgEff": 1.02,
+       "posAvgShare": 0.691,
+       "share": 0.87
+      },
+      {
+       "week": 11,
+       "pts": 8.7,
+       "proj": 13.9,
+       "touches": 14,
+       "eff": 0.62,
+       "posAvgPts": 15.9,
+       "posAvgTouches": 19.2,
+       "posAvgEff": 0.8,
+       "posAvgShare": 0.754,
+       "share": 0.688
+      },
+      {
+       "week": 12,
+       "pts": 18.3,
+       "proj": 14,
+       "touches": 23,
+       "eff": 0.8,
+       "posAvgPts": 18.8,
+       "posAvgTouches": 20.9,
+       "posAvgEff": 0.87,
+       "posAvgShare": 0.735,
+       "share": 0.889
+      },
+      {
+       "week": 13,
+       "pts": 5.6,
+       "proj": 13.6,
+       "touches": 9,
+       "eff": 0.62,
+       "posAvgPts": 13.1,
+       "posAvgTouches": 18.2,
+       "posAvgEff": 0.71,
+       "posAvgShare": 0.661,
+       "share": 0.636
+      }
+     ],
+     "current": {
+      "week": 14,
+      "proj": 13.9
+     },
+     "shareKey": "carries",
+     "series": {
+      "points": {
+       "last": 5.6,
+       "avg": 11.61
+      },
+      "touches": {
+       "last": 9,
+       "avg": 17.09
+      },
+      "eff": {
+       "last": 0.62,
+       "avg": 0.68
+      },
+      "share": {
+       "last": 0.636,
+       "avg": 0.73
+      }
+     },
+     "table": [
+      {
+       "label": "AVAILABILITY",
+       "value": "QUESTIONABLE — sore left ankle, day-to-day (Hafley via Fantasy Footballers 7 Dec); 'could have his practice load managed' (DK Network Week 14 report (14:08Z 8 Dec)). First report this afternoon",
+       "style": "plain"
+      },
+      {
+       "label": "ROLE",
+       "value": "64% of Miami's backfield in Week 13 before the ankle, 89% in Week 12 (archive)",
+       "style": "plain"
+      },
+      {
+       "label": "COMPETITION",
+       "value": "De'Von Achane out for the season (long priced); Jaylen Wright 36% in Week 13 (archive)",
+       "style": "plain"
+      },
+      {
+       "label": "PASSER",
+       "value": "Kyle McCord, a fifth straight start, unless Malik Willis is activated — his IR window opens Wednesday, Hafley 'I don't know yet' (Fantasy Footballers 7 Dec; DK Network 8 Dec)",
+       "style": "plain"
+      },
+      {
+       "label": "VS PROJECTION",
+       "value": "Not priced. 13.9 assumes he plays; Wednesday's report is the first evidence.",
+       "style": "priced"
+      },
+      {
+       "label": "CHECKED",
+       "value": "Wed 9 Dec 07:00: Fantasy Footballers (Hafley, 7 Dec); DK Network Week 14 report (14:08Z 8 Dec)",
+       "style": "italic"
+      }
+     ],
+     "challengers": {
+      "title": "COULD START OVER",
+      "self": 13.9,
+      "rows": [
+       {
+        "where": "FLEX",
+        "playerId": 4882093,
+        "name": "Bhayshul Tuten",
+        "proj": 13.4,
+        "gap": 0.5,
+        "gapLabel": "coin flip"
+       },
+       {
+        "where": "RB",
+        "playerId": 4047365,
+        "name": "Josh Jacobs",
+        "proj": 15.6,
+        "gap": -1.7,
+        "gapLabel": "coin flip"
+       },
+       {
+        "where": "RB",
+        "playerId": 4242335,
+        "name": "Jonathan Taylor",
+        "proj": 17.1,
+        "gap": -3.2,
+        "gapLabel": null
+       }
+      ]
+     },
+     "logic": "13.9, the top projection for the FLEX; Tuten 13.4 and Odunze 12.9 are inside the coin-flip line. Would change: inactive at 10:30 → Odunze.",
+     "next": {
+      "playerId": 4569618,
+      "surname": "Wilson"
+     }
+    }
+   },
+   {
+    "playerId": 4569618,
+    "name": "Garrett Wilson",
+    "pos": "WR",
+    "team": "NYJ",
+    "teamName": "New York",
+    "logo": "nyj",
+    "slotLine": "BE · WR · NYJ",
+    "starting": false,
+    "questionable": false,
+    "proj": 13.1,
+    "normal": 14.9,
+    "normalEstimated": false,
+    "pct": -12,
+    "tag": "TOUGH",
+    "reason": "Denver 6th-fewest to WRs",
+    "sheet": {
+     "slotLine": "BENCH · WR",
+     "opponent": "NYJ vs DEN",
+     "kickoff": "Sun 12:00",
+     "deck": "Starts over Odunze — ESPN's number.",
+     "verdict": {
+      "kind": "START",
+      "text": "START"
+     },
+     "flags": [
+      "RIVAL_QUESTIONABLE"
+     ],
+     "figures": {
+      "experts": "WR19 (19–24)",
+      "projMove": "14.3 → 13.1",
+      "matchup": "POOR · 6th vs WR (fantasytools.ai half-PPR allowed, through Wk 13; 1st = fewest)"
+     },
+     "range": {
+      "rank": 19,
+      "best": 19,
+      "worst": 24
+     },
+     "weeks": [
+      {
+       "week": 1,
+       "pts": 13.9,
+       "proj": 14.9,
+       "touches": 7,
+       "eff": 1.99,
+       "posAvgPts": 13.7,
+       "posAvgTouches": 6.9,
+       "posAvgEff": 1.98,
+       "posAvgShare": 0.234,
+       "share": 0.304
+      },
+      {
+       "week": 2,
+       "pts": 16.7,
+       "proj": 15.9,
+       "touches": 7,
+       "eff": 2.39,
+       "posAvgPts": 16.5,
+       "posAvgTouches": 7.6,
+       "posAvgEff": 2.01,
+       "posAvgShare": 0.245,
+       "share": 0.194
+      },
+      {
+       "week": 3,
+       "pts": 26.7,
+       "proj": 16.1,
+       "touches": 13,
+       "eff": 2.05,
+       "posAvgPts": 14.6,
+       "posAvgTouches": 7.8,
+       "posAvgEff": 2.04,
+       "posAvgShare": 0.266,
+       "share": 0.448
+      },
+      {
+       "week": 4,
+       "pts": 5.7,
+       "proj": 16.5,
+       "touches": 4,
+       "eff": 1.43,
+       "posAvgPts": 15.7,
+       "posAvgTouches": 8.4,
+       "posAvgEff": 1.75,
+       "posAvgShare": 0.278,
+       "share": 0.308
+      },
+      {
+       "week": 5,
+       "pts": 23.4,
+       "proj": 14.7,
+       "touches": 11,
+       "eff": 2.13,
+       "posAvgPts": 14.2,
+       "posAvgTouches": 8.2,
+       "posAvgEff": 1.7,
+       "posAvgShare": 0.264,
+       "share": 0.44
+      },
+      {
+       "week": 6,
+       "pts": 8.4,
+       "proj": 14.8,
+       "touches": 6,
+       "eff": 1.4,
+       "posAvgPts": 14.1,
+       "posAvgTouches": 9.3,
+       "posAvgEff": 1.69,
+       "posAvgShare": 0.293,
+       "share": 0.316
+      },
+      {
+       "week": 7,
+       "pts": 4.6,
+       "proj": 15.2,
+       "touches": 3,
+       "eff": 1.53,
+       "posAvgPts": 14.0,
+       "posAvgTouches": 7.5,
+       "posAvgEff": 1.84,
+       "posAvgShare": 0.281,
+       "share": 0.136
+      },
+      {
+       "week": 8,
+       "pts": 14.3,
+       "proj": 14.2,
+       "touches": 12,
+       "eff": 1.19,
+       "posAvgPts": 14.8,
+       "posAvgTouches": 8.8,
+       "posAvgEff": 1.65,
+       "posAvgShare": 0.301,
+       "share": 0.387
+      },
+      null,
+      {
+       "week": 10,
+       "pts": 15.6,
+       "proj": 12.8,
+       "touches": 14,
+       "eff": 1.11,
+       "posAvgPts": 13.6,
+       "posAvgTouches": 7.8,
+       "posAvgEff": 1.68,
+       "posAvgShare": 0.261,
+       "share": 0.35
+      },
+      {
+       "week": 11,
+       "pts": 6.9,
+       "proj": 14.1,
+       "touches": 5,
+       "eff": 1.38,
+       "posAvgPts": 13.1,
+       "posAvgTouches": 7.2,
+       "posAvgEff": 1.98,
+       "posAvgShare": 0.254,
+       "share": 0.294
+      },
+      {
+       "week": 12,
+       "pts": 11.4,
+       "proj": 14.3,
+       "touches": 5,
+       "eff": 2.28,
+       "posAvgPts": 12.8,
+       "posAvgTouches": 7.4,
+       "posAvgEff": 1.69,
+       "posAvgShare": 0.291,
+       "share": 0.278
+      },
+      null
+     ],
+     "current": {
+      "week": 14,
+      "proj": 13.1
+     },
+     "shareKey": "targets",
+     "series": {
+      "points": {
+       "last": 11.4,
+       "avg": 13.42
+      },
+      "touches": {
+       "last": 5,
+       "avg": 7.91
+      },
+      "eff": {
+       "last": 2.28,
+       "avg": 1.72
+      },
+      "share": {
+       "last": 0.278,
+       "avg": 0.31
+      }
+     },
+     "table": [
+      {
+       "label": "AVAILABILITY",
+       "value": "ACTIVE — no designation; no note on the Jets' list (DK Network Week 14 report (14:08Z 8 Dec))",
+       "style": "plain"
+      },
+      {
+       "label": "ROLE",
+       "value": "28% of the Jets' targets in Week 12 (archive); back from the Week 13 bye",
+       "style": "plain"
+      },
+      {
+       "label": "COMPETITION",
+       "value": "Omar Cooper Jr. (ankle/hip, TBD) expected back at practice Tuesday — Glenn (NFL.com roundup 8 Dec), after the 13.1 was set, so not priced",
+       "style": "plain"
+      },
+      {
+       "label": "PASSER",
+       "value": "Geno Smith — no quarterback note",
+       "style": "plain"
+      },
+      {
+       "label": "VS PROJECTION",
+       "value": "Not priced. Cooper's return to practice came after the 13.1.",
+       "style": "priced"
+      },
+      {
+       "label": "CHECKED",
+       "value": "Wed 9 Dec 07:00: NFL.com Tuesday roundup; DK Network Week 14 report (14:08Z 8 Dec)",
+       "style": "italic"
+      }
+     ],
+     "challengers": {
+      "title": "COULD START OVER",
+      "self": 13.1,
+      "rows": [
+       {
+        "where": "WR",
+        "playerId": 4431299,
+        "name": "Rome Odunze",
+        "proj": 12.9,
+        "gap": 0.2,
+        "gapLabel": "coin flip"
+       },
+       {
+        "where": "FLEX",
+        "playerId": 4882093,
+        "name": "Bhayshul Tuten",
+        "proj": 13.4,
+        "gap": -0.3,
+        "gapLabel": "coin flip"
+       },
+       {
+        "where": "WR",
+        "playerId": 4701936,
+        "name": "Matthew Golden",
+        "proj": 16.6,
+        "gap": -3.5,
+        "gapLabel": null
+       }
+      ]
+     },
+     "logic": "13.1 vs Odunze 12.9 — a coin flip, ESPN's number decides. Cooper's return is unpriced and could trim his share. Would change: an injury report.",
+     "next": {
+      "playerId": 4428331,
+      "surname": "Rice"
+     }
+    }
+   },
+   {
+    "playerId": 4428331,
+    "name": "Rashee Rice",
+    "pos": "WR",
+    "team": "KC",
+    "teamName": "Kansas City",
+    "logo": "kc",
+    "slotLine": "BE · WR · KC",
+    "starting": false,
+    "questionable": false,
+    "proj": 10.4,
+    "normal": 12.9,
+    "normalEstimated": false,
+    "pct": -20,
+    "tag": "TOUGH",
+    "reason": "Cincinnati 13th vs WRs",
+    "sheet": {
+     "slotLine": "BENCH · WR",
+     "opponent": "KC @ CIN",
+     "kickoff": "Sun 12:00",
+     "deck": "Sixth option for five seats.",
+     "verdict": {
+      "kind": "BENCH",
+      "text": "BENCH"
+     },
+     "flags": [
+      "ROLE_UP"
+     ],
+     "figures": {
+      "experts": "WR32 (28–33)",
+      "projMove": "10.3 → 10.4",
+      "matchup": "SHAKY · 13th vs WR (fantasytools.ai half-PPR allowed, through Wk 13; 1st = fewest)"
+     },
+     "range": {
+      "rank": 32,
+      "best": 28,
+      "worst": 33
+     },
+     "weeks": [
+      {
+       "week": 1,
+       "pts": 9.9,
+       "proj": 14.4,
+       "touches": 2,
+       "eff": 4.95,
+       "posAvgPts": 13.7,
+       "posAvgTouches": 6.9,
+       "posAvgEff": 1.98,
+       "posAvgShare": 0.234,
+       "share": 0.083
+      },
+      {
+       "week": 2,
+       "pts": 12.3,
+       "proj": 15.1,
+       "touches": 6,
+       "eff": 2.05,
+       "posAvgPts": 16.5,
+       "posAvgTouches": 7.6,
+       "posAvgEff": 2.01,
+       "posAvgShare": 0.245,
+       "share": 0.14
+      },
+      {
+       "week": 3,
+       "pts": 15.8,
+       "proj": 12.8,
+       "touches": 9,
+       "eff": 1.76,
+       "posAvgPts": 14.6,
+       "posAvgTouches": 7.8,
+       "posAvgEff": 2.04,
+       "posAvgShare": 0.266,
+       "share": 0.429
+      },
+      null,
+      null,
+      null,
+      null,
+      {
+       "week": 8,
+       "pts": 18.3,
+       "proj": 12.7,
+       "touches": 8,
+       "eff": 2.29,
+       "posAvgPts": 14.8,
+       "posAvgTouches": 8.8,
+       "posAvgEff": 1.65,
+       "posAvgShare": 0.301,
+       "share": 0.229
+      },
+      {
+       "week": 9,
+       "pts": 9.9,
+       "proj": 13.9,
+       "touches": 7,
+       "eff": 1.41,
+       "posAvgPts": 15.5,
+       "posAvgTouches": 8.4,
+       "posAvgEff": 1.89,
+       "posAvgShare": 0.312,
+       "share": 0.269
+      },
+      {
+       "week": 10,
+       "pts": 13.2,
+       "proj": 13.4,
+       "touches": 6,
+       "eff": 2.2,
+       "posAvgPts": 13.6,
+       "posAvgTouches": 7.8,
+       "posAvgEff": 1.68,
+       "posAvgShare": 0.261,
+       "share": 0.222
+      },
+      {
+       "week": 11,
+       "pts": 11.3,
+       "proj": 12.8,
+       "touches": 6,
+       "eff": 1.88,
+       "posAvgPts": 13.1,
+       "posAvgTouches": 7.2,
+       "posAvgEff": 1.98,
+       "posAvgShare": 0.254,
+       "share": 0.2
+      },
+      {
+       "week": 12,
+       "pts": 3.9,
+       "proj": 10.9,
+       "touches": 5,
+       "eff": 0.78,
+       "posAvgPts": 12.8,
+       "posAvgTouches": 7.4,
+       "posAvgEff": 1.69,
+       "posAvgShare": 0.291,
+       "share": 0.208
+      },
+      {
+       "week": 13,
+       "pts": 9.2,
+       "proj": 10.3,
+       "touches": 7,
+       "eff": 1.31,
+       "posAvgPts": 14.1,
+       "posAvgTouches": 7.8,
+       "posAvgEff": 1.79,
+       "posAvgShare": 0.29,
+       "share": 0.184
+      }
+     ],
+     "current": {
+      "week": 14,
+      "proj": 10.4
+     },
+     "shareKey": "targets",
+     "series": {
+      "points": {
+       "last": 9.2,
+       "avg": 11.53
+      },
+      "touches": {
+       "last": 7,
+       "avg": 6.22
+      },
+      "eff": {
+       "last": 1.31,
+       "avg": 2.07
+      },
+      "share": {
+       "last": 0.184,
+       "avg": 0.22
+      }
+     },
+     "table": [
+      {
+       "label": "AVAILABILITY",
+       "value": "ACTIVE — Kansas City's Week 14 list is linemen only (DK Network Week 14 report (14:08Z 8 Dec))",
+       "style": "plain"
+      },
+      {
+       "label": "ROLE",
+       "value": "7 targets, 18% of Kansas City's in Week 13 (archive)",
+       "style": "plain"
+      },
+      {
+       "label": "COMPETITION",
+       "value": "Tyquan Thornton out 12-16 weeks (NBC 8 Dec, carried); Josh Downs 26%, Travis Kelce 18% (archive)",
+       "style": "plain"
+      },
+      {
+       "label": "PASSER",
+       "value": "Patrick Mahomes, active",
+       "style": "plain"
+      },
+      {
+       "label": "CHECKED",
+       "value": "Wed 9 Dec 07:00: DK Network Week 14 report (14:08Z 8 Dec) — no change",
+       "style": "italic"
+      }
+     ],
+     "challengers": {
+      "title": "COULD START OVER",
+      "self": 10.4,
+      "rows": [
+       {
+        "where": "WR",
+        "playerId": 4431299,
+        "name": "Rome Odunze",
+        "proj": 12.9,
+        "gap": -2.5,
+        "gapLabel": null
+       },
+       {
+        "where": "FLEX",
+        "playerId": 4882093,
+        "name": "Bhayshul Tuten",
+        "proj": 13.4,
+        "gap": -3.0,
+        "gapLabel": null
+       },
+       {
+        "where": "WR",
+        "playerId": 4701936,
+        "name": "Matthew Golden",
+        "proj": 16.6,
+        "gap": -6.2,
+        "gapLabel": null
+       }
+      ]
+     },
+     "logic": "10.4, behind Wilson, Odunze and Gordon. Would change: two of them out.",
+     "next": {
       "playerId": 4426354,
       "surname": "Pickens"
      }
@@ -1808,25 +3162,26 @@
     "team": "DAL",
     "teamName": "Dallas",
     "logo": "dal",
-    "slotLine": "FLEX · WR · DAL",
-    "starting": true,
+    "slotLine": "BE · WR · DAL",
+    "starting": false,
     "questionable": false,
     "proj": 0,
     "normal": 14.1,
     "normalEstimated": false,
     "pct": -100,
     "tag": "AVOID",
-    "reason": "No game in Week 14",
+    "reason": "Dallas bye, Week 14",
     "sheet": {
-     "slotLine": "STARTING · FLEX",
+     "slotLine": "BENCH · WR",
      "opponent": "DAL @ ?",
      "kickoff": null,
-     "deck": "Dallas on bye — move him out.",
+     "deck": "On bye.",
      "verdict": {
       "kind": "BENCH",
       "text": "BENCH"
      },
      "flags": [
+      "RIVAL_QUESTIONABLE",
       "VACATED"
      ],
      "figures": {
@@ -2018,7 +3373,7 @@
       },
       {
        "label": "COMPETITION",
-       "value": "Jake Ferguson (knee) out — irrelevant on a bye week",
+       "value": "CeeDee Lamb and Jake Ferguson flags are irrelevant on a bye week",
        "style": "plain"
       },
       {
@@ -2028,1553 +3383,28 @@
       },
       {
        "label": "CHECKED",
-       "value": "Tue 8 Dec 16:00: league file (DAL bye 14); Cowboys search — nothing for a bye week",
+       "value": "Wed 9 Dec 07:00: league file (DAL bye, Week 14) — no search: nothing changes a bye",
        "style": "italic"
       }
      ],
      "challengers": {
-      "title": "CLOSEST CHALLENGER",
+      "title": "COULD START OVER",
       "self": 0,
       "rows": [
        {
-        "where": "BENCH",
-        "playerId": 4242335,
-        "name": "Jonathan Taylor",
-        "proj": 17.1,
-        "gap": -17.1,
-        "gapLabel": null
-       }
-      ]
-     },
-     "logic": "0.0 — on bye. His FLEX seat goes to Gordon (13.9). Would change: nothing; there's no game.",
-     "next": {
-      "playerId": -16002,
-      "surname": "Bills D/ST"
-     }
-    }
-   },
-   {
-    "playerId": -16002,
-    "name": "Bills D/ST",
-    "pos": "DST",
-    "team": "BUF",
-    "teamName": "Buffalo",
-    "logo": "buf",
-    "slotLine": "D/ST · BUF",
-    "starting": true,
-    "questionable": false,
-    "proj": 7.1,
-    "normal": 7.7,
-    "normalEstimated": false,
-    "pct": -7,
-    "tag": "NEUTRAL",
-    "reason": "Seahawks D/ST +1.2, inside the line",
-    "sheet": {
-     "slotLine": "STARTING · D/ST",
-     "opponent": "BUF @ GB",
-     "kickoff": "Sun 19:20",
-     "deck": "Hold at Green Bay.",
-     "verdict": {
-      "kind": "START",
-      "text": "START"
-     },
-     "flags": [],
-     "figures": {
-      "experts": "D/ST13 (7–18)",
-      "projMove": "7.8 → 7.1",
-      "matchup": null
-     },
-     "range": {
-      "rank": 13,
-      "best": 7,
-      "worst": 18
-     },
-     "weeks": [
-      null,
-      null,
-      null,
-      {
-       "week": 4,
-       "pts": 4,
-       "proj": 8,
-       "posAvgPts": 5.2
-      },
-      null,
-      null,
-      null,
-      null,
-      null,
-      {
-       "week": 10,
-       "pts": 11,
-       "proj": 7,
-       "posAvgPts": 7.4
-      },
-      {
-       "week": 11,
-       "pts": 7,
-       "proj": 7.9,
-       "posAvgPts": 5.8
-      },
-      null,
-      {
-       "week": 13,
-       "pts": 6,
-       "proj": 7.8,
-       "posAvgPts": 6.1
-      }
-     ],
-     "current": {
-      "week": 14,
-      "proj": 7.1
-     },
-     "shareKey": null,
-     "series": {
-      "points": {
-       "last": 6,
-       "avg": 7
-      }
-     },
-     "table": [
-      {
-       "label": "AVAILABILITY",
-       "value": "ACTIVE",
-       "style": "plain"
-      },
-      {
-       "label": "CHECKED",
-       "value": "Tue 8 Dec 16:00: DK Network (Rousseau knee, Bernard hip TBD, 8 Dec); wire: Seahawks D/ST 8.3, Raiders 8.1",
-       "style": "italic"
-      }
-     ],
-     "challengers": {
-      "title": "CLOSEST CHALLENGER",
-      "self": 7.1,
-      "rows": [
-       {
-        "where": "FREE AGENT",
-        "playerId": -16026,
-        "name": "Seahawks D/ST",
-        "proj": 8.3,
-        "gap": -1.2,
-        "gapLabel": "coin flip"
-       }
-      ]
-     },
-     "logic": "7.1 against Seahawks D/ST 8.3 — inside the coin-flip line. Would change: a gap over 2.",
-     "next": {
-      "playerId": 17372,
-      "surname": "Boswell"
-     }
-    }
-   },
-   {
-    "playerId": 17372,
-    "name": "Chris Boswell",
-    "pos": "K",
-    "team": "PIT",
-    "teamName": "Pittsburgh",
-    "logo": "pit",
-    "slotLine": "K · PIT",
-    "starting": true,
-    "questionable": false,
-    "proj": 8.7,
-    "normal": 9.5,
-    "normalEstimated": false,
-    "pct": -9,
-    "tag": "TOUGH",
-    "reason": "Jason Sanders +2.0, on the line",
-    "sheet": {
-     "slotLine": "STARTING · K",
-     "opponent": "PIT @ JAX",
-     "kickoff": "Mon 19:15",
-     "deck": "Hold; plays Monday.",
-     "verdict": {
-      "kind": "START",
-      "text": "START"
-     },
-     "flags": [],
-     "figures": {
-      "experts": "K13 (10–17)",
-      "projMove": "8.1 → 8.7",
-      "matchup": null
-     },
-     "range": {
-      "rank": 13,
-      "best": 10,
-      "worst": 17
-     },
-     "weeks": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      {
-       "week": 6,
-       "pts": 17,
-       "proj": 8.7,
-       "posAvgPts": 8.4
-      },
-      {
-       "week": 7,
-       "pts": 11,
-       "proj": 11.3,
-       "posAvgPts": 7.4
-      },
-      {
-       "week": 8,
-       "pts": 8,
-       "proj": 10.4,
-       "posAvgPts": 7.2
-      },
-      null,
-      null,
-      {
-       "week": 11,
-       "pts": 13,
-       "proj": 10.1,
-       "posAvgPts": 8.8
-      },
-      {
-       "week": 12,
-       "pts": 10,
-       "proj": 8.6,
-       "posAvgPts": 9.9
-      },
-      {
-       "week": 13,
-       "pts": 7,
-       "proj": 8.1,
-       "posAvgPts": 6.3
-      }
-     ],
-     "current": {
-      "week": 14,
-      "proj": 8.7
-     },
-     "shareKey": null,
-     "series": {
-      "points": {
-       "last": 7,
-       "avg": 11
-      }
-     },
-     "table": [
-      {
-       "label": "AVAILABILITY",
-       "value": "ACTIVE",
-       "style": "plain"
-      },
-      {
-       "label": "CHECKED",
-       "value": "Tue 8 Dec 16:00: The Big Lead K12 at Jacksonville; best wire kicker Jason Sanders 10.7",
-       "style": "italic"
-      }
-     ],
-     "challengers": {
-      "title": "CLOSEST CHALLENGER",
-      "self": 8.7,
-      "rows": [
-       {
-        "where": "FREE AGENT",
-        "playerId": 3124679,
-        "name": "Jason Sanders",
-        "proj": 10.7,
-        "gap": -2.0,
-        "gapLabel": "on the line"
-       }
-      ]
-     },
-     "logic": "8.7 against Sanders 10.7 — exactly 2.0; a kicker stream that small isn't worth a move. Would change: a larger gap.",
-     "next": {
-      "playerId": 4242335,
-      "surname": "Taylor"
-     }
-    }
-   },
-   {
-    "playerId": 4242335,
-    "name": "Jonathan Taylor",
-    "pos": "RB",
-    "team": "IND",
-    "teamName": "Indianapolis",
-    "logo": "ind",
-    "slotLine": "BE · RB · IND",
-    "starting": false,
-    "questionable": false,
-    "proj": 17.1,
-    "normal": 17.9,
-    "normalEstimated": false,
-    "pct": -5,
-    "tag": "NEUTRAL",
-    "reason": "Back from bye; Philadelphia 16th vs RBs",
-    "sheet": {
-     "slotLine": "BENCH · RB",
-     "opponent": "IND @ PHI",
-     "kickoff": "Sun 12:00",
-     "deck": "Back from bye; Richardson the starter.",
-     "verdict": {
-      "kind": "START",
-      "text": "START"
-     },
-     "flags": [
-      "QB_CHANGE"
-     ],
-     "figures": {
-      "experts": "RB9 (6–10)",
-      "projMove": "14.0 → 17.1",
-      "matchup": "AVERAGE · 16th vs RB (fantasytools.ai half-PPR allowed, through Wk 13; 1st = fewest)"
-     },
-     "range": {
-      "rank": 9,
-      "best": 6,
-      "worst": 10
-     },
-     "weeks": [
-      {
-       "week": 1,
-       "pts": 25.1,
-       "proj": 17.8,
-       "touches": 23,
-       "eff": 1.09,
-       "posAvgPts": 19.0,
-       "posAvgTouches": 20.2,
-       "posAvgEff": 0.9,
-       "posAvgShare": 0.713,
-       "share": 1.0
-      },
-      {
-       "week": 2,
-       "pts": 29.2,
-       "proj": 18.5,
-       "touches": 28,
-       "eff": 1.04,
-       "posAvgPts": 14.2,
-       "posAvgTouches": 19.4,
-       "posAvgEff": 0.75,
-       "posAvgShare": 0.701,
-       "share": 0.923
-      },
-      {
-       "week": 3,
-       "pts": 9.2,
-       "proj": 20.7,
-       "touches": 26,
-       "eff": 0.35,
-       "posAvgPts": 15.3,
-       "posAvgTouches": 20.3,
-       "posAvgEff": 0.73,
-       "posAvgShare": 0.758,
-       "share": 0.852
-      },
-      {
-       "week": 4,
-       "pts": 22.7,
-       "proj": 20.4,
-       "touches": 24,
-       "eff": 0.95,
-       "posAvgPts": 17.3,
-       "posAvgTouches": 19.2,
-       "posAvgEff": 0.86,
-       "posAvgShare": 0.724,
-       "share": 0.769
-      },
-      {
-       "week": 5,
-       "pts": 11.2,
-       "proj": 19,
-       "touches": 19,
-       "eff": 0.59,
-       "posAvgPts": 16.0,
-       "posAvgTouches": 18.9,
-       "posAvgEff": 0.81,
-       "posAvgShare": 0.75,
-       "share": 0.75
-      },
-      {
-       "week": 6,
-       "pts": 21.1,
-       "proj": 19.6,
-       "touches": 25,
-       "eff": 0.84,
-       "posAvgPts": 13.9,
-       "posAvgTouches": 18.4,
-       "posAvgEff": 0.74,
-       "posAvgShare": 0.736,
-       "share": 0.84
-      },
-      {
-       "week": 7,
-       "pts": 19,
-       "proj": 15.3,
-       "touches": 21,
-       "eff": 0.9,
-       "posAvgPts": 17.2,
-       "posAvgTouches": 18.3,
-       "posAvgEff": 1.06,
-       "posAvgShare": 0.643,
-       "share": 0.621
-      },
-      {
-       "week": 8,
-       "pts": 6.7,
-       "proj": 15.7,
-       "touches": 13,
-       "eff": 0.52,
-       "posAvgPts": 16.0,
-       "posAvgTouches": 19.7,
-       "posAvgEff": 0.83,
-       "posAvgShare": 0.684,
-       "share": 0.615
-      },
-      {
-       "week": 9,
-       "pts": 9.4,
-       "proj": 19.6,
-       "touches": 18,
-       "eff": 0.52,
-       "posAvgPts": 13.2,
-       "posAvgTouches": 18.0,
-       "posAvgEff": 0.71,
-       "posAvgShare": 0.689,
-       "share": 0.684
-      },
-      {
-       "week": 10,
-       "pts": 12.3,
-       "proj": 17.9,
-       "touches": 20,
-       "eff": 0.61,
-       "posAvgPts": 18.8,
-       "posAvgTouches": 18.7,
-       "posAvgEff": 1.02,
-       "posAvgShare": 0.691,
-       "share": 0.571
-      },
-      {
-       "week": 11,
-       "pts": 6.7,
-       "proj": 16.6,
-       "touches": 16,
-       "eff": 0.42,
-       "posAvgPts": 15.9,
-       "posAvgTouches": 19.2,
-       "posAvgEff": 0.8,
-       "posAvgShare": 0.754,
-       "share": 0.786
-      },
-      {
-       "week": 12,
-       "pts": 32.9,
-       "proj": 14,
-       "touches": 25,
-       "eff": 1.32,
-       "posAvgPts": 18.8,
-       "posAvgTouches": 20.9,
-       "posAvgEff": 0.87,
-       "posAvgShare": 0.735,
-       "share": 1.0
-      },
-      null
-     ],
-     "current": {
-      "week": 14,
-      "proj": 17.1
-     },
-     "shareKey": "carries",
-     "series": {
-      "points": {
-       "last": 32.9,
-       "avg": 17.12
-      },
-      "touches": {
-       "last": 25,
-       "avg": 21.5
-      },
-      "eff": {
-       "last": 1.32,
-       "avg": 0.76
-      },
-      "share": {
-       "last": 1.0,
-       "avg": 0.78
-      }
-     },
-     "table": [
-      {
-       "label": "AVAILABILITY",
-       "value": "ACTIVE — no designation; back from the Colts' Week 13 bye",
-       "style": "plain"
-      },
-      {
-       "label": "ROLE",
-       "value": "100% of Indianapolis' backfield in Week 12, 21 carries, 4 targets (archive); RB9 in The Big Lead",
-       "style": "plain"
-      },
-      {
-       "label": "COMPETITION",
-       "value": "Seth McGowan (hamstring) expected to miss some time (NBC 8 Dec) — the screen lists Taylor as exposed; never a drop",
-       "style": "plain"
-      },
-      {
-       "label": "PASSER",
-       "value": "Anthony Richardson Sr. — Steichen says the plan is for him to start the rest of the season (NBC; Yahoo 7 Dec)",
-       "style": "plain"
-      },
-      {
-       "label": "CHECKED",
-       "value": "Tue 8 Dec 16:00: Yahoo/Heavy (Richardson the starter for the rest of 2026); NBC (McGowan hamstring, expected to miss time, 8 Dec)",
-       "style": "italic"
-      }
-     ],
-     "challengers": {
-      "title": "COULD START OVER",
-      "self": 17.1,
-      "rows": [
-       {
-        "where": "FLEX",
-        "playerId": 4426354,
-        "name": "George Pickens",
-        "proj": 0,
-        "gap": 17.1,
-        "gapLabel": null
-       },
-       {
-        "where": "RB",
-        "playerId": 4362619,
-        "name": "Chris Rodriguez Jr.",
-        "proj": 4.3,
-        "gap": 12.8,
-        "gapLabel": null
-       },
-       {
-        "where": "RB",
-        "playerId": 4047365,
-        "name": "Josh Jacobs",
-        "proj": 15.6,
-        "gap": 1.5,
-        "gapLabel": "coin flip"
-       }
-      ]
-     },
-     "logic": "17.1, the top back on the roster: starts over Rodriguez (4.3). Would change: an injury report.",
-     "next": {
-      "playerId": 4711533,
-      "surname": "Gordon"
-     }
-    }
-   },
-   {
-    "playerId": 4711533,
-    "name": "Ollie Gordon II",
-    "pos": "RB",
-    "team": "MIA",
-    "teamName": "Miami",
-    "logo": "mia",
-    "slotLine": "BE · RB · MIA",
-    "starting": false,
-    "questionable": true,
-    "proj": 13.9,
-    "normal": 13.3,
-    "normalEstimated": false,
-    "pct": 5,
-    "tag": "NEUTRAL",
-    "reason": "Day-to-day ankle; Chicago 18th vs RBs",
-    "sheet": {
-     "slotLine": "BENCH · RB",
-     "opponent": "MIA vs CHI",
-     "kickoff": "Sun 12:00",
-     "deck": "Into Pickens' FLEX seat, if active.",
-     "verdict": {
-      "kind": "IF_ACTIVE",
-      "text": "START IF ACTIVE — ELSE ROME ODUNZE AT 10:30"
-     },
-     "flags": [
-      "OWN_QUESTIONABLE",
-      "ROLE_UP",
-      "VACATED",
-      "QB_CHANGE"
-     ],
-     "figures": {
-      "experts": "RB21 (15–24)",
-      "projMove": "13.6 → 13.9",
-      "matchup": "AVERAGE · 18th vs RB (fantasytools.ai half-PPR allowed, through Wk 13; 1st = fewest)"
-     },
-     "range": {
-      "rank": 21,
-      "best": 15,
-      "worst": 24
-     },
-     "weeks": [
-      null,
-      {
-       "week": 2,
-       "pts": 0.7,
-       "proj": null,
-       "touches": 3,
-       "eff": 0.23,
-       "posAvgPts": 14.2,
-       "posAvgTouches": 19.4,
-       "posAvgEff": 0.75,
-       "posAvgShare": 0.701,
-       "share": 0.12
-      },
-      {
-       "week": 3,
-       "pts": 14.5,
-       "proj": null,
-       "touches": 20,
-       "eff": 0.72,
-       "posAvgPts": 15.3,
-       "posAvgTouches": 20.3,
-       "posAvgEff": 0.73,
-       "posAvgShare": 0.758,
-       "share": 0.85
-      },
-      {
-       "week": 4,
-       "pts": 18,
-       "proj": 9,
-       "touches": 11,
-       "eff": 1.64,
-       "posAvgPts": 17.3,
-       "posAvgTouches": 19.2,
-       "posAvgEff": 0.86,
-       "posAvgShare": 0.724,
-       "share": 0.529
-      },
-      {
-       "week": 5,
-       "pts": 14.8,
-       "proj": 10.9,
-       "touches": 18,
-       "eff": 0.82,
-       "posAvgPts": 16.0,
-       "posAvgTouches": 18.9,
-       "posAvgEff": 0.81,
-       "posAvgShare": 0.75,
-       "share": 0.75
-      },
-      null,
-      {
-       "week": 7,
-       "pts": 17.3,
-       "proj": 11.9,
-       "touches": 28,
-       "eff": 0.62,
-       "posAvgPts": 17.2,
-       "posAvgTouches": 18.3,
-       "posAvgEff": 1.06,
-       "posAvgShare": 0.643,
-       "share": 0.806
-      },
-      {
-       "week": 8,
-       "pts": 6.9,
-       "proj": 14.2,
-       "touches": 20,
-       "eff": 0.35,
-       "posAvgPts": 16.0,
-       "posAvgTouches": 19.7,
-       "posAvgEff": 0.83,
-       "posAvgShare": 0.684,
-       "share": 0.905
-      },
-      {
-       "week": 9,
-       "pts": 7.4,
-       "proj": 16.5,
-       "touches": 17,
-       "eff": 0.44,
-       "posAvgPts": 13.2,
-       "posAvgTouches": 18.0,
-       "posAvgEff": 0.71,
-       "posAvgShare": 0.689,
-       "share": 0.941
-      },
-      {
-       "week": 10,
-       "pts": 15.5,
-       "proj": 15.7,
-       "touches": 25,
-       "eff": 0.62,
-       "posAvgPts": 18.8,
-       "posAvgTouches": 18.7,
-       "posAvgEff": 1.02,
-       "posAvgShare": 0.691,
-       "share": 0.87
-      },
-      {
-       "week": 11,
-       "pts": 8.7,
-       "proj": 13.9,
-       "touches": 14,
-       "eff": 0.62,
-       "posAvgPts": 15.9,
-       "posAvgTouches": 19.2,
-       "posAvgEff": 0.8,
-       "posAvgShare": 0.754,
-       "share": 0.688
-      },
-      {
-       "week": 12,
-       "pts": 18.3,
-       "proj": 14,
-       "touches": 23,
-       "eff": 0.8,
-       "posAvgPts": 18.8,
-       "posAvgTouches": 20.9,
-       "posAvgEff": 0.87,
-       "posAvgShare": 0.735,
-       "share": 0.889
-      },
-      {
-       "week": 13,
-       "pts": 5.6,
-       "proj": 13.6,
-       "touches": 9,
-       "eff": 0.62,
-       "posAvgPts": 13.1,
-       "posAvgTouches": 18.2,
-       "posAvgEff": 0.71,
-       "posAvgShare": 0.661,
-       "share": 0.636
-      }
-     ],
-     "current": {
-      "week": 14,
-      "proj": 13.9
-     },
-     "shareKey": "carries",
-     "series": {
-      "points": {
-       "last": 5.6,
-       "avg": 11.61
-      },
-      "touches": {
-       "last": 9,
-       "avg": 17.09
-      },
-      "eff": {
-       "last": 0.62,
-       "avg": 0.68
-      },
-      "share": {
-       "last": 0.636,
-       "avg": 0.73
-      }
-     },
-     "table": [
-      {
-       "label": "AVAILABILITY",
-       "value": "QUESTIONABLE — left ankle, 'sore', day-to-day; Miami may cut his practice load (Rotowire 7 Dec)",
-       "style": "plain"
-      },
-      {
-       "label": "ROLE",
-       "value": "64% of Miami's backfield in Week 13 before the ankle, 89% in Week 12 (archive)",
-       "style": "plain"
-      },
-      {
-       "label": "COMPETITION",
-       "value": "Achane out for the season (NBC 8 Dec) — long priced; Kaytron Allen and Jaylen Wright split the second half",
-       "style": "plain"
-      },
-      {
-       "label": "PASSER",
-       "value": "Kyle McCord, unless Malik Willis returns from IR (Pro Football Rumors 7 Dec)",
-       "style": "plain"
-      },
-      {
-       "label": "VS PROJECTION",
-       "value": "Not priced. ESPN projects 13.9 as if healthy. Wednesday's practice decides.",
-       "style": "priced"
-      },
-      {
-       "label": "CHECKED",
-       "value": "Tue 8 Dec 16:00: Rotowire (7 Dec); DK Network (TBD, 8 Dec) — no Tuesday practice news",
-       "style": "italic"
-      }
-     ],
-     "challengers": {
-      "title": "COULD START OVER",
-      "self": 13.9,
-      "rows": [
-       {
-        "where": "FLEX",
-        "playerId": 4426354,
-        "name": "George Pickens",
-        "proj": 0,
-        "gap": 13.9,
-        "gapLabel": null
-       },
-       {
-        "where": "RB",
-        "playerId": 4362619,
-        "name": "Chris Rodriguez Jr.",
-        "proj": 4.3,
-        "gap": 9.6,
-        "gapLabel": null
-       },
-       {
-        "where": "RB",
-        "playerId": 4047365,
-        "name": "Josh Jacobs",
-        "proj": 15.6,
-        "gap": -1.7,
-        "gapLabel": "coin flip"
-       }
-      ]
-     },
-     "logic": "13.9 against Wilson 13.1 and Odunze 12.9 — all coin flips; the projection puts him at FLEX. Inactive at 10:30 Sunday → Rome Odunze. Would change: limited or out Wednesday and Thursday.",
-     "next": {
-      "playerId": 4882093,
-      "surname": "Tuten"
-     }
-    }
-   },
-   {
-    "playerId": 4882093,
-    "name": "Bhayshul Tuten",
-    "pos": "RB",
-    "team": "JAX",
-    "teamName": "Jacksonville",
-    "logo": "jax",
-    "slotLine": "BE · RB · JAX",
-    "starting": false,
-    "questionable": true,
-    "proj": 13.4,
-    "normal": 13.7,
-    "normalEstimated": false,
-    "pct": -2,
-    "tag": "NEUTRAL",
-    "reason": "Questionable; Dobbins signed Monday",
-    "sheet": {
-     "slotLine": "BENCH · RB",
-     "opponent": "JAX vs PIT",
-     "kickoff": "Mon 19:15",
-     "deck": "Two weeks without practice.",
-     "verdict": {
-      "kind": "BENCH",
-      "text": "BENCH"
-     },
-     "flags": [
-      "OWN_QUESTIONABLE"
-     ],
-     "figures": {
-      "experts": "RB21 (17–22)",
-      "projMove": "17.0 → 13.4",
-      "matchup": null
-     },
-     "range": {
-      "rank": 21,
-      "best": 17,
-      "worst": 22
-     },
-     "weeks": [
-      {
-       "week": 1,
-       "pts": 9.8,
-       "proj": 12,
-       "touches": 16,
-       "eff": 0.61,
-       "posAvgPts": 19.0,
-       "posAvgTouches": 20.2,
-       "posAvgEff": 0.9,
-       "posAvgShare": 0.713,
-       "share": 0.6
-      },
-      {
-       "week": 2,
-       "pts": 14.2,
-       "proj": 10.1,
-       "touches": 15,
-       "eff": 0.95,
-       "posAvgPts": 14.2,
-       "posAvgTouches": 19.4,
-       "posAvgEff": 0.75,
-       "posAvgShare": 0.701,
-       "share": 0.591
-      },
-      {
-       "week": 3,
-       "pts": 17,
-       "proj": 11,
-       "touches": 17,
-       "eff": 1.0,
-       "posAvgPts": 15.3,
-       "posAvgTouches": 20.3,
-       "posAvgEff": 0.73,
-       "posAvgShare": 0.758,
-       "share": 0.652
-      },
-      {
-       "week": 4,
-       "pts": 11.1,
-       "proj": 12.7,
-       "touches": 19,
-       "eff": 0.58,
-       "posAvgPts": 17.3,
-       "posAvgTouches": 19.2,
-       "posAvgEff": 0.86,
-       "posAvgShare": 0.724,
-       "share": 0.739
-      },
-      {
-       "week": 5,
-       "pts": 11.6,
-       "proj": 14,
-       "touches": 25,
-       "eff": 0.46,
-       "posAvgPts": 16.0,
-       "posAvgTouches": 18.9,
-       "posAvgEff": 0.81,
-       "posAvgShare": 0.75,
-       "share": 0.917
-      },
-      {
-       "week": 6,
-       "pts": 24.7,
-       "proj": 12.7,
-       "touches": 16,
-       "eff": 1.54,
-       "posAvgPts": 13.9,
-       "posAvgTouches": 18.4,
-       "posAvgEff": 0.74,
-       "posAvgShare": 0.736,
-       "share": 0.5
-      },
-      null,
-      {
-       "week": 8,
-       "pts": 29.9,
-       "proj": 14.6,
-       "touches": 18,
-       "eff": 1.66,
-       "posAvgPts": 16.0,
-       "posAvgTouches": 19.7,
-       "posAvgEff": 0.83,
-       "posAvgShare": 0.684,
-       "share": 0.727
-      },
-      {
-       "week": 9,
-       "pts": 8.9,
-       "proj": 15.5,
-       "touches": 12,
-       "eff": 0.74,
-       "posAvgPts": 13.2,
-       "posAvgTouches": 18.0,
-       "posAvgEff": 0.71,
-       "posAvgShare": 0.689,
-       "share": 0.545
-      },
-      {
-       "week": 10,
-       "pts": 20.3,
-       "proj": 17.3,
-       "touches": 30,
-       "eff": 0.68,
-       "posAvgPts": 18.8,
-       "posAvgTouches": 18.7,
-       "posAvgEff": 1.02,
-       "posAvgShare": 0.691,
-       "share": 0.867
-      },
-      {
-       "week": 11,
-       "pts": 8.3,
-       "proj": 17,
-       "touches": 13,
-       "eff": 0.64,
-       "posAvgPts": 15.9,
-       "posAvgTouches": 19.2,
-       "posAvgEff": 0.8,
-       "posAvgShare": 0.754,
-       "share": 0.714
-      },
-      null,
-      null
-     ],
-     "current": {
-      "week": 14,
-      "proj": 13.4
-     },
-     "shareKey": "carries",
-     "series": {
-      "points": {
-       "last": 8.3,
-       "avg": 15.58
-      },
-      "touches": {
-       "last": 13,
-       "avg": 18.1
-      },
-      "eff": {
-       "last": 0.64,
-       "avg": 0.89
-      },
-      "share": {
-       "last": 0.714,
-       "avg": 0.69
-      }
-     },
-     "table": [
-      {
-       "label": "AVAILABILITY",
-       "value": "QUESTIONABLE — ankle and foot; inactive in Week 13 after not practising (DK Network 8 Dec)",
-       "style": "plain"
-      },
-      {
-       "label": "ROLE",
-       "value": "No snaps in Weeks 12-13 (archive)",
-       "style": "plain"
-      },
-      {
-       "label": "COMPETITION",
-       "value": "J.K. Dobbins signed Monday (CBS 7 Dec); Abdullah led the Week 13 backfield (FantasyPros 8 Dec)",
-       "style": "plain"
-      },
-      {
-       "label": "PASSER",
-       "value": "Trevor Lawrence, active",
-       "style": "plain"
-      },
-      {
-       "label": "VS PROJECTION",
-       "value": "Not priced. 13.4 assumes he plays after two weeks without practice. Believe the practice report.",
-       "style": "priced"
-      },
-      {
-       "label": "CHECKED",
-       "value": "Tue 8 Dec 16:00: DK Network (8 Dec); CBS (Dobbins, 7 Dec)",
-       "style": "italic"
-      }
-     ],
-     "challengers": {
-      "title": "COULD START OVER",
-      "self": 13.4,
-      "rows": [
-       {
-        "where": "FLEX",
-        "playerId": 4426354,
-        "name": "George Pickens",
-        "proj": 0,
-        "gap": 13.4,
-        "gapLabel": null
-       },
-       {
-        "where": "RB",
-        "playerId": 4362619,
-        "name": "Chris Rodriguez Jr.",
-        "proj": 4.3,
-        "gap": 9.1,
-        "gapLabel": null
-       },
-       {
-        "where": "RB",
-        "playerId": 4047365,
-        "name": "Josh Jacobs",
-        "proj": 15.6,
-        "gap": -2.2,
-        "gapLabel": null
-       }
-      ]
-     },
-     "logic": "13.4, but no seat: Taylor and Jacobs hold RB, Gordon the FLEX. Would change: a full practice and Gordon out.",
-     "next": {
-      "playerId": 4569618,
-      "surname": "Wilson"
-     }
-    }
-   },
-   {
-    "playerId": 4569618,
-    "name": "Garrett Wilson",
-    "pos": "WR",
-    "team": "NYJ",
-    "teamName": "New York",
-    "logo": "nyj",
-    "slotLine": "BE · WR · NYJ",
-    "starting": false,
-    "questionable": false,
-    "proj": 13.1,
-    "normal": 14.9,
-    "normalEstimated": false,
-    "pct": -12,
-    "tag": "TOUGH",
-    "reason": "Denver 6th-fewest to WRs; Geno Smith throwing",
-    "sheet": {
-     "slotLine": "BENCH · WR",
-     "opponent": "NYJ vs DEN",
-     "kickoff": "Sun 12:00",
-     "deck": "Starts at WR, by 0.2.",
-     "verdict": {
-      "kind": "START",
-      "text": "START"
-     },
-     "flags": [
-      "RIVAL_QUESTIONABLE"
-     ],
-     "figures": {
-      "experts": "WR19 (19–24)",
-      "projMove": "14.3 → 13.1",
-      "matchup": "POOR · 6th vs WR (fantasytools.ai half-PPR allowed, through Wk 13; 1st = fewest)"
-     },
-     "range": {
-      "rank": 19,
-      "best": 19,
-      "worst": 24
-     },
-     "weeks": [
-      {
-       "week": 1,
-       "pts": 13.9,
-       "proj": 14.9,
-       "touches": 7,
-       "eff": 1.99,
-       "posAvgPts": 13.7,
-       "posAvgTouches": 6.9,
-       "posAvgEff": 1.98,
-       "posAvgShare": 0.234,
-       "share": 0.304
-      },
-      {
-       "week": 2,
-       "pts": 16.7,
-       "proj": 15.9,
-       "touches": 7,
-       "eff": 2.39,
-       "posAvgPts": 16.5,
-       "posAvgTouches": 7.6,
-       "posAvgEff": 2.01,
-       "posAvgShare": 0.245,
-       "share": 0.194
-      },
-      {
-       "week": 3,
-       "pts": 26.7,
-       "proj": 16.1,
-       "touches": 13,
-       "eff": 2.05,
-       "posAvgPts": 14.6,
-       "posAvgTouches": 7.8,
-       "posAvgEff": 2.04,
-       "posAvgShare": 0.266,
-       "share": 0.448
-      },
-      {
-       "week": 4,
-       "pts": 5.7,
-       "proj": 16.5,
-       "touches": 4,
-       "eff": 1.43,
-       "posAvgPts": 15.7,
-       "posAvgTouches": 8.4,
-       "posAvgEff": 1.75,
-       "posAvgShare": 0.278,
-       "share": 0.308
-      },
-      {
-       "week": 5,
-       "pts": 23.4,
-       "proj": 14.7,
-       "touches": 11,
-       "eff": 2.13,
-       "posAvgPts": 14.2,
-       "posAvgTouches": 8.2,
-       "posAvgEff": 1.7,
-       "posAvgShare": 0.264,
-       "share": 0.44
-      },
-      {
-       "week": 6,
-       "pts": 8.4,
-       "proj": 14.8,
-       "touches": 6,
-       "eff": 1.4,
-       "posAvgPts": 14.1,
-       "posAvgTouches": 9.3,
-       "posAvgEff": 1.69,
-       "posAvgShare": 0.293,
-       "share": 0.316
-      },
-      {
-       "week": 7,
-       "pts": 4.6,
-       "proj": 15.2,
-       "touches": 3,
-       "eff": 1.53,
-       "posAvgPts": 14.0,
-       "posAvgTouches": 7.5,
-       "posAvgEff": 1.84,
-       "posAvgShare": 0.281,
-       "share": 0.136
-      },
-      {
-       "week": 8,
-       "pts": 14.3,
-       "proj": 14.2,
-       "touches": 12,
-       "eff": 1.19,
-       "posAvgPts": 14.8,
-       "posAvgTouches": 8.8,
-       "posAvgEff": 1.65,
-       "posAvgShare": 0.301,
-       "share": 0.387
-      },
-      null,
-      {
-       "week": 10,
-       "pts": 15.6,
-       "proj": 12.8,
-       "touches": 14,
-       "eff": 1.11,
-       "posAvgPts": 13.6,
-       "posAvgTouches": 7.8,
-       "posAvgEff": 1.68,
-       "posAvgShare": 0.261,
-       "share": 0.35
-      },
-      {
-       "week": 11,
-       "pts": 6.9,
-       "proj": 14.1,
-       "touches": 5,
-       "eff": 1.38,
-       "posAvgPts": 13.1,
-       "posAvgTouches": 7.2,
-       "posAvgEff": 1.98,
-       "posAvgShare": 0.254,
-       "share": 0.294
-      },
-      {
-       "week": 12,
-       "pts": 11.4,
-       "proj": 14.3,
-       "touches": 5,
-       "eff": 2.28,
-       "posAvgPts": 12.8,
-       "posAvgTouches": 7.4,
-       "posAvgEff": 1.69,
-       "posAvgShare": 0.291,
-       "share": 0.278
-      },
-      null
-     ],
-     "current": {
-      "week": 14,
-      "proj": 13.1
-     },
-     "shareKey": "targets",
-     "series": {
-      "points": {
-       "last": 11.4,
-       "avg": 13.42
-      },
-      "touches": {
-       "last": 5,
-       "avg": 7.91
-      },
-      "eff": {
-       "last": 2.28,
-       "avg": 1.72
-      },
-      "share": {
-       "last": 0.278,
-       "avg": 0.31
-      }
-     },
-     "table": [
-      {
-       "label": "AVAILABILITY",
-       "value": "ACTIVE — no designation; back from the Jets' bye",
-       "style": "plain"
-      },
-      {
-       "label": "ROLE",
-       "value": "28% of the Jets' targets in Week 12 (archive); WR20 in The Big Lead",
-       "style": "plain"
-      },
-      {
-       "label": "COMPETITION",
-       "value": "Omar Cooper Jr. (ankle/hip) set to practise Tuesday (NBC 8 Dec) — if he plays, Wilson's share may dip",
-       "style": "plain"
-      },
-      {
-       "label": "PASSER",
-       "value": "Geno Smith (no change found)",
-       "style": "plain"
-      },
-      {
-       "label": "VS PROJECTION",
-       "value": "Not priced. Cooper practising Tuesday came after the 13.1; inside a 0.2 coin flip with Odunze the projection still decides.",
-       "style": "priced"
-      },
-      {
-       "label": "CHECKED",
-       "value": "Tue 8 Dec 16:00: NBC 'Glenn: Omar Cooper practising Tuesday' (8 Dec)",
-       "style": "italic"
-      }
-     ],
-     "challengers": {
-      "title": "COULD START OVER",
-      "self": 13.1,
-      "rows": [
-       {
-        "where": "FLEX",
-        "playerId": 4426354,
-        "name": "George Pickens",
-        "proj": 0,
-        "gap": 13.1,
-        "gapLabel": null
-       },
-       {
         "where": "WR",
         "playerId": 4431299,
         "name": "Rome Odunze",
         "proj": 12.9,
-        "gap": 0.2,
-        "gapLabel": "coin flip"
-       },
-       {
-        "where": "WR",
-        "playerId": 4701936,
-        "name": "Matthew Golden",
-        "proj": 16.6,
-        "gap": -3.5,
+        "gap": -12.9,
         "gapLabel": null
-       }
-      ]
-     },
-     "logic": "13.1 against Odunze 12.9 — a coin flip, no thesis: the projection starts him. Would change: a designation Friday.",
-     "next": {
-      "playerId": 4428331,
-      "surname": "Rice"
-     }
-    }
-   },
-   {
-    "playerId": 4428331,
-    "name": "Rashee Rice",
-    "pos": "WR",
-    "team": "KC",
-    "teamName": "Kansas City",
-    "logo": "kc",
-    "slotLine": "BE · WR · KC",
-    "starting": false,
-    "questionable": false,
-    "proj": 10.4,
-    "normal": 12.9,
-    "normalEstimated": false,
-    "pct": -20,
-    "tag": "TOUGH",
-    "reason": "Cincinnati 13th vs WRs",
-    "sheet": {
-     "slotLine": "BENCH · WR",
-     "opponent": "KC @ CIN",
-     "kickoff": "Sun 12:00",
-     "deck": "Fifth receiver for two seats.",
-     "verdict": {
-      "kind": "BENCH",
-      "text": "BENCH"
-     },
-     "flags": [
-      "ROLE_UP"
-     ],
-     "figures": {
-      "experts": "WR32 (28–33)",
-      "projMove": "10.3 → 10.4",
-      "matchup": "SHAKY · 13th vs WR (fantasytools.ai half-PPR allowed, through Wk 13; 1st = fewest)"
-     },
-     "range": {
-      "rank": 32,
-      "best": 28,
-      "worst": 33
-     },
-     "weeks": [
-      {
-       "week": 1,
-       "pts": 9.9,
-       "proj": 14.4,
-       "touches": 2,
-       "eff": 4.95,
-       "posAvgPts": 13.7,
-       "posAvgTouches": 6.9,
-       "posAvgEff": 1.98,
-       "posAvgShare": 0.234,
-       "share": 0.083
-      },
-      {
-       "week": 2,
-       "pts": 12.3,
-       "proj": 15.1,
-       "touches": 6,
-       "eff": 2.05,
-       "posAvgPts": 16.5,
-       "posAvgTouches": 7.6,
-       "posAvgEff": 2.01,
-       "posAvgShare": 0.245,
-       "share": 0.14
-      },
-      {
-       "week": 3,
-       "pts": 15.8,
-       "proj": 12.8,
-       "touches": 9,
-       "eff": 1.76,
-       "posAvgPts": 14.6,
-       "posAvgTouches": 7.8,
-       "posAvgEff": 2.04,
-       "posAvgShare": 0.266,
-       "share": 0.429
-      },
-      null,
-      null,
-      null,
-      null,
-      {
-       "week": 8,
-       "pts": 18.3,
-       "proj": 12.7,
-       "touches": 8,
-       "eff": 2.29,
-       "posAvgPts": 14.8,
-       "posAvgTouches": 8.8,
-       "posAvgEff": 1.65,
-       "posAvgShare": 0.301,
-       "share": 0.229
-      },
-      {
-       "week": 9,
-       "pts": 9.9,
-       "proj": 13.9,
-       "touches": 7,
-       "eff": 1.41,
-       "posAvgPts": 15.5,
-       "posAvgTouches": 8.4,
-       "posAvgEff": 1.89,
-       "posAvgShare": 0.312,
-       "share": 0.269
-      },
-      {
-       "week": 10,
-       "pts": 13.2,
-       "proj": 13.4,
-       "touches": 6,
-       "eff": 2.2,
-       "posAvgPts": 13.6,
-       "posAvgTouches": 7.8,
-       "posAvgEff": 1.68,
-       "posAvgShare": 0.261,
-       "share": 0.222
-      },
-      {
-       "week": 11,
-       "pts": 11.3,
-       "proj": 12.8,
-       "touches": 6,
-       "eff": 1.88,
-       "posAvgPts": 13.1,
-       "posAvgTouches": 7.2,
-       "posAvgEff": 1.98,
-       "posAvgShare": 0.254,
-       "share": 0.2
-      },
-      {
-       "week": 12,
-       "pts": 3.9,
-       "proj": 10.9,
-       "touches": 5,
-       "eff": 0.78,
-       "posAvgPts": 12.8,
-       "posAvgTouches": 7.4,
-       "posAvgEff": 1.69,
-       "posAvgShare": 0.291,
-       "share": 0.208
-      },
-      {
-       "week": 13,
-       "pts": 9.2,
-       "proj": 10.3,
-       "touches": 7,
-       "eff": 1.31,
-       "posAvgPts": 14.1,
-       "posAvgTouches": 7.8,
-       "posAvgEff": 1.79,
-       "posAvgShare": 0.29,
-       "share": 0.184
-      }
-     ],
-     "current": {
-      "week": 14,
-      "proj": 10.4
-     },
-     "shareKey": "targets",
-     "series": {
-      "points": {
-       "last": 9.2,
-       "avg": 11.53
-      },
-      "touches": {
-       "last": 7,
-       "avg": 6.22
-      },
-      "eff": {
-       "last": 1.31,
-       "avg": 2.07
-      },
-      "share": {
-       "last": 0.184,
-       "avg": 0.22
-      }
-     },
-     "table": [
-      {
-       "label": "AVAILABILITY",
-       "value": "ACTIVE — no designation; no Week 14 Chiefs injury news on him (DK Network 8 Dec)",
-       "style": "plain"
-      },
-      {
-       "label": "ROLE",
-       "value": "7 targets on 69% of routes in Week 13 (Rotowire 8 Dec); WR37 in The Big Lead",
-       "style": "plain"
-      },
-      {
-       "label": "COMPETITION",
-       "value": "Tyquan Thornton out 12-16 weeks (NBC 8 Dec); Josh Downs 26%, Travis Kelce 18% (archive)",
-       "style": "plain"
-      },
-      {
-       "label": "PASSER",
-       "value": "Patrick Mahomes, active",
-       "style": "plain"
-      },
-      {
-       "label": "CHECKED",
-       "value": "Tue 8 Dec 16:00: DK Network (KC list: linemen only, 8 Dec); NBC (Thornton out 12-16 weeks); The Big Lead WR37",
-       "style": "italic"
-      }
-     ],
-     "challengers": {
-      "title": "COULD START OVER",
-      "self": 10.4,
-      "rows": [
+       },
        {
         "where": "FLEX",
-        "playerId": 4426354,
-        "name": "George Pickens",
-        "proj": 0,
-        "gap": 10.4,
-        "gapLabel": null
-       },
-       {
-        "where": "WR",
-        "playerId": 4431299,
-        "name": "Rome Odunze",
-        "proj": 12.9,
-        "gap": -2.5,
+        "playerId": 4882093,
+        "name": "Bhayshul Tuten",
+        "proj": 13.4,
+        "gap": -13.4,
         "gapLabel": null
        },
        {
@@ -3582,176 +3412,21 @@
         "playerId": 4701936,
         "name": "Matthew Golden",
         "proj": 16.6,
-        "gap": -6.2,
+        "gap": -16.6,
         "gapLabel": null
        }
       ]
      },
-     "logic": "10.4, behind Gordon, Wilson and Odunze for the FLEX and WR2 seats. Would change: two of them out.",
+     "logic": "0.0 — no game. Out of the FLEX since 06:15.",
      "next": null
     }
    }
   ]
  },
  "wire": {
-  "headline": "One claim: Mendoza, the Daniels cover",
-  "deck": "22 screened on the Tuesday pass, all PASS. The claim is a quarterback the screen doesn't rank.",
-  "candidates": [
-   {
-    "playerId": 4837248,
-    "name": "Fernando Mendoza",
-    "pos": "QB",
-    "team": "LV",
-    "teamName": "Las Vegas",
-    "logo": "lv",
-    "slotLine": "FA · QB · LV",
-    "starting": false,
-    "questionable": false,
-    "proj": 16.9,
-    "normal": 4.7,
-    "normalEstimated": true,
-    "pct": 259,
-    "tag": "ELITE",
-    "reason": "Raiders vs Chargers, 15:05 CDMX; Bowers planned to return",
-    "sheet": {
-     "slotLine": "FREE AGENT · QB",
-     "opponent": "LV vs LAC",
-     "kickoff": "Sun 15:05",
-     "deck": "Tonight's claim: the Daniels cover, projected 0.3 higher.",
-     "verdict": {
-      "kind": "ADD",
-      "text": "ADD — DROP CHRIS RODRIGUEZ JR."
-     },
-     "flags": [],
-     "figures": {
-      "experts": "QB9",
-      "projMove": null,
-      "matchup": null
-     },
-     "range": null,
-     "weeks": [
-      null,
-      null,
-      null,
-      null,
-      {
-       "week": 5,
-       "pts": 2.2,
-       "proj": null,
-       "touches": 9,
-       "eff": 0.24,
-       "posAvgPts": 17.2,
-       "posAvgTouches": 35.9,
-       "posAvgEff": 0.48,
-       "posAvgShare": null,
-       "share": null
-      },
-      null,
-      null,
-      null,
-      null,
-      {
-       "week": 10,
-       "pts": 10.9,
-       "proj": null,
-       "touches": 35,
-       "eff": 0.31,
-       "posAvgPts": 18.1,
-       "posAvgTouches": 33.3,
-       "posAvgEff": 0.54,
-       "posAvgShare": null,
-       "share": null
-      },
-      {
-       "week": 11,
-       "pts": 20.4,
-       "proj": null,
-       "touches": 41,
-       "eff": 0.5,
-       "posAvgPts": 17.1,
-       "posAvgTouches": 37.8,
-       "posAvgEff": 0.48,
-       "posAvgShare": null,
-       "share": null
-      },
-      {
-       "week": 12,
-       "pts": 9,
-       "proj": null,
-       "touches": 23,
-       "eff": 0.39,
-       "posAvgPts": 13.4,
-       "posAvgTouches": 34.3,
-       "posAvgEff": 0.39,
-       "posAvgShare": null,
-       "share": null
-      },
-      null
-     ],
-     "current": {
-      "week": 14,
-      "proj": 16.9
-     },
-     "shareKey": null,
-     "series": {
-      "points": {
-       "last": 9,
-       "avg": 10.62
-      },
-      "touches": {
-       "last": 23,
-       "avg": 27
-      },
-      "eff": {
-       "last": 0.39,
-       "avg": 0.36
-      }
-     },
-     "table": [
-      {
-       "label": "AVAILABILITY",
-       "value": "ACTIVE",
-       "style": "plain"
-      },
-      {
-       "label": "ROLE",
-       "value": "Las Vegas' rookie starter; Bowers told Raiders.com he planned to return for the Chargers game (Athlon 4 Dec)",
-       "style": "plain"
-      },
-      {
-       "label": "CHECKED",
-       "value": "Tue 8 Dec 16:00: Athlon on Bowers' return (4 Dec); ESPN 16.9; The Big Lead QB23",
-       "style": "italic"
-      },
-      {
-       "label": "THE DROP",
-       "value": "Chris Rodriguez Jr.",
-       "style": "plain"
-      }
-     ],
-     "challengers": {
-      "title": "COULD START OVER",
-      "self": 16.9,
-      "rows": [
-       {
-        "where": "QB",
-        "playerId": 4426348,
-        "name": "Jayden Daniels",
-        "proj": 16.6,
-        "gap": 0.3,
-        "gapLabel": "coin flip"
-       }
-      ]
-     },
-     "logic": "16.9, 0.3 above Daniels — a coin flip, so the projection decides who starts on Sunday. The claim costs priority that has no use after Week 14, and Rodriguez, who is benched. Would change: a rival with higher priority claims him first — then Love, free, only if Daniels is downgraded."
-    },
-    "fa": {
-     "owned": 28.68,
-     "chg": 0.4,
-     "chip": "ADD"
-    }
-   }
-  ],
+  "headline": "Nothing to add — claims already ran",
+  "deck": "Screen re-run on Tuesday's injuries: two newcomers, Chris Bell and Bryce Young, both PASS. With Mendoza landed, no quarterback is needed.",
+  "candidates": [],
   "market": {
    "kicker": {
     "action": "SWAP",
@@ -3779,17 +3454,12 @@
     ]
    },
    "defence": {
-    "action": "SWAP",
+    "action": "HOLD",
     "rows": [
-     {
-      "name": "Bills D/ST",
-      "proj": 7.1,
-      "mine": true
-     },
      {
       "name": "Seahawks D/ST",
       "proj": 8.3,
-      "mine": false
+      "mine": true
      },
      {
       "name": "Raiders D/ST",
@@ -3799,6 +3469,11 @@
      {
       "name": "Browns D/ST",
       "proj": 7.8,
+      "mine": false
+     },
+     {
+      "name": "Panthers D/ST",
+      "proj": 7.7,
       "mine": false
      }
     ]
@@ -3844,24 +3519,6 @@
    ],
    "rows": [
     {
-     "playerId": 4040761,
-     "name": "Devin Singletary",
-     "pos": "RB",
-     "team": "NYG",
-     "touches": [
-      2,
-      9,
-      10
-     ],
-     "share": 1.0,
-     "shareBefore": 0.2238095238095238,
-     "flags": [],
-     "verdict": "PASS",
-     "reason": "The Giants' starter while Skattebo (calf) sits — Harbaugh says Skattebo could play Seattle (NBC 20:52Z 7 Dec). Taylor returns for you.",
-     "falsifiedIf": "He outscores Rodriguez and Jacobs in Week 14.",
-     "drop": null
-    },
-    {
      "playerId": 4887558,
      "name": "Emanuel Wilson",
      "pos": "RB",
@@ -3877,8 +3534,26 @@
       "INHERITS 13% (Jadarian Price)"
      ],
      "verdict": "PASS",
-     "reason": "No. 2 behind Charbonnet after Price's ACL; complementary vs the Giants (CBS 05:28Z 8 Dec).",
+     "reason": "No. 2 behind Charbonnet after Price's ACL; complementary vs the Giants (CBS 05:28Z 8 Dec). (Verdict carried from Tue 8 Dec; still holds.)",
      "falsifiedIf": "Charbonnet misses Week 14 and Wilson draws 15+ touches.",
+     "drop": null
+    },
+    {
+     "playerId": 4040761,
+     "name": "Devin Singletary",
+     "pos": "RB",
+     "team": "NYG",
+     "touches": [
+      2,
+      9,
+      10
+     ],
+     "share": 1.0,
+     "shareBefore": 0.2238095238095238,
+     "flags": [],
+     "verdict": "PASS",
+     "reason": "The Giants' starter while Skattebo (calf) sits — Harbaugh says Skattebo could play Seattle (NBC 20:52Z 7 Dec). Taylor returns for you. (Verdict carried from Tue 8 Dec; still holds.)",
+     "falsifiedIf": "He outscores Rodriguez and Jacobs in Week 14.",
      "drop": null
     },
     {
@@ -3895,7 +3570,7 @@
      "shareBefore": 0.2857142857142857,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Out-snapped Etienne two weeks running, 19 carries in Week 13 (FantasyPros 8 Dec) — but Taylor, Jacobs and Gordon are ahead of him.",
+     "reason": "Out-snapped Etienne two weeks running, 19 carries in Week 13 (FantasyPros 8 Dec) — but Taylor, Jacobs and Gordon are ahead of him. (Verdict carried from Tue 8 Dec; still holds.)",
      "falsifiedIf": "18+ touches again at Carolina and he outscores Gordon.",
      "drop": null
     },
@@ -3913,7 +3588,7 @@
      "shareBefore": 0.4,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Most Jacksonville snaps with Tuten out (FantasyPros 8 Dec), but Dobbins signed Monday (CBS 7 Dec); you already hold two Jaguars backs.",
+     "reason": "Most Jacksonville snaps with Tuten out (FantasyPros 8 Dec), but Dobbins signed Monday (CBS 7 Dec); you already hold two Jaguars backs. (Verdict carried from Tue 8 Dec; still holds.)",
      "falsifiedIf": "He leads Jacksonville's backfield again in Week 14.",
      "drop": null
     },
@@ -3931,7 +3606,7 @@
      "shareBefore": 0.35,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Led Houston with 10 carries in a Week 13 loss (NBC 6 Dec), in a committee with Montgomery.",
+     "reason": "Led Houston with 10 carries in a Week 13 loss (NBC 6 Dec), in a committee with Montgomery. (Verdict carried from Tue 8 Dec; still holds.)",
      "falsifiedIf": "Montgomery ruled out and Marks draws 15+ touches.",
      "drop": null
     },
@@ -3949,7 +3624,7 @@
      "shareBefore": 0.3333333333333333,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Arizona's new WR1 (NFL.com), but Arizona are on bye in Week 14 — your last game.",
+     "reason": "Arizona's new WR1 (NFL.com), but Arizona are on bye in Week 14 — your last game. (Verdict carried from Tue 8 Dec; still holds.)",
      "falsifiedIf": "None this week — no game.",
      "drop": null
     },
@@ -3969,26 +3644,8 @@
       "INHERITS 13% (Malik Washington)"
      ],
      "verdict": "PASS",
-     "reason": "Inherits Malik Washington's targets (ACL, NBC 8 Dec), but from McCord or a returning Willis.",
+     "reason": "Inherits Malik Washington's targets (ACL, NBC 8 Dec), but from McCord or a returning Willis. (Verdict carried from Tue 8 Dec; still holds.)",
      "falsifiedIf": "Double-digit targets vs Chicago.",
-     "drop": null
-    },
-    {
-     "playerId": 4600981,
-     "name": "Pat Bryant",
-     "pos": "WR",
-     "team": "DEN",
-     "touches": [
-      4,
-      7,
-      8
-     ],
-     "share": 0.36363636363636365,
-     "shareBefore": 0.17407407407407408,
-     "flags": [],
-     "verdict": "PASS",
-     "reason": "31.5 on 8 touches; led Denver's receivers in snaps (Fantasy Footballers 8 Dec), but your WR and FLEX seats are covered.",
-     "falsifiedIf": "8+ targets again and Golden out.",
      "drop": null
     },
     {
@@ -4007,7 +3664,7 @@
       "INHERITS 13% (Antonio Williams)"
      ],
      "verdict": "PASS",
-     "reason": "79% of snaps, 3 targets (Rotowire); slot role with Antonio Williams out, from a questionable Daniels.",
+     "reason": "79% of snaps, 3 targets (Rotowire); slot role with Antonio Williams out, from a questionable Daniels. (Verdict carried from Tue 8 Dec; still holds.)",
      "falsifiedIf": "Seven or more targets in Week 14.",
      "drop": null
     },
@@ -4025,8 +3682,26 @@
      "shareBefore": 0.15,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Limited Monday with an ankle (Vikings.com 7 Dec); DeVito throwing on Thursday.",
+     "reason": "Limited Monday with an ankle (Vikings.com 7 Dec); DeVito throwing on Thursday. (Verdict carried from Tue 8 Dec; still holds.)",
      "falsifiedIf": "Full practice and 8+ targets Thursday.",
+     "drop": null
+    },
+    {
+     "playerId": 4869961,
+     "name": "Chris Bell",
+     "pos": "WR",
+     "team": "MIA",
+     "touches": [
+      4,
+      5,
+      5
+     ],
+     "share": 0.1875,
+     "shareBefore": 0.14479166666666665,
+     "flags": [],
+     "verdict": "PASS",
+     "reason": "Miami lost Malik Washington for the season (ACL, Fantasy Footballers); Bell drew five targets in a loss, from McCord or a returning Willis. Behind Golden, Wilson, Odunze and Rice.",
+     "falsifiedIf": "Bell draws 8+ targets vs Chicago.",
      "drop": null
     },
     {
@@ -4043,7 +3718,7 @@
      "shareBefore": 0.10790598290598291,
      "flags": [],
      "verdict": "PASS",
-     "reason": "25% of Pittsburgh's targets with Rudolph; Likely is TE2 and no TE beats him into the FLEX.",
+     "reason": "25% of Pittsburgh's targets with Rudolph; Likely is TE2 and no TE beats him into the FLEX. (Verdict carried from Tue 8 Dec; still holds.)",
      "falsifiedIf": "Likely ruled out.",
      "drop": null
     },
@@ -4061,7 +3736,7 @@
      "shareBefore": 0.1111111111111111,
      "flags": [],
      "verdict": "PASS",
-     "reason": "83% of snaps, 4 targets — a blocking-heavy role (Rotowire).",
+     "reason": "83% of snaps, 4 targets — a blocking-heavy role (Rotowire). (Verdict carried from Tue 8 Dec; still holds.)",
      "falsifiedIf": "Likely ruled out and Parkinson draws 6+ targets.",
      "drop": null
     },
@@ -4081,7 +3756,7 @@
       "INHERITS 15% (Colston Loveland)"
      ],
      "verdict": "PASS",
-     "reason": "Loveland's snaps, not his targets: 2 on 12 routes (Rotowire).",
+     "reason": "Loveland's snaps, not his targets: 2 on 12 routes (Rotowire). (Verdict carried from Tue 8 Dec; still holds.)",
      "falsifiedIf": "Five or more targets in Week 14.",
      "drop": null
     },
@@ -4099,7 +3774,7 @@
      "shareBefore": 0.13846153846153847,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Shoulder questionable in Week 13 (NBC 4 Dec); Chargers fired their OC.",
+     "reason": "Shoulder questionable in Week 13 (NBC 4 Dec); Chargers fired their OC. (Verdict carried from Tue 8 Dec; still holds.)",
      "falsifiedIf": "Likely ruled out.",
      "drop": null
     },
@@ -4117,7 +3792,7 @@
      "shareBefore": 0.06847826086956521,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Five touches with no cause found in reporting — a spike without a reason.",
+     "reason": "Five touches with no cause found in reporting — a spike without a reason. (Verdict carried from Tue 8 Dec; still holds.)",
      "falsifiedIf": "A role change reported this week.",
      "drop": null
     },
@@ -4137,7 +3812,7 @@
       "NEW STARTER"
      ],
      "verdict": "PASS",
-     "reason": "Starting at Cleveland with Penix ruled out (The Falcoholic 7 Dec); Mendoza is the better cover.",
+     "reason": "Starting at Cleveland with Penix ruled out (The Falcoholic 7 Dec); Mendoza is the better cover. (Verdict carried from Tue 8 Dec; still holds.)",
      "falsifiedIf": "Daniels out, Mendoza unclaimed, and Dalton outscores Mendoza.",
      "drop": null
     },
@@ -4157,26 +3832,26 @@
       "NEW STARTER"
      ],
      "verdict": "PASS",
-     "reason": "Cleveland's starter after Watson's season-ending knee (SI 7 Dec); below Mendoza as a Daniels cover.",
+     "reason": "Cleveland's starter after Watson's season-ending knee (SI 7 Dec); below Mendoza as a Daniels cover. (Verdict carried from Tue 8 Dec; still holds.)",
      "falsifiedIf": "Daniels out, Mendoza unclaimed, and Sanders outscores Mendoza.",
      "drop": null
     },
     {
-     "playerId": 3116407,
-     "name": "Mason Rudolph",
+     "playerId": 4685720,
+     "name": "Bryce Young",
      "pos": "QB",
-     "team": "PIT",
+     "team": "CAR",
      "touches": [
-      null,
-      15,
-      34
+      32,
+      29,
+      38
      ],
      "share": null,
      "shareBefore": null,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Pittsburgh's starter since Rodgers was benched (Yahoo 25 Nov); plays Monday, too late to read a Sunday inactive.",
-     "falsifiedIf": "Daniels out, Mendoza unclaimed, and Rudolph outscores Mendoza.",
+     "reason": "Carolina's starter with two TDs in Week 13 (Fantasy Footballers), but you now hold Mendoza and Daniels — a third QB can't start.",
+     "falsifiedIf": "Both Mendoza and Daniels ruled out before Sunday.",
      "drop": null
     },
     {
@@ -4195,7 +3870,7 @@
       "NEW STARTER"
      ],
      "verdict": "PASS",
-     "reason": "Plays only if Daniels can't; QB31 in The Big Lead. Mendoza, claimed tonight, is the better cover.",
+     "reason": "Plays only if Daniels can't; QB31 in The Big Lead. Mendoza, claimed tonight, is the better cover. (Verdict carried from Tue 8 Dec; still holds.)",
      "falsifiedIf": "Daniels out, Mendoza unclaimed, and Mariota outscores Mendoza.",
      "drop": null
     },
@@ -4215,7 +3890,7 @@
       "NEW STARTER"
      ],
      "verdict": "PASS",
-     "reason": "Starting for the injured Shough (DK Network 8 Dec); below the Daniels covers named.",
+     "reason": "Starting for the injured Shough (DK Network 8 Dec); below the Daniels covers named. (Verdict carried from Tue 8 Dec; still holds.)",
      "falsifiedIf": "Daniels out, Mendoza unclaimed, and Rattler outscores Mendoza.",
      "drop": null
     },
@@ -4235,7 +3910,7 @@
       "NEW STARTER"
      ],
      "verdict": "PASS",
-     "reason": "Arizona are on bye in Week 14.",
+     "reason": "Arizona are on bye in Week 14. (Verdict carried from Tue 8 Dec; still holds.)",
      "falsifiedIf": "None this week — no game.",
      "drop": null
     },
@@ -4255,7 +3930,7 @@
       "NEW STARTER"
      ],
      "verdict": "PASS",
-     "reason": "Starting with Hurts out for the season (DK Network 8 Dec); below the Daniels covers named.",
+     "reason": "Starting with Hurts out for the season (DK Network 8 Dec); below the Daniels covers named. (Verdict carried from Tue 8 Dec; still holds.)",
      "falsifiedIf": "Daniels out, Mendoza unclaimed, and Milton outscores Mendoza.",
      "drop": null
     }
@@ -4266,34 +3941,34 @@
   "cannotSee": [
    {
     "label": "Season's end",
-    "body": "At 4-9 you can reach 5-9. Five teams already have 7 wins or will (Maye-day, Kings, JuiceJam, Furia Regia, and the Metcalf Gala–KEI winner), and sixth place will have at least 6, so Bloodsports can't make a six-team playoff. Week 14 is the last game unless the league runs a consolation bracket the file can't show."
+    "body": "At 4-9 you can reach 5-9; five teams already have 7 wins or will, so Bloodsports can't make a six-team playoff. Week 14 is the last game unless the league runs a consolation bracket the file can't show."
    },
    {
     "label": "Practice reports",
-    "body": "Daniels, Gordon and Golden get their first Week 14 reports on Wednesday — after claims clear at 02:00 CDMX."
+    "body": "This brief is written at 07:00 CDMX, before Wednesday's first official Week 14 reports for Daniels, Gordon, Tuten and Golden. The 16:00 run reads them."
    },
    {
-    "label": "Contested projections",
-    "body": "CBS's Monday projections had Daniels and Gordon out (Cummings 20:44Z 7 Dec); ESPN projects both to play. Nothing confirms either yet."
-   },
-   {
-    "label": "Rival claims",
-    "body": "Invisible. Seven teams hold higher priority, including Maye-day (Maye on IR) and Kings of the North; Love is the fallback if Mendoza goes."
+    "label": "Kings' lineup",
+    "body": "Their 77.9 includes 0.0 from Prescott and Aubrey on Dallas' bye. They claimed Cam Ward this morning; expect the gap to close."
    },
    {
     "label": "Matchup grades",
-    "body": "Grades use fantasytools.ai's half-PPR table through Week 13 — a proxy for full PPR, and a judgement, not data."
+    "body": "Grades come from fantasytools.ai's half-PPR table through Week 13 (read 8 Dec; no games since) — a proxy, and a judgement, not data. D/ST and the Chargers' defence carry no grade."
    },
    {
     "label": "Waivers",
-    "body": "Priority never resets; you're 8th. Claims clear Wed 9 Dec 08:00 UTC (02:00 CDMX), per the wire's clearsAt."
+    "body": "Priority never resets; the Mendoza and Seahawks claims dropped you to 10th — it has no use after Sunday."
    },
    {
     "label": "Trades",
     "body": "The trade deadline passed on 2 Dec."
+   },
+   {
+    "label": "Pittsburgh's defence",
+    "body": "Not in the table used for grades, so Tuten carries no grade rather than a guess."
    }
   ],
   "lastWeek": "Week 13 left 6.3 points on the bench. The lineup scored 106.3 against 112.6 available — from the archive, not articles.",
-  "sources": "Built from 39 searches across both leagues (+~25 page reads) · ESPN league file · DraftKings Network · NBC Sports · Athlon · CBS · Yahoo · FantasyPros · The Big Lead · Fantasy Alarm · Pro Football Rumors · fantasytools.ai · The Falcoholic"
+  "sources": "Built from 30 searches across both leagues (+15 page reads) · ESPN league file · DraftKings Network · NFL.com · Vikings.com · DraftSharks · Yahoo · Fantasy Footballers · Yardbarker · fantasytools.ai (grades, read 8 Dec)"
  }
 }
