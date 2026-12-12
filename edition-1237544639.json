@@ -1,17 +1,17 @@
 {
  "schema": 1,
  "edition": {
-  "id": "1237544639-w14-20261211T2226Z",
+  "id": "1237544639-w14-20261212T1313Z",
   "leagueId": "1237544639",
   "leagueName": "Chem",
   "teamName": "AVIATO",
   "label": "CHEM EDITION",
   "week": 14,
   "record": "5–8",
-  "dateline": "FRIDAY, DECEMBER 11, 2026",
-  "time": "16:26",
+  "dateline": "SATURDAY, DECEMBER 12, 2026",
+  "time": "07:13",
   "state": "GAMES UNDER WAY",
-  "generatedAt": "2026-12-11T22:26:00Z",
+  "generatedAt": "2026-12-12T13:13:43Z",
   "dryRun": false
  },
  "chart": {
@@ -22,22 +22,22 @@
  "front": {
   "lead": {
    "kicker": "MIDWEEK",
-   "headline": "Judkins out, Sampson in — Gordon's seat pays for it",
-   "deck": "Tuten limited again and still 0.0; Gordon doubtful. Add Sampson (13.4) for Gordon and start him in Hill's seat.",
-   "byline": "Fantasy Brief · Friday 16:00 CDMX",
-   "dateline": "MEXICO CITY, Fri 11 Dec —",
-   "body": "Bad news first: Bhayshul Tuten was limited again Friday and ESPN still projects him 0.0 — NBC expect a game-day designation for Monday. Ollie Gordon II missed every practice and is doubtful. Cleveland ruled Quinshon Judkins out and named Dylan Sampson to lead the backfield; ESPN projects him 13.4, 2.8 above Diggs for your last seat. He is a free agent: add him for Gordon and start him in Hill's seat before Sunday 12:00, and the lineup projects 120.9. Jefferson already banked 15.3; ESPN makes it 113.3 to 115.5.",
+   "headline": "Tuten and Gordon still at zero — Sampson still free",
+   "deck": "Nothing changed overnight. Add Sampson (13.4) for Gordon and start him in Hill's seat before Sunday 12:00.",
+   "byline": "Fantasy Brief · Saturday 07:00 CDMX",
+   "dateline": "MEXICO CITY, Sat 12 Dec —",
+   "body": "Bad news first: Bhayshul Tuten finished the week limited and ESPN still projects him 0.0; Jacksonville's Saturday report had not been filed at 12:52Z. Ollie Gordon II is doubtful after missing every practice. Dylan Sampson is still a free agent: Judkins is out, Sampson leads Cleveland's backfield against a defence that has allowed the second-most points to backs, and ESPN projects him 13.4 — 2.8 above Diggs for your last seat. Add him for Gordon and start him for Hill before Sunday 12:00; the lineup projects 120.9. Jefferson banked 15.3; ESPN makes it 113.2 to 115.5.",
    "players": [
     {
      "playerId": 4711533,
      "name": "Ollie Gordon II",
-     "caption": "BE · Miami. Doubtful — three missed practices.",
+     "caption": "BE · Miami. Doubtful — no practice all week.",
      "logo": "mia"
     },
     {
      "playerId": 4882093,
      "name": "Bhayshul Tuten",
-     "caption": "BE · Jacksonville. Limited Thursday and Friday; ESPN 0.0.",
+     "caption": "BE · Jacksonville. Limited Thu and Fri; ESPN 0.0.",
      "logo": "jax"
     }
    ]
@@ -46,7 +46,7 @@
    "me": {
     "name": "AVIATO",
     "live": 15.3,
-    "proj": 113.3
+    "proj": 113.2
    },
    "them": {
     "name": "Los Gigantes de Teca",
@@ -95,8 +95,8 @@
       "id": 4038441,
       "name": "Hill",
       "pos": "RB",
-      "proj": 10.4,
-      "value": 10.4,
+      "proj": 10.3,
+      "value": 10.3,
       "final": false
      },
      "theirs": {
@@ -266,7 +266,7 @@
    {
     "id": "w14-sampson-add",
     "headline": "Add Sampson — Judkins is out",
-    "reason": "Cleveland's lead back Sunday (Monken via Yahoo). 13.4 on ESPN, +2.8 over your last seat.",
+    "reason": "Cleveland's lead back Sunday with Judkins out (ESPN; Yahoo). 13.4 on ESPN, +2.8 over your last seat. Atlanta allow the 2nd-most to backs.",
     "rows": [
      {
       "label": "THE DROP",
@@ -303,8 +303,8 @@
   "empty": null
  },
  "roster": {
-  "deck": "0.2 below the projection lineup — Diggs over Hill is a coin flip; Sampson beats both and lifts it to 120.9.",
-  "asSet": 117.9,
+  "deck": "0.3 below the projection lineup — Diggs over Hill is a coin flip; Sampson beats both and lifts it to 120.9.",
+  "asSet": 117.8,
   "best": 118.1,
   "lines": [
    {
@@ -522,7 +522,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Fri 11 Dec 16:00 run: Bills–Packers final-report coverage (Yahoo, NBC 11 Dec) — nothing on Allen; Heavy (10 Dec): 11 of 12 INTs against zone — a matchup note, priced",
+       "value": "Sat 12 Dec 07:00 run: teamrankings Bills–Packers table (10 Dec) — Allen not listed; Bills.com preview (Packers 'explosive in every game')",
        "style": "italic"
       }
      ],
@@ -718,12 +718,12 @@
       },
       {
        "label": "PASSER",
-       "value": "Spencer Rattler — Shough ruled out (DNP all week, NBC 11 Dec)",
+       "value": "Spencer Rattler — Shough OUT, shoulder, DNP (teamrankings 11 Dec)",
        "style": "plain"
       },
       {
        "label": "CHECKED",
-       "value": "Fri 11 Dec 16:00 run: NewOrleansSaints.com Friday report; NBC (Shough out, 11 Dec)",
+       "value": "Sat 12 Dec 07:00 run: teamrankings Saints–Panthers table (updated 11 Dec) — Shough OUT, Kamara NIR-rest/full, Etienne not listed",
        "style": "italic"
       }
      ],
@@ -733,10 +733,10 @@
       "rows": [
        {
         "where": "BENCH",
-        "playerId": 4882093,
-        "name": "Bhayshul Tuten",
-        "proj": 0,
-        "gap": 12.4,
+        "playerId": 4241985,
+        "name": "J.K. Dobbins",
+        "proj": 2.8,
+        "gap": 9.6,
         "gapLabel": null
        }
       ]
@@ -758,10 +758,10 @@
     "slotLine": "RB · BAL",
     "starting": true,
     "questionable": false,
-    "proj": 10.4,
+    "proj": 10.3,
     "normal": 9.4,
     "normalEstimated": false,
-    "pct": 11,
+    "pct": 10,
     "tag": "FAVORABLE",
     "reason": "Henry's change-up; Tampa Bay 4th-fewest to backs",
     "sheet": {
@@ -778,7 +778,7 @@
      ],
      "figures": {
       "experts": "RB29 (27–33)",
-      "projMove": "9.4 → 10.4",
+      "projMove": "9.4 → 10.3",
       "matchup": "POOR · 4th vs RB (fantasytools.ai half-PPR allowed, through Wk 13, carried; 1st = fewest)"
      },
      "range": {
@@ -935,7 +935,7 @@
      ],
      "current": {
       "week": 14,
-      "proj": 10.4
+      "proj": 10.3
      },
      "shareKey": "carries",
      "series": {
@@ -979,25 +979,25 @@
       },
       {
        "label": "CHECKED",
-       "value": "Fri 11 Dec 16:00 run: Yahoo Ravens final report (21:47Z); TWSN (11 Dec)",
+       "value": "Sat 12 Dec 07:00 run: teamrankings Ravens table (10 Dec: Bateman DNP illness; Hill, Henry not listed); Friday doubtful tag on Bateman carried (Yahoo 21:47Z)",
        "style": "italic"
       }
      ],
      "challengers": {
       "title": "CLOSEST CHALLENGER",
-      "self": 10.4,
+      "self": 10.3,
       "rows": [
        {
         "where": "BENCH",
-        "playerId": 4882093,
-        "name": "Bhayshul Tuten",
-        "proj": 0,
-        "gap": 10.4,
+        "playerId": 4241985,
+        "name": "J.K. Dobbins",
+        "proj": 2.8,
+        "gap": 7.5,
         "gapLabel": null
        }
       ]
      },
-     "logic": "10.4 against Diggs 10.6: 0.2, inside the coin-flip line, so ESPN's number. Sampson at 13.4 beats both if added. Bateman doubtful is upside, not priced; it does not clear two points.",
+     "logic": "10.3 against Diggs 10.6: 0.3, inside the coin-flip line, so ESPN's number. Sampson at 13.4 beats both if added. Bateman's illness is upside, not priced; it does not clear two points.",
      "next": {
       "playerId": 4262921,
       "surname": "Jefferson"
@@ -1227,7 +1227,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Fri 11 Dec 16:00 run: final 15.3 in the league file; a post-game injury search returned only past seasons",
+       "value": "Sat 12 Dec 07:00 run: final 15.3 in the league file; no post-game injury report found dated after the game (a search returned only the pre-game preview)",
        "style": "italic"
       }
      ],
@@ -1470,7 +1470,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Fri 11 Dec 16:00 run: NewYorkJets.com Friday report",
+       "value": "Sat 12 Dec 07:00 run: teamrankings Jets table (11 Dec) — Wilson not listed; Omar Cooper full, no status",
        "style": "italic"
       }
      ],
@@ -1727,7 +1727,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Fri 11 Dec 16:00 run: Giants.com report (10 Dec); Yahoo Giants final (21:30Z)",
+       "value": "Sat 12 Dec 07:00 run: Giants.com Wk 14 report — Likely FP Wed and Thu; ESPN: Nabers and Skattebo will play (11 Dec)",
        "style": "italic"
       }
      ],
@@ -1975,7 +1975,7 @@
       },
       {
        "label": "COMPETITION",
-       "value": "Rico Dowdle (concussion) full Friday — back, so Week 13's 90% share will shrink; ESPN already projects Dowdle 7.1, so it is priced",
+       "value": "Rico Dowdle (concussion) limited Thursday, full Friday, on track to play (Steelers.com; ESPN 11 Dec) — Week 13's 90% share shrinks; ESPN already projects Dowdle 7.1, so it is priced",
        "style": "plain"
       },
       {
@@ -1990,7 +1990,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Fri 11 Dec 16:00 run: Steelers Depot Friday report; Steelernation (11 Dec)",
+       "value": "Sat 12 Dec 07:00 run: Steelers.com Thu/Fri report (11 Dec) — Dowdle LP Thu, FP Fri; ESPN: Dowdle 'on track to play'",
        "style": "italic"
       }
      ],
@@ -2110,7 +2110,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Fri 11 Dec 16:00 run: Miami still choosing Willis or McCord (Yahoo 15:58Z); Gordon doubtful",
+       "value": "Sat 12 Dec 07:00 run: Miami still undecided between Willis and McCord (DolphinsTalk 10 Dec; ESPN 11 Dec: Willis 'has a chance'); Gordon doubtful",
        "style": "italic"
       }
      ],
@@ -2120,8 +2120,8 @@
       "rows": [
        {
         "where": "FREE AGENT",
-        "playerId": -16029,
-        "name": "Panthers D/ST",
+        "playerId": -16005,
+        "name": "Browns D/ST",
         "proj": 8.1,
         "gap": 0.8,
         "gapLabel": "coin flip"
@@ -2265,7 +2265,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Fri 11 Dec 16:00 run: Commanders–Texans final report (SI 11 Dec) — no Texans kicker note",
+       "value": "Sat 12 Dec 07:00 run: teamrankings Texans table (10 Dec) — no kicker entry",
        "style": "italic"
       }
      ],
@@ -2310,7 +2310,7 @@
      "slotLine": "BENCH · WR",
      "opponent": "WSH vs HOU",
      "kickoff": "Sun 12:00",
-     "deck": "Daniels full Thursday; ESPN's FLEX by 0.2.",
+     "deck": "Daniels full Thursday; ESPN's FLEX by 0.3.",
      "verdict": {
       "kind": "START",
       "text": "START"
@@ -2489,7 +2489,7 @@
       },
       {
        "label": "COMPETITION",
-       "value": "Antonio Williams (knee) DNP Wednesday and Thursday; Burks full (Commanders.com)",
+       "value": "Antonio Williams (knee) ruled out for Week 14; Burks full — Williams' targets go somewhere",
        "style": "plain"
       },
       {
@@ -2499,7 +2499,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Fri 11 Dec 16:00 run: SI Commanders final report; Yahoo (Diggs rest day)",
+       "value": "Sat 12 Dec 07:00 run: teamrankings Commanders table (DNP-rest 9 Dec); Antonio Williams ruled out for Week 14 (Fantasy Footballers); Daniels full Thursday, no limitations (Keim via FF)",
        "style": "italic"
       }
      ],
@@ -2533,7 +2533,7 @@
        }
       ]
      },
-     "logic": "10.6 vs Hill 10.4 — 0.2, a coin flip: ESPN's number starts him, no thesis. Daniels' full practice is priced. Would change: ESPN's order flipping.",
+     "logic": "10.6 vs Hill 10.3 — 0.3, a coin flip: ESPN's number starts him, no thesis. Daniels' full practice and Antonio Williams' absence are priced. Would change: ESPN's order flipping.",
      "next": {
       "playerId": 4372016,
       "surname": "Waddle"
@@ -2771,7 +2771,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Fri 11 Dec 16:00 run: Broncos lines on NewYorkJets.com's report (Wed/Thu: Allen, Adkins, Uwazurike only)",
+       "value": "Sat 12 Dec 07:00 run: teamrankings Broncos table (11 Dec: only Adkins, Allen listed) — Waddle not on it",
        "style": "italic"
       }
      ],
@@ -2805,7 +2805,253 @@
        }
       ]
      },
-     "logic": "9.7, behind Diggs 10.6 and Hill 10.4 for the last seat. No news. Would change: two receivers ruled out.",
+     "logic": "9.7, behind Diggs 10.6 and Hill 10.3 for the last seat. No news. Would change: two receivers ruled out.",
+     "next": {
+      "playerId": 4241985,
+      "surname": "Dobbins"
+     }
+    }
+   },
+   {
+    "playerId": 4241985,
+    "name": "J.K. Dobbins",
+    "pos": "RB",
+    "team": "JAX",
+    "teamName": "Jacksonville",
+    "logo": "jax",
+    "slotLine": "BE · RB · JAX",
+    "starting": false,
+    "questionable": false,
+    "proj": 2.8,
+    "normal": 10.4,
+    "normalEstimated": false,
+    "pct": -73,
+    "tag": "AVOID",
+    "reason": "Reps decided Friday and Saturday",
+    "sheet": {
+     "slotLine": "BENCH · RB",
+     "opponent": "JAX vs PIT",
+     "kickoff": "Mon 19:15",
+     "deck": "First Jacksonville practice Thursday.",
+     "verdict": {
+      "kind": "BENCH",
+      "text": "BENCH"
+     },
+     "flags": [
+      "RIVAL_QUESTIONABLE"
+     ],
+     "figures": {
+      "experts": null,
+      "projMove": "8.6 → 2.8",
+      "matchup": null
+     },
+     "range": null,
+     "weeks": [
+      {
+       "week": 1,
+       "pts": 3.6,
+       "proj": 9.6,
+       "touches": 8,
+       "eff": 0.45,
+       "posAvgPts": 20.1,
+       "posAvgTouches": 20.5,
+       "posAvgEff": 0.96,
+       "posAvgShare": 0.808,
+       "share": 0.381
+      },
+      {
+       "week": 2,
+       "pts": 3.6,
+       "proj": 12.7,
+       "touches": 10,
+       "eff": 0.36,
+       "posAvgPts": 13.3,
+       "posAvgTouches": 18.8,
+       "posAvgEff": 0.7,
+       "posAvgShare": 0.687,
+       "share": 0.455
+      },
+      {
+       "week": 3,
+       "pts": 6.3,
+       "proj": 11,
+       "touches": 19,
+       "eff": 0.33,
+       "posAvgPts": 15.1,
+       "posAvgTouches": 20.2,
+       "posAvgEff": 0.71,
+       "posAvgShare": 0.768,
+       "share": 0.739
+      },
+      {
+       "week": 4,
+       "pts": 7.2,
+       "proj": 10.1,
+       "touches": 13,
+       "eff": 0.55,
+       "posAvgPts": 17.4,
+       "posAvgTouches": 19.1,
+       "posAvgEff": 0.89,
+       "posAvgShare": 0.714,
+       "share": 0.478
+      },
+      {
+       "week": 5,
+       "pts": 15.4,
+       "proj": 10.7,
+       "touches": 20,
+       "eff": 0.77,
+       "posAvgPts": 15.2,
+       "posAvgTouches": 18.5,
+       "posAvgEff": 0.77,
+       "posAvgShare": 0.736,
+       "share": 0.75
+      },
+      {
+       "week": 6,
+       "pts": 13.6,
+       "proj": 10.3,
+       "touches": 20,
+       "eff": 0.68,
+       "posAvgPts": 13.5,
+       "posAvgTouches": 18.2,
+       "posAvgEff": 0.73,
+       "posAvgShare": 0.735,
+       "share": 0.708
+      },
+      {
+       "week": 7,
+       "pts": 8.3,
+       "proj": 13.5,
+       "touches": 6,
+       "eff": 1.38,
+       "posAvgPts": 15.6,
+       "posAvgTouches": 18.6,
+       "posAvgEff": 0.91,
+       "posAvgShare": 0.665,
+       "share": null
+      },
+      {
+       "week": 8,
+       "pts": 1.3,
+       "proj": 9.1,
+       "touches": 7,
+       "eff": 0.19,
+       "posAvgPts": 15.2,
+       "posAvgTouches": 19.2,
+       "posAvgEff": 0.82,
+       "posAvgShare": 0.684,
+       "share": 0.318
+      },
+      {
+       "week": 9,
+       "pts": 3.2,
+       "proj": 8.3,
+       "touches": 5,
+       "eff": 0.64,
+       "posAvgPts": 11.9,
+       "posAvgTouches": 16.4,
+       "posAvgEff": 0.68,
+       "posAvgShare": 0.649,
+       "share": 0.182
+      },
+      null,
+      {
+       "week": 11,
+       "pts": 0,
+       "proj": 8.6,
+       "touches": 1,
+       "eff": 0.0,
+       "posAvgPts": 14.8,
+       "posAvgTouches": 18.3,
+       "posAvgEff": 0.84,
+       "posAvgShare": 0.713,
+       "share": 0.071
+      },
+      null,
+      null
+     ],
+     "current": {
+      "week": 14,
+      "proj": 2.8
+     },
+     "shareKey": "carries",
+     "series": {
+      "points": {
+       "last": 0,
+       "avg": 6.25
+      },
+      "touches": {
+       "last": 1,
+       "avg": 10.9
+      },
+      "eff": {
+       "last": 0.0,
+       "avg": 0.54
+      },
+      "share": {
+       "last": 0.071,
+       "avg": 0.45
+      }
+     },
+     "table": [
+      {
+       "label": "AVAILABILITY",
+       "value": "ACTIVE — newly signed; ESPN 0.0",
+       "style": "plain"
+      },
+      {
+       "label": "ROLE",
+       "value": "No Jacksonville snaps yet",
+       "style": "plain"
+      },
+      {
+       "label": "COMPETITION",
+       "value": "Tuten limited Thursday — trending back (Jaguars.com 10 Dec); Rodriguez the likely starter only if Tuten sits (NBC 10 Dec)",
+       "style": "plain"
+      },
+      {
+       "label": "PASSER",
+       "value": "Trevor Lawrence",
+       "style": "plain"
+      },
+      {
+       "label": "CHECKED",
+       "value": "Sat 12 Dec 07:00 run: Athlon (10 Dec) — 'could see real work' if Tuten sits; no Saturday report yet",
+       "style": "italic"
+      }
+     ],
+     "challengers": {
+      "title": "COULD START OVER",
+      "self": 2.8,
+      "rows": [
+       {
+        "where": "RB",
+        "playerId": 4038441,
+        "name": "Justice Hill",
+        "proj": 10.3,
+        "gap": -7.5,
+        "gapLabel": null
+       },
+       {
+        "where": "RB",
+        "playerId": 4239996,
+        "name": "Travis Etienne Jr.",
+        "proj": 12.4,
+        "gap": -9.6,
+        "gapLabel": null
+       },
+       {
+        "where": "FLEX",
+        "playerId": 4569987,
+        "name": "Jaylen Warren",
+        "proj": 13,
+        "gap": -10.2,
+        "gapLabel": null
+       }
+      ]
+     },
+     "logic": "0.0 on ESPN, which hasn't priced the signing. Only Tuten's Monday cover. Would change: Coen naming him the starter.",
      "next": {
       "playerId": 4882093,
       "surname": "Tuten"
@@ -3001,7 +3247,7 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "QUESTIONABLE — limited Thursday and Friday; NBC: likely a game-day designation (21:30Z)",
+       "value": "QUESTIONABLE — limited Thursday and Friday (Steelers.com 11 Dec); Saturday report not out at 12:52Z",
        "style": "plain"
       },
       {
@@ -3026,7 +3272,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Fri 11 Dec 16:00 run: NBC (21:30Z); Rotoballer (Fri limited)",
+       "value": "Sat 12 Dec 07:00 run: Steelers.com (11 Dec); Fantasy Footballers (off to the side Thu, limited Fri); ESPN inactives watch (Coen 'wait and see')",
        "style": "italic"
       }
      ],
@@ -3038,8 +3284,8 @@
         "where": "RB",
         "playerId": 4038441,
         "name": "Justice Hill",
-        "proj": 10.4,
-        "gap": -10.4,
+        "proj": 10.3,
+        "gap": -10.3,
         "gapLabel": null
        },
        {
@@ -3275,7 +3521,7 @@
       },
       {
        "label": "COMPETITION",
-       "value": "Jaylen Wright and Kaytron Allen share it if he sits (Slowik, Rotowire 10 Dec)",
+       "value": "Jaylen Wright and Kaytron Allen split it if he sits (ESPN 11 Dec)",
        "style": "plain"
       },
       {
@@ -3285,7 +3531,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Fri 11 Dec 16:00 run: Yahoo (15:58Z); NBC (doubtful, 11 Dec); Rotowire (10 Dec)",
+       "value": "Sat 12 Dec 07:00 run: Fantasy Footballers (doubtful, no practice); ESPN inactives watch (11 Dec) — Wright and Kaytron Allen would split",
        "style": "italic"
       }
      ],
@@ -3297,8 +3543,8 @@
         "where": "RB",
         "playerId": 4038441,
         "name": "Justice Hill",
-        "proj": 10.4,
-        "gap": -10.4,
+        "proj": 10.3,
+        "gap": -10.3,
         "gapLabel": null
        },
        {
@@ -3320,252 +3566,6 @@
       ]
      },
      "logic": "0.0 on ESPN, doubtful in reporting: priced. His seat is worth more as Sampson this week.",
-     "next": {
-      "playerId": 4241985,
-      "surname": "Dobbins"
-     }
-    }
-   },
-   {
-    "playerId": 4241985,
-    "name": "J.K. Dobbins",
-    "pos": "RB",
-    "team": "JAX",
-    "teamName": "Jacksonville",
-    "logo": "jax",
-    "slotLine": "BE · RB · JAX",
-    "starting": false,
-    "questionable": false,
-    "proj": 0,
-    "normal": 10.4,
-    "normalEstimated": false,
-    "pct": -100,
-    "tag": "AVOID",
-    "reason": "Reps decided Friday and Saturday",
-    "sheet": {
-     "slotLine": "BENCH · RB",
-     "opponent": "JAX vs PIT",
-     "kickoff": "Mon 19:15",
-     "deck": "First Jacksonville practice Thursday.",
-     "verdict": {
-      "kind": "BENCH",
-      "text": "BENCH"
-     },
-     "flags": [
-      "RIVAL_QUESTIONABLE"
-     ],
-     "figures": {
-      "experts": null,
-      "projMove": "8.6 → 0.0",
-      "matchup": null
-     },
-     "range": null,
-     "weeks": [
-      {
-       "week": 1,
-       "pts": 3.6,
-       "proj": 9.6,
-       "touches": 8,
-       "eff": 0.45,
-       "posAvgPts": 20.1,
-       "posAvgTouches": 20.5,
-       "posAvgEff": 0.96,
-       "posAvgShare": 0.808,
-       "share": 0.381
-      },
-      {
-       "week": 2,
-       "pts": 3.6,
-       "proj": 12.7,
-       "touches": 10,
-       "eff": 0.36,
-       "posAvgPts": 13.3,
-       "posAvgTouches": 18.8,
-       "posAvgEff": 0.7,
-       "posAvgShare": 0.687,
-       "share": 0.455
-      },
-      {
-       "week": 3,
-       "pts": 6.3,
-       "proj": 11,
-       "touches": 19,
-       "eff": 0.33,
-       "posAvgPts": 15.1,
-       "posAvgTouches": 20.2,
-       "posAvgEff": 0.71,
-       "posAvgShare": 0.768,
-       "share": 0.739
-      },
-      {
-       "week": 4,
-       "pts": 7.2,
-       "proj": 10.1,
-       "touches": 13,
-       "eff": 0.55,
-       "posAvgPts": 17.4,
-       "posAvgTouches": 19.1,
-       "posAvgEff": 0.89,
-       "posAvgShare": 0.714,
-       "share": 0.478
-      },
-      {
-       "week": 5,
-       "pts": 15.4,
-       "proj": 10.7,
-       "touches": 20,
-       "eff": 0.77,
-       "posAvgPts": 15.2,
-       "posAvgTouches": 18.5,
-       "posAvgEff": 0.77,
-       "posAvgShare": 0.736,
-       "share": 0.75
-      },
-      {
-       "week": 6,
-       "pts": 13.6,
-       "proj": 10.3,
-       "touches": 20,
-       "eff": 0.68,
-       "posAvgPts": 13.5,
-       "posAvgTouches": 18.2,
-       "posAvgEff": 0.73,
-       "posAvgShare": 0.735,
-       "share": 0.708
-      },
-      {
-       "week": 7,
-       "pts": 8.3,
-       "proj": 13.5,
-       "touches": 6,
-       "eff": 1.38,
-       "posAvgPts": 15.6,
-       "posAvgTouches": 18.6,
-       "posAvgEff": 0.91,
-       "posAvgShare": 0.665,
-       "share": null
-      },
-      {
-       "week": 8,
-       "pts": 1.3,
-       "proj": 9.1,
-       "touches": 7,
-       "eff": 0.19,
-       "posAvgPts": 15.2,
-       "posAvgTouches": 19.2,
-       "posAvgEff": 0.82,
-       "posAvgShare": 0.684,
-       "share": 0.318
-      },
-      {
-       "week": 9,
-       "pts": 3.2,
-       "proj": 8.3,
-       "touches": 5,
-       "eff": 0.64,
-       "posAvgPts": 11.9,
-       "posAvgTouches": 16.4,
-       "posAvgEff": 0.68,
-       "posAvgShare": 0.649,
-       "share": 0.182
-      },
-      null,
-      {
-       "week": 11,
-       "pts": 0,
-       "proj": 8.6,
-       "touches": 1,
-       "eff": 0.0,
-       "posAvgPts": 14.8,
-       "posAvgTouches": 18.3,
-       "posAvgEff": 0.84,
-       "posAvgShare": 0.713,
-       "share": 0.071
-      },
-      null,
-      null
-     ],
-     "current": {
-      "week": 14,
-      "proj": 0
-     },
-     "shareKey": "carries",
-     "series": {
-      "points": {
-       "last": 0,
-       "avg": 6.25
-      },
-      "touches": {
-       "last": 1,
-       "avg": 10.9
-      },
-      "eff": {
-       "last": 0.0,
-       "avg": 0.54
-      },
-      "share": {
-       "last": 0.071,
-       "avg": 0.45
-      }
-     },
-     "table": [
-      {
-       "label": "AVAILABILITY",
-       "value": "ACTIVE — newly signed; ESPN 0.0",
-       "style": "plain"
-      },
-      {
-       "label": "ROLE",
-       "value": "No Jacksonville snaps yet",
-       "style": "plain"
-      },
-      {
-       "label": "COMPETITION",
-       "value": "Tuten limited Thursday — trending back (Jaguars.com 10 Dec); Rodriguez the likely starter only if Tuten sits (NBC 10 Dec)",
-       "style": "plain"
-      },
-      {
-       "label": "PASSER",
-       "value": "Trevor Lawrence",
-       "style": "plain"
-      },
-      {
-       "label": "CHECKED",
-       "value": "Fri 11 Dec 16:00 run: Heavy (10 Dec) — Coen 'we'll see', Friday and Saturday practices decide; NBC (10 Dec)",
-       "style": "italic"
-      }
-     ],
-     "challengers": {
-      "title": "COULD START OVER",
-      "self": 0,
-      "rows": [
-       {
-        "where": "RB",
-        "playerId": 4038441,
-        "name": "Justice Hill",
-        "proj": 10.4,
-        "gap": -10.4,
-        "gapLabel": null
-       },
-       {
-        "where": "RB",
-        "playerId": 4239996,
-        "name": "Travis Etienne Jr.",
-        "proj": 12.4,
-        "gap": -12.4,
-        "gapLabel": null
-       },
-       {
-        "where": "FLEX",
-        "playerId": 4569987,
-        "name": "Jaylen Warren",
-        "proj": 13,
-        "gap": -13,
-        "gapLabel": null
-       }
-      ]
-     },
-     "logic": "0.0 on ESPN, which hasn't priced the signing. Only Tuten's Monday cover. Would change: Coen naming him the starter.",
      "next": null
     }
    }
@@ -3573,7 +3573,7 @@
  },
  "wire": {
   "headline": "One add: Dylan Sampson",
-  "deck": "Judkins is out and Cleveland named Sampson. Wright projects lower in a committee; the rest of the screen played Thursday.",
+  "deck": "Judkins is out and Sampson leads. Wright projects lower in a committee; the rest of the screen played Thursday. Screen unchanged since Friday.",
   "candidates": [
    {
     "playerId": 5081397,
@@ -3590,7 +3590,7 @@
     "normalEstimated": false,
     "pct": 50,
     "tag": "ELITE",
-    "reason": "Judkins (concussion) out; Monken named Sampson and Sanders",
+    "reason": "Judkins out; Atlanta allow the 2nd-most fantasy points to backs (DK Network)",
     "sheet": {
      "slotLine": "FREE AGENT · RB",
      "opponent": "CLE vs ATL",
@@ -3606,7 +3606,7 @@
      "figures": {
       "experts": "RB32",
       "projMove": "9.0 → 13.4",
-      "matchup": null
+      "matchup": "GREAT · Atlanta 2nd-most fantasy points allowed to RBs (DK Network 9 Dec)"
      },
      "range": null,
      "weeks": [
@@ -3721,7 +3721,7 @@
       },
       {
        "label": "ROLE",
-       "value": "8 and 6 touches behind Judkins in Weeks 12-13 (archive); expected lead back Sunday (Yahoo 18:52Z)",
+       "value": "Third-down back since Week 7, 3+ catches in five straight games; 8 and 6 touches in Weeks 12-13 behind Judkins (archive; DK Network)",
        "style": "plain"
       },
       {
@@ -3741,7 +3741,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Fri 11 Dec 16:00 run: Yahoo (18:52Z); NBC (Judkins out, 11 Dec); Dawg Pound Daily",
+       "value": "Sat 12 Dec 07:00 run: teamrankings Browns table (11 Dec: Judkins OUT); ESPN inactives watch ('Sampson starts'); DK Network (9 Dec)",
        "style": "italic"
       },
       {
@@ -3758,8 +3758,8 @@
         "where": "RB",
         "playerId": 4038441,
         "name": "Justice Hill",
-        "proj": 10.4,
-        "gap": 3.0,
+        "proj": 10.3,
+        "gap": 3.1,
         "gapLabel": null
        },
        {
@@ -3783,8 +3783,8 @@
      "logic": "13.4 against Diggs 10.6 for your last seat: +2.8, outside the coin-flip line. Priced news, a free agent, a 0.0 drop. Would change: Cleveland reversing the plan before Sunday."
     },
     "fa": {
-     "owned": 36.22,
-     "chg": 2.85,
+     "owned": 40.74,
+     "chg": 7.17,
      "chip": "ADD"
     }
    }
@@ -3824,12 +3824,12 @@
       "mine": true
      },
      {
-      "name": "Panthers D/ST",
+      "name": "Browns D/ST",
       "proj": 8.1,
       "mine": false
      },
      {
-      "name": "Browns D/ST",
+      "name": "Panthers D/ST",
       "proj": 8.1,
       "mine": false
      },
@@ -3899,28 +3899,8 @@
      "shareBefore": 0.2704347826086957,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Played Thursday (carried from 07:00): New England ran for 2.3 a carry. Week 14 is done for him.",
+     "reason": "Carried from Friday (no newcomers Saturday): Played Thursday (carried from 07:00): New England ran for 2.3 a carry. Week 14 is done for him.",
      "falsifiedIf": "A Week 15 game mattered and he took the lead role.",
-     "drop": null
-    },
-    {
-     "playerId": 4682745,
-     "name": "Jaylen Wright",
-     "pos": "RB",
-     "team": "MIA",
-     "touches": [
-      3,
-      7,
-      null
-     ],
-     "share": null,
-     "shareBefore": 0.23737373737373738,
-     "flags": [
-      "INHERITS 89% (Ollie Gordon II)"
-     ],
-     "verdict": "PASS",
-     "reason": "Committee with Kaytron Allen if Gordon sits (Slowik, Rotowire 10 Dec); ESPN 11.9 below Sampson for the same seat.",
-     "falsifiedIf": "Miami names him the lead back and he outscores Sampson in Week 14.",
      "drop": null
     },
     {
@@ -3939,9 +3919,29 @@
       "INHERITS 80% (Quinshon Judkins)"
      ],
      "verdict": "CLAIM",
-     "reason": "Judkins ruled out Friday; Monken named Sampson and Sanders, Sampson to lead (Yahoo 18:52Z). ESPN 13.4, +2.8 over your last seat. Free agent.",
+     "reason": "Carried from Friday (no newcomers Saturday): Judkins ruled out Friday; Monken named Sampson and Sanders, Sampson to lead (Yahoo 18:52Z). ESPN 13.4, +2.8 over your last seat. Free agent.",
      "falsifiedIf": "Diggs outscores Sampson in Week 14 (archive).",
      "drop": "Ollie Gordon II"
+    },
+    {
+     "playerId": 4682745,
+     "name": "Jaylen Wright",
+     "pos": "RB",
+     "team": "MIA",
+     "touches": [
+      3,
+      7,
+      null
+     ],
+     "share": null,
+     "shareBefore": 0.23737373737373738,
+     "flags": [
+      "INHERITS 89% (Ollie Gordon II)"
+     ],
+     "verdict": "PASS",
+     "reason": "Carried from Friday (no newcomers Saturday): Committee with Kaytron Allen if Gordon sits (Slowik, Rotowire 10 Dec); ESPN 11.9 below Sampson for the same seat.",
+     "falsifiedIf": "Miami names him the lead back and he outscores Sampson in Week 14.",
+     "drop": null
     },
     {
      "playerId": 2991662,
@@ -3957,7 +3957,7 @@
      "shareBefore": 0.175,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Played Thursday (carried): 3.4 points. Week 14 is done.",
+     "reason": "Carried from Friday (no newcomers Saturday): Played Thursday (carried): 3.4 points. Week 14 is done.",
      "falsifiedIf": "A Week 15 game mattered and his 28% share held.",
      "drop": null
     },
@@ -3975,7 +3975,7 @@
      "shareBefore": 0.08,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Played Thursday (carried): 4 for 54. Nothing left this week.",
+     "reason": "Carried from Friday (no newcomers Saturday): Played Thursday (carried): 4 for 54. Nothing left this week.",
      "falsifiedIf": "A Week 15 game mattered and his 22% share held.",
      "drop": null
     },
@@ -3993,7 +3993,7 @@
      "shareBefore": 0.21500000000000002,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Played Thursday (carried); share down to 12%.",
+     "reason": "Carried from Friday (no newcomers Saturday): Played Thursday (carried); share down to 12%.",
      "falsifiedIf": "A Week 15 game mattered and he drew 8+ targets.",
      "drop": null
     },
@@ -4011,7 +4011,7 @@
      "shareBefore": null,
      "flags": [],
      "verdict": "PASS",
-     "reason": "One target Thursday (carried). Nothing left this week.",
+     "reason": "Carried from Friday (no newcomers Saturday): One target Thursday (carried). Nothing left this week.",
      "falsifiedIf": "A Week 15 game mattered and he drew 5+ targets.",
      "drop": null
     },
@@ -4029,7 +4029,7 @@
      "shareBefore": 0.165,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Played Thursday (carried); Chem starts one TE and Likely is TE4.",
+     "reason": "Carried from Friday (no newcomers Saturday): Played Thursday (carried); Chem starts one TE and Likely is TE4.",
      "falsifiedIf": "Likely ruled out before Sunday — he has no designation.",
      "drop": null
     },
@@ -4047,7 +4047,7 @@
      "shareBefore": null,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Played Thursday (carried): two interceptions. Allen starts for you.",
+     "reason": "Carried from Friday (no newcomers Saturday): Played Thursday (carried): two interceptions. Allen starts for you.",
      "falsifiedIf": "A Week 15 game mattered and Allen were out.",
      "drop": null
     },
@@ -4065,7 +4065,7 @@
      "shareBefore": null,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Played Thursday (carried): 16 of 33, two interceptions. Allen starts.",
+     "reason": "Carried from Friday (no newcomers Saturday): Played Thursday (carried): 16 of 33, two interceptions. Allen starts.",
      "falsifiedIf": "A Week 15 game mattered and Allen were out.",
      "drop": null
     }
@@ -4076,11 +4076,11 @@
   "cannotSee": [
    {
     "label": "Saturday",
-    "body": "Jacksonville's final report (Tuten, Dobbins), Miami's quarterback and Detroit's Gibbs call all land after this 22:07Z snapshot."
+    "body": "Jacksonville's Saturday report (Tuten, Dobbins), Miami's quarterback call and Detroit's Gibbs decision had not landed at this 12:52Z snapshot. The 16:00 run sees them."
    },
    {
     "label": "ESPN's Tuten zero",
-    "body": "Now consistent with reporting — two limited days, a likely game-day designation — but still unexplained by any single report."
+    "body": "Consistent with reporting — two limited days, 'wait and see' from Coen — but no single report explains the zero."
    },
    {
     "label": "Playoff format",
@@ -4089,6 +4089,10 @@
    {
     "label": "Matchup grades",
     "body": "Carried from fantasytools.ai's half-PPR table read 8 Dec — a proxy for full PPR, and judgement, not data. Cleveland's opponent (Atlanta) and Pittsburgh's defence are not in it."
+   },
+   {
+    "label": "Stale sources",
+    "body": "A CBS 'Week 14 injury report' page that search returned is from December 2025 (different matchups); it was discarded, not used."
    },
    {
     "label": "Jefferson's game",
@@ -4104,6 +4108,6 @@
    }
   ],
   "lastWeek": "Week 13 left 5.0 points on the bench. The lineup scored 129.0 against 134.0 available — from the archive, not articles.",
-  "sources": "Built from 34 searches across both leagues (+27 page reads) · ESPN league file 22:07Z · NBC Sports · PFT · Yahoo · SI · Steelers Depot · NewYorkJets.com · NewOrleansSaints.com · Giants.com · Bleacher Nation · Heavy · TWSN · atozsports · roundtable · Rotowire · fantasytools.ai (grades, read 8 Dec, carried)"
+  "sources": "Built from 30 searches across both leagues (+29 page reads) · ESPN league file 12:52Z · ESPN (Florio inactives watch, 11 Dec 19:00 ET) · Fantasy Footballers · teamrankings injury tables · Steelers.com · Chiefs.com · Giants.com · Raiders.com · Suntimes · DolphinsTalk · Athlon · DK Network · Sharp Football · fantasytools.ai (grades, read 8 Dec, carried)"
  }
 }
