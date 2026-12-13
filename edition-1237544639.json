@@ -1,17 +1,17 @@
 {
  "schema": 1,
  "edition": {
-  "id": "1237544639-w14-20261212T2224Z",
+  "id": "1237544639-w14-20261213T1319Z",
   "leagueId": "1237544639",
   "leagueName": "Chem",
   "teamName": "AVIATO",
   "label": "CHEM EDITION",
   "week": 14,
   "record": "5–8",
-  "dateline": "SATURDAY, DECEMBER 12, 2026",
-  "time": "16:24",
+  "dateline": "SUNDAY, DECEMBER 13, 2026",
+  "time": "07:19",
   "state": "GAMES UNDER WAY",
-  "generatedAt": "2026-12-12T22:24:14Z",
+  "generatedAt": "2026-12-13T13:19:14Z",
   "dryRun": false
  },
  "chart": {
@@ -21,24 +21,24 @@
  },
  "front": {
   "lead": {
-   "kicker": "MIDWEEK",
-   "headline": "Saturday cleared nothing — Sampson is still the move",
-   "deck": "Tuten questionable again, ESPN still 0.0; Gordon won't play. Add Sampson for Gordon before Sunday 12:00.",
-   "byline": "Fantasy Brief · Saturday 16:00 CDMX",
-   "dateline": "MEXICO CITY, Sat 12 Dec —",
-   "body": "Bad news first: Jacksonville kept Bhayshul Tuten questionable after a third limited practice, Coen called him 'definitely close' and Tuten was not sure he plays — ESPN still projects 0.0. Ollie Gordon II is not expected to play. Dylan Sampson is still a free agent: Judkins is out, Sampson leads Cleveland's backfield, and ESPN projects him 13.4 — 2.8 above Diggs for your last seat. Add him for Gordon and start him before Sunday 12:00; the lineup projects 120.9. One good note: Rico Dowdle missed Saturday with an illness, which ESPN has not priced into Warren's 13.0. Jefferson banked 15.3; ESPN makes it 113.2 to 115.5.",
+   "kicker": "BEFORE KICKOFF",
+   "headline": "Gordon is out, Tuten is at zero — Sampson is still the move",
+   "deck": "Add Dylan Sampson for Ollie Gordon II and start him in Hill's seat before 12:00. ESPN confirms Sampson starts.",
+   "byline": "Fantasy Brief · Sunday 07:00 CDMX",
+   "dateline": "MEXICO CITY, Sun 13 Dec —",
+   "body": "Bad news first: Ollie Gordon II is doubtful after a week without practice and projects 0.0, and Bhayshul Tuten is questionable for Monday with ESPN still at 0.0 — two dead spots in the last regular-season week. Dylan Sampson is still a free agent, and ESPN's inactives watch now names him Cleveland's starter for the concussed Judkins: 13.4, 2.8 above Diggs for your last seat. Add him for Gordon and start him in Hill's seat before 12:00; the lineup projects 120.8. Without him, Diggs over Hill is a 0.3 coin flip — ESPN's number. Jefferson banked 15.3; Los Gigantes still have Trey McBride on a bye in their TE slot. ESPN makes it 113.2 to 117.1 — 48%.",
    "players": [
-    {
-     "playerId": 4882093,
-     "name": "Bhayshul Tuten",
-     "caption": "BE · Jacksonville. Questionable again; ESPN 0.0.",
-     "logo": "jax"
-    },
     {
      "playerId": 4711533,
      "name": "Ollie Gordon II",
-     "caption": "BE · Miami. Not expected to play.",
+     "caption": "BE · Miami. Doubtful; ESPN 0.0.",
      "logo": "mia"
+    },
+    {
+     "playerId": 4882093,
+     "name": "Bhayshul Tuten",
+     "caption": "BE · Jacksonville. Questionable for Monday; ESPN 0.0.",
+     "logo": "jax"
     }
    ]
   },
@@ -51,9 +51,9 @@
    "them": {
     "name": "Los Gigantes de Teca",
     "live": 6,
-    "proj": 115.5
+    "proj": 117.1
    },
-   "winProb": 0.49,
+   "winProb": 0.48,
    "slots": [
     {
      "slot": "QB",
@@ -68,7 +68,7 @@
      "theirs": {
       "id": 3046779,
       "name": "Goff",
-      "value": 20.9,
+      "value": 22.3,
       "final": false
      }
     },
@@ -129,14 +129,14 @@
       "id": 4569618,
       "name": "Wilson",
       "pos": "WR",
-      "proj": 13.1,
-      "value": 13.1,
+      "proj": 13,
+      "value": 13,
       "final": false
      },
      "theirs": {
       "id": 4431299,
       "name": "Odunze",
-      "value": 12.9,
+      "value": 13.1,
       "final": false
      }
     },
@@ -260,17 +260,17 @@
   }
  },
  "doFirst": {
-  "headline": "One add before Sunday",
+  "headline": "One add before 12:00",
   "deck": "Sampson for Gordon, then Sampson in Hill's seat. Tuten only if ESPN restores him.",
   "cards": [
    {
     "id": "w14-sampson-add",
-    "headline": "Add Sampson — Judkins is out",
-    "reason": "Judkins out; Sampson leads Cleveland's backfield (Yahoo). 13.4 on ESPN, +2.8 over your last seat. Gordon won't play.",
+    "headline": "Add Sampson — he starts for Judkins",
+    "reason": "Judkins out; ESPN's inactives watch names Sampson the starter. 13.4, +2.8 over your last seat. Gordon won't play.",
     "rows": [
      {
       "label": "THE DROP",
-      "value": "Ollie Gordon II (not expected to play)"
+      "value": "Ollie Gordon II (doubtful, 0.0)"
      },
      {
       "label": "THEN",
@@ -299,13 +299,13 @@
     }
    }
   ],
-  "note": "Before Sun 12:00: add Sampson, drop Gordon, start Sampson in Hill's seat (Etienne to FLEX, Warren to RB). Tuten restored 2+ above the back he'd replace → start him. Mon 17:45: Tuten in and inactive → Dobbins.",
+  "note": "Before Sun 12:00: add Sampson, drop Gordon, start Sampson in Hill's seat. 10:30: Sampson inactive (not expected) → Diggs. Tuten restored 2+ above the back he'd replace → start him. Mon 17:45: Tuten in and inactive → Dobbins.",
   "empty": null
  },
  "roster": {
-  "deck": "0.3 below the projection lineup — Diggs over Hill, a coin flip. Adding Sampson takes the seat: 120.9.",
-  "asSet": 117.8,
-  "best": 118.1,
+  "deck": "0.3 below the projection lineup — Diggs over Hill, a coin flip. Adding Sampson takes the seat: 120.8.",
+  "asSet": 117.7,
+  "best": 118.0,
   "lines": [
    {
     "playerId": 3918298,
@@ -512,7 +512,7 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE — not on Buffalo's report concerns in any Friday coverage",
+       "value": "ACTIVE — not on Buffalo's report (teamrankings 11 Dec; Rousseau OUT for Buffalo's defence)",
        "style": "plain"
       },
       {
@@ -522,7 +522,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Sat 12 Dec 16:00 run: teamrankings Bills–Packers (11 Dec) — Allen not listed",
+       "value": "Sun 13 Dec 07:00 run: teamrankings Bills–Packers (11 Dec) — Allen and no Bills receiver listed; no Sunday news",
        "style": "italic"
       }
      ],
@@ -576,13 +576,13 @@
       "QB_CHANGE"
      ],
      "figures": {
-      "experts": "RB23 (19–25)",
+      "experts": "RB23 (20–25)",
       "projMove": "13.0 → 12.4",
       "matchup": "GREAT · 32nd vs RB (fantasytools.ai half-PPR allowed, through Wk 13, carried; 1st = fewest)"
      },
      "range": {
       "rank": 23,
-      "best": 19,
+      "best": 20,
       "worst": 25
      },
      "weeks": [
@@ -703,27 +703,27 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE — not on the Saints' Friday report",
+       "value": "ACTIVE — not on the Saints' Friday report (NewOrleansSaints.com 11 Dec)",
        "style": "plain"
       },
       {
        "label": "ROLE",
-       "value": "17 carries in Week 13, 39% of the backfield in a split with Estime (archive)",
+       "value": "17 carries in Week 13, 39% of the backfield; he and Estime both ran for 100+ yards against Green Bay (Panthers.com 9 Dec; archive)",
        "style": "plain"
       },
       {
        "label": "COMPETITION",
-       "value": "Kamara: rest day Wednesday, full Thursday and Friday, no status; Estime split Week 13 19-17 (carried)",
+       "value": "Kamara rest day only, no status; Estime splits (Panthers.com 9 Dec); CJ Donaldson OUT",
        "style": "plain"
       },
       {
        "label": "PASSER",
-       "value": "Spencer Rattler — Shough OUT, shoulder, DNP (teamrankings 11 Dec)",
+       "value": "Spencer Rattler — Shough OUT, right shoulder (NewOrleansSaints.com 11 Dec)",
        "style": "plain"
       },
       {
        "label": "CHECKED",
-       "value": "Sat 12 Dec 16:00 run: teamrankings Saints–Panthers (11 Dec) — Shough OUT; Etienne not listed",
+       "value": "Sun 13 Dec 07:00 run: NewOrleansSaints.com Friday report (11 Dec) — four out incl. Shough, Etienne not listed; Panthers.com 'Know your foe' (9 Dec)",
        "style": "italic"
       }
      ],
@@ -741,7 +741,7 @@
        }
       ]
      },
-     "logic": "12.4, starting on the projection. Estime splits the work — description, not a reason to bench. Would change: a Saturday designation; Friday gave none.",
+     "logic": "12.4, starting on the projection. Estime splits the work — description, not a reason to bench. Would change: an inactive at 10:30; Friday gave no designation.",
      "next": {
       "playerId": 4038441,
       "surname": "Hill"
@@ -777,14 +777,14 @@
       "QB_CHANGE"
      ],
      "figures": {
-      "experts": "RB29 (26–31)",
+      "experts": "RB29 (27–30)",
       "projMove": "9.4 → 10.3",
       "matchup": "POOR · 4th vs RB (fantasytools.ai half-PPR allowed, through Wk 13, carried; 1st = fewest)"
      },
      "range": {
       "rank": 29,
-      "best": 26,
-      "worst": 31
+      "best": 27,
+      "worst": 30
      },
      "weeks": [
       {
@@ -959,7 +959,7 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE — no designation",
+       "value": "ACTIVE — no designation (Ravens.com Friday report, 11 Dec)",
        "style": "plain"
       },
       {
@@ -969,17 +969,17 @@
       },
       {
        "label": "COMPETITION",
-       "value": "Henry no designation; Bateman doubtful (illness, missed all three practices) — more short targets possible",
+       "value": "Henry not listed; Bateman doubtful with illness — more short targets possible (Ravens.com 11 Dec)",
        "style": "plain"
       },
       {
        "label": "PASSER",
-       "value": "Jacoby Brissett — Jackson and Huntley on IR (TWSN 11 Dec)",
+       "value": "Jacoby Brissett — Jackson on IR after thumb surgery (particle.news; Buccaneers.com preview 10 Dec)",
        "style": "plain"
       },
       {
        "label": "CHECKED",
-       "value": "Sat 12 Dec 16:00 run: teamrankings Ravens (11 Dec) — Bateman doubtful; Hill not listed",
+       "value": "Sun 13 Dec 07:00 run: Ravens.com Friday report (11 Dec) — Hendrickson OUT, Bateman DOUBTFUL; Hill, Henry not listed; Brissett confirmed starter",
        "style": "italic"
       }
      ],
@@ -997,7 +997,7 @@
        }
       ]
      },
-     "logic": "10.3 against Diggs 10.6: 0.3, inside the coin-flip line, so ESPN's number. Sampson at 13.4 beats both if added. Bateman's illness is upside, not priced; it does not clear two points.",
+     "logic": "10.3 vs Diggs 10.6 — 0.3, a coin flip, so ESPN's number benches him; Sampson 13.4 takes the seat if added. Would change: Sampson inactive at 10:30.",
      "next": {
       "playerId": 4262921,
       "surname": "Jefferson"
@@ -1227,7 +1227,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Sat 12 Dec 16:00 run: final 15.3 in the league file",
+       "value": "Sun 13 Dec 07:00 run: final 15.3 in the league file; Thursday's game at New England is final",
        "style": "italic"
       }
      ],
@@ -1262,10 +1262,10 @@
     "slotLine": "WR · NYJ",
     "starting": true,
     "questionable": false,
-    "proj": 13.1,
+    "proj": 13,
     "normal": 14.9,
     "normalEstimated": false,
-    "pct": -12,
+    "pct": -13,
     "tag": "TOUGH",
     "reason": "Cooper Jr. back at full practice; Geno Smith at QB",
     "sheet": {
@@ -1279,14 +1279,14 @@
      },
      "flags": [],
      "figures": {
-      "experts": "WR18 (17–22)",
-      "projMove": "14.3 → 13.1",
+      "experts": "WR17 (17–21)",
+      "projMove": "14.3 → 13.0",
       "matchup": "POOR · 6th vs WR (fantasytools.ai half-PPR allowed, through Wk 13, carried; 1st = fewest)"
      },
      "range": {
-      "rank": 18,
+      "rank": 17,
       "best": 17,
-      "worst": 22
+      "worst": 21
      },
      "weeks": [
       {
@@ -1426,7 +1426,7 @@
      ],
      "current": {
       "week": 14,
-      "proj": 13.1
+      "proj": 13
      },
      "shareKey": "targets",
      "series": {
@@ -1450,7 +1450,7 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE — not on the Jets' Friday report",
+       "value": "ACTIVE — not on the Jets' Friday report (NewYorkJets.com 11 Dec)",
        "style": "plain"
       },
       {
@@ -1460,35 +1460,35 @@
       },
       {
        "label": "COMPETITION",
-       "value": "Omar Cooper Jr. full Friday, set to play — the target competition is back",
+       "value": "Omar Cooper Jr. full all week, set to play (NewYorkJets.com 11 Dec)",
        "style": "plain"
       },
       {
        "label": "PASSER",
-       "value": "Geno Smith — the starter (carried); not on the report",
+       "value": "Geno Smith (Jets–Broncos preview, NewYorkJets.com 10 Dec)",
        "style": "plain"
       },
       {
        "label": "CHECKED",
-       "value": "Sat 12 Dec 16:00 run: teamrankings Broncos–Jets (11 Dec) — Wilson not listed",
+       "value": "Sun 13 Dec 07:00 run: NewYorkJets.com Friday report (both teams) — Wilson not listed; Cooper FP all week",
        "style": "italic"
       }
      ],
      "challengers": {
       "title": "CLOSEST CHALLENGER",
-      "self": 13.1,
+      "self": 13,
       "rows": [
        {
         "where": "BENCH",
         "playerId": 2976212,
         "name": "Stefon Diggs",
         "proj": 10.6,
-        "gap": 2.5,
+        "gap": 2.4,
         "gapLabel": null
        }
       ]
      },
-     "logic": "13.1, starting by 2.5 over Diggs. Cooper Jr. back is priced. Would change: an inactive Sunday; Friday gave no designation.",
+     "logic": "13.0, starting by 2.4 over Diggs. Cooper Jr. back is priced. Would change: an inactive at 10:30; Friday gave no designation.",
      "next": {
       "playerId": 4361050,
       "surname": "Likely"
@@ -1707,7 +1707,7 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE — full Wednesday and Thursday; no Friday status",
+       "value": "ACTIVE — not on the Giants' final report (Giants.com Week 14)",
        "style": "plain"
       },
       {
@@ -1717,17 +1717,17 @@
       },
       {
        "label": "COMPETITION",
-       "value": "Nabers missed practice but will play; Skattebo will play (Yahoo 21:30Z)",
+       "value": "Nabers limited, 'will play' (ESPN inactives watch); Skattebo returned and will play; Tracy questionable",
        "style": "plain"
       },
       {
        "label": "PASSER",
-       "value": "J.J. McCarthy — third start (Giants.com 10 Dec); Dart on IR",
+       "value": "J.J. McCarthy — 59.3% completions since taking over in Week 7 (Sharp Football 10 Dec)",
        "style": "plain"
       },
       {
        "label": "CHECKED",
-       "value": "Sat 12 Dec 16:00 run: Giants.com Week 14 report — FP all three days, no designation",
+       "value": "Sun 13 Dec 07:00 run: Giants.com Week 14 report; ESPN inactives watch (Nabers, Skattebo); Sharp Football Giants–Seahawks — Seattle allow the fewest passing points, Giants implied 16.75",
        "style": "italic"
       }
      ],
@@ -1783,14 +1783,14 @@
       "QB_CHANGE"
      ],
      "figures": {
-      "experts": "RB20 (11–24)",
+      "experts": "RB20 (10–25)",
       "projMove": "14.0 → 13.0",
       "matchup": "POOR · 1st vs RB (fantasytools.ai half-PPR allowed, through Wk 13, carried; 1st = fewest)"
      },
      "range": {
       "rank": 20,
-      "best": 11,
-      "worst": 24
+      "best": 10,
+      "worst": 25
      },
      "weeks": [
       {
@@ -1975,22 +1975,22 @@
       },
       {
        "label": "COMPETITION",
-       "value": "Rico Dowdle cleared concussion protocol Friday (FP), missed Saturday with an illness — questionable (Steelers.com; NBC 20:01Z)",
+       "value": "Rico Dowdle questionable — concussion cleared, then DNP Saturday with an illness (Steelers.com Saturday report). ESPN's inactives watch (23:16Z) says Dowdle was full and on track; I side with the official Saturday DNP. Sharp Football: Warren a volume RB1/RB2 if Dowdle sits, a touchdown-dependent RB2/RB3 if he plays",
        "style": "plain"
       },
       {
        "label": "PASSER",
-       "value": "Mason Rudolph — Pittsburgh's starter since Rodgers' release (Athlon; Steelernation 11 Dec)",
+       "value": "Mason Rudolph — Pittsburgh's starter the last two weeks (Sharp Football 10 Dec)",
        "style": "plain"
       },
       {
        "label": "VS PROJECTION",
-       "value": "Upside, not priced. Dowdle's illness broke Saturday afternoon; Warren's 13.0 and Dowdle's 7.1 did not move by 22:07Z. If Dowdle sits, believe the upside.",
+       "value": "Upside, not priced. Dowdle missed Saturday with an illness (Steelers.com) and ESPN kept Warren at 13.0; ESPN's own note says Dowdle is on track, so this is contested.",
        "style": "priced"
       },
       {
        "label": "CHECKED",
-       "value": "Sat 12 Dec 16:00 run: Steelers.com Saturday report; NBC Sports 20:01Z",
+       "value": "Sun 13 Dec 07:00 run: Steelers.com Saturday report (Dowdle Q, DNP-illness); ESPN inactives watch; Sharp Football Steelers–Jaguars worksheet",
        "style": "italic"
       }
      ],
@@ -2008,7 +2008,7 @@
        }
       ]
      },
-     "logic": "13.0, starting at FLEX. No gap to anyone on the bench worth a thesis. Not-priced news points up: Dowdle questionable with an illness. Would change: nothing short of Warren himself on the report.",
+     "logic": "13.0, a starter with no close challenger in a Monday seat. Dowdle's illness is upside not priced, contested by ESPN's note. Would change: Warren inactive at Mon 17:45.",
      "next": {
       "playerId": -16003,
       "surname": "Bears D/ST"
@@ -2030,12 +2030,12 @@
     "normalEstimated": false,
     "pct": 26,
     "tag": "ELITE",
-    "reason": "Miami QB undecided, lead back missed two days",
+    "reason": "McCord starts, Willis not activated; Gordon doubtful",
     "sheet": {
      "slotLine": "STARTING · D/ST",
      "opponent": "CHI @ MIA",
      "kickoff": "Sun 12:00",
-     "deck": "DST1 at a Miami team that hasn't named a QB.",
+     "deck": "DST1 at a Miami team starting Kyle McCord.",
      "verdict": {
       "kind": "START",
       "text": "START"
@@ -2110,7 +2110,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Sat 12 Dec 16:00 run: Yahoo / Palm Beach Post 21:18Z — Willis not activated, Miami without him",
+       "value": "Sun 13 Dec 07:00 run: Kyle McCord will start for Miami, Willis not activated (Rapoport via Fantasy Footballers); Gordon doubtful, Achane out (ESPN inactives watch)",
        "style": "italic"
       }
      ],
@@ -2265,7 +2265,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Sat 12 Dec 16:00 run: teamrankings Texans (11 Dec) — no kicker entry",
+       "value": "Sun 13 Dec 07:00 run: teamrankings Texans–Commanders (11 Dec) — no kicker entry; Tank Dell questionable",
        "style": "italic"
       }
      ],
@@ -2319,14 +2319,14 @@
       "QB_CHANGE"
      ],
      "figures": {
-      "experts": "WR29 (24–32)",
+      "experts": "WR29 (23–31)",
       "projMove": "12.9 → 10.6",
       "matchup": "GOOD · 22nd vs WR (fantasytools.ai half-PPR allowed, through Wk 13, carried; 1st = fewest)"
      },
      "range": {
       "rank": 29,
-      "best": 24,
-      "worst": 32
+      "best": 23,
+      "worst": 31
      },
      "weeks": [
       null,
@@ -2479,7 +2479,7 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE — rest day Wednesday (Yahoo), no designation",
+       "value": "ACTIVE — rest day Wednesday only, no designation (teamrankings 11 Dec)",
        "style": "plain"
       },
       {
@@ -2494,12 +2494,12 @@
       },
       {
        "label": "PASSER",
-       "value": "Jayden Daniels — full Thursday and Friday, no designation (SI 11 Dec)",
+       "value": "Jayden Daniels — full Thursday and Friday, no game status (Commanders.com 11 Dec); Mariota OUT",
        "style": "plain"
       },
       {
        "label": "CHECKED",
-       "value": "Sat 12 Dec 16:00 run: teamrankings Commanders (11 Dec) — Daniels full, no status",
+       "value": "Sun 13 Dec 07:00 run: Commanders.com game status (11 Dec); teamrankings Commanders table — Antonio Williams and Luke McCaffrey OUT",
        "style": "italic"
       }
      ],
@@ -2508,19 +2508,19 @@
       "self": 10.6,
       "rows": [
        {
-        "where": "FLEX",
-        "playerId": 4569987,
-        "name": "Jaylen Warren",
+        "where": "WR",
+        "playerId": 4569618,
+        "name": "Garrett Wilson",
         "proj": 13,
         "gap": -2.4,
         "gapLabel": null
        },
        {
-        "where": "WR",
-        "playerId": 4569618,
-        "name": "Garrett Wilson",
-        "proj": 13.1,
-        "gap": -2.5,
+        "where": "FLEX",
+        "playerId": 4569987,
+        "name": "Jaylen Warren",
+        "proj": 13,
+        "gap": -2.4,
         "gapLabel": null
        },
        {
@@ -2533,7 +2533,7 @@
        }
       ]
      },
-     "logic": "10.6 vs Hill 10.3 — 0.3, a coin flip: ESPN's number starts him, no thesis. Daniels' full practice and Antonio Williams' absence are priced. Would change: ESPN's order flipping.",
+     "logic": "10.6 vs Hill 10.3 — a coin flip; ESPN's number starts him only if Sampson is not added. Daniels full, no designation — priced. Would change: the Sampson add (he sits).",
      "next": {
       "playerId": 4372016,
       "surname": "Waddle"
@@ -2751,7 +2751,7 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE — not on Denver's report",
+       "value": "ACTIVE — not on Denver's report (NewYorkJets.com Friday report lists Uwazurike, Adkins, Allen only)",
        "style": "plain"
       },
       {
@@ -2761,7 +2761,7 @@
       },
       {
        "label": "COMPETITION",
-       "value": "Pat Bryant 36% in Week 13; Sutton absent from the Week 13 archive",
+       "value": "Sutton missed Week 13 (archive) and is not on Friday's report — back; Waddle led Denver in routes on 27 Nov (DraftSharks 28 Nov) — that absence is the ROLE_UP",
        "style": "plain"
       },
       {
@@ -2771,7 +2771,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Sat 12 Dec 16:00 run: teamrankings Broncos (11 Dec) — Waddle not listed",
+       "value": "Sun 13 Dec 07:00 run: NewYorkJets.com Friday report (Broncos section); DraftSharks (28 Nov)",
        "style": "italic"
       }
      ],
@@ -2780,19 +2780,19 @@
       "self": 9.7,
       "rows": [
        {
-        "where": "FLEX",
-        "playerId": 4569987,
-        "name": "Jaylen Warren",
+        "where": "WR",
+        "playerId": 4569618,
+        "name": "Garrett Wilson",
         "proj": 13,
         "gap": -3.3,
         "gapLabel": null
        },
        {
-        "where": "WR",
-        "playerId": 4569618,
-        "name": "Garrett Wilson",
-        "proj": 13.1,
-        "gap": -3.4,
+        "where": "FLEX",
+        "playerId": 4569987,
+        "name": "Jaylen Warren",
+        "proj": 13,
+        "gap": -3.3,
         "gapLabel": null
        },
        {
@@ -2997,7 +2997,7 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE — Coen 'confident' he can play Monday (SI 21:02Z); ESPN 2.8",
+       "value": "ACTIVE — Jacksonville list him active for Monday (ESPN inactives watch)",
        "style": "plain"
       },
       {
@@ -3007,7 +3007,7 @@
       },
       {
        "label": "COMPETITION",
-       "value": "Tuten questionable, 'definitely close'; Rodriguez and Abdullah share the rest (Footballguys 10 Dec)",
+       "value": "Tuten questionable; Abdullah and Rodriguez in a rotation if Tuten sits (CBS 12 Dec)",
        "style": "plain"
       },
       {
@@ -3017,7 +3017,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Sat 12 Dec 16:00 run: SI Jaguars (21:02Z); Footballguys (10 Dec)",
+       "value": "Sun 13 Dec 07:00 run: ESPN inactives watch; CBS Sports (12 Dec); Sharp Football — 'only in play if he scores'",
        "style": "italic"
       }
      ],
@@ -3051,7 +3051,7 @@
        }
       ]
      },
-     "logic": "2.8 on ESPN. Only Tuten's Monday cover if Tuten goes back in. Would change: Coen naming him the starter.",
+     "logic": "3.1 on ESPN. Only Tuten's Monday cover if Tuten goes back in. Would change: Coen naming him the starter.",
      "next": {
       "playerId": 4882093,
       "surname": "Tuten"
@@ -3073,12 +3073,12 @@
     "normalEstimated": false,
     "pct": -100,
     "tag": "AVOID",
-    "reason": "Limited Thu–Sat; Coen 'definitely close' (SI)",
+    "reason": "Limited three days; Coen close but non-committal",
     "sheet": {
      "slotLine": "BENCH · RB",
      "opponent": "JAX vs PIT",
      "kickoff": "Mon 19:15",
-     "deck": "Questionable again; ESPN still 0.0.",
+     "deck": "Questionable Monday; ESPN still 0.0.",
      "verdict": {
       "kind": "BENCH",
       "text": "BENCH"
@@ -3087,15 +3087,11 @@
       "OWN_QUESTIONABLE"
      ],
      "figures": {
-      "experts": "RB16",
+      "experts": null,
       "projMove": "17.0 → 0.0",
       "matchup": null
      },
-     "range": {
-      "rank": 16,
-      "best": 16,
-      "worst": 16
-     },
+     "range": null,
      "weeks": [
       {
        "week": 1,
@@ -3247,7 +3243,7 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "QUESTIONABLE — limited Thursday, Friday and Saturday (Steelers Depot 20:52Z); Tuten unsure he plays (SI 21:02Z)",
+       "value": "QUESTIONABLE — limited Thursday, Friday and Saturday; Coen 'close', no commitment (CBS 12 Dec)",
        "style": "plain"
       },
       {
@@ -3257,7 +3253,7 @@
       },
       {
        "label": "COMPETITION",
-       "value": "J.K. Dobbins — Coen 'confident' he plays Monday (SI 21:02Z); Rodriguez and Abdullah in a four-man rotation (Footballguys 10 Dec)",
+       "value": "Dobbins active Monday (ESPN inactives watch); Abdullah and Rodriguez share it if Tuten sits (CBS 12 Dec)",
        "style": "plain"
       },
       {
@@ -3272,7 +3268,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Sat 12 Dec 16:00 run: Steelers Depot Saturday report; SI Jaguars (21:02Z); teamrankings Jaguars table",
+       "value": "Sun 13 Dec 07:00 run: CBS Sports (Coen, 12 Dec); Steelers.com Saturday report (both teams); ESPN inactives watch",
        "style": "italic"
       }
      ],
@@ -3306,7 +3302,7 @@
        }
       ]
      },
-     "logic": "0.0 on ESPN against 10.3–13.0 for the backs he could replace — far outside the coin-flip line. News is priced. Would change: ESPN restoring him 2+ above the back he'd replace.",
+     "logic": "0.0 on ESPN — benched by the projection. Restore only if ESPN puts him 2+ above the back he replaces. Would change: a restored number before 12:00 or Mon 17:45.",
      "next": {
       "playerId": 4711533,
       "surname": "Gordon"
@@ -3328,12 +3324,12 @@
     "normalEstimated": false,
     "pct": -100,
     "tag": "AVOID",
-    "reason": "No practice all week; not expected to play (Yahoo)",
+    "reason": "Doubtful after a week without practice; ESPN 0.0",
     "sheet": {
      "slotLine": "BENCH · RB",
      "opponent": "MIA vs CHI",
      "kickoff": "Sun 12:00",
-     "deck": "Not expected to play — the drop.",
+     "deck": "Doubtful, no practice — the drop for Sampson.",
      "verdict": {
       "kind": "BENCH",
       "text": "BENCH"
@@ -3511,7 +3507,7 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "OUT in effect — doubtful, not expected to play (Palm Beach Post via Yahoo, 21:18Z Sat)",
+       "value": "OUT in effect — doubtful, no practice Friday (Yardbarker 11 Dec); ESPN 0.0",
        "style": "plain"
       },
       {
@@ -3521,17 +3517,17 @@
       },
       {
        "label": "COMPETITION",
-       "value": "Jaylen Wright and Kaytron Allen split it if he sits (ESPN 11 Dec)",
+       "value": "Jaylen Wright on passing downs, Kaytron Allen the rest (ESPN inactives watch)",
        "style": "plain"
       },
       {
        "label": "PASSER",
-       "value": "Kyle McCord — Willis not activated (Yahoo)",
+       "value": "Kyle McCord — Willis not activated (Rapoport via Fantasy Footballers)",
        "style": "plain"
       },
       {
        "label": "CHECKED",
-       "value": "Sat 12 Dec 16:00 run: Yahoo / Palm Beach Post (21:18Z); teamrankings Dolphins table",
+       "value": "Sun 13 Dec 07:00 run: Yardbarker (11 Dec); ESPN inactives watch (23:16Z); Fantasy Footballers (McCord starts)",
        "style": "italic"
       }
      ],
@@ -3565,7 +3561,7 @@
        }
       ]
      },
-     "logic": "0.0 on ESPN, doubtful in reporting: priced. His seat is worth more as Sampson this week.",
+     "logic": "0.0 projected; no Week 14 value. Dropping him costs nothing this week. Would change: active at 10:30 — not expected.",
      "next": null
     }
    }
@@ -3573,7 +3569,7 @@
  },
  "wire": {
   "headline": "One add: Dylan Sampson",
-  "deck": "Judkins is out and Sampson leads. Wright projects lower in a committee; the rest of the screen played Thursday. Screen unchanged since Friday.",
+  "deck": "Judkins is out and Sampson starts. Wright and Pacheco project lower in committees; the rest of the screen played Thursday.",
   "candidates": [
    {
     "playerId": 5081397,
@@ -3590,12 +3586,12 @@
     "normalEstimated": false,
     "pct": 50,
     "tag": "ELITE",
-    "reason": "Judkins out; Atlanta allow the 2nd-most fantasy points to backs (DK Network)",
+    "reason": "Starts for the concussed Judkins (ESPN); Sanders shares the work",
     "sheet": {
      "slotLine": "FREE AGENT · RB",
      "opponent": "CLE vs ATL",
      "kickoff": "Sun 12:00",
-     "deck": "Cleveland's lead back with Judkins out — add him for Gordon.",
+     "deck": "Cleveland's starter with Judkins out — a free 2.8-point upgrade.",
      "verdict": {
       "kind": "ADD",
       "text": "ADD — DROP OLLIE GORDON II"
@@ -3604,7 +3600,7 @@
       "VACATED"
      ],
      "figures": {
-      "experts": "RB21",
+      "experts": "RB19",
       "projMove": "9.0 → 13.4",
       "matchup": "GREAT · Atlanta 2nd-most fantasy points allowed to RBs (DK Network 9 Dec)"
      },
@@ -3716,32 +3712,32 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE — free agent",
+       "value": "ACTIVE — named starter for Week 14 (ESPN inactives watch, 23:16Z 12 Dec)",
        "style": "plain"
       },
       {
        "label": "ROLE",
-       "value": "Third-down back since Week 7, 3+ catches in five straight games; 8 and 6 touches in Weeks 12-13 behind Judkins (archive; DK Network)",
+       "value": "Third-down back since Week 7; 8 and 6 touches in Weeks 12–13 behind Judkins (archive)",
        "style": "plain"
       },
       {
        "label": "COMPETITION",
-       "value": "Raheim Sanders spells him and may take the goal line (Yahoo)",
+       "value": "Judkins OUT (concussion); Raheim Sanders shares a 'heavy dose' (Fantasy Footballers 11 Dec)",
        "style": "plain"
       },
       {
        "label": "PASSER",
-       "value": "Shedeur Sanders — also a runner (75 yards on 11 carries in Week 13, Yahoo)",
+       "value": "Shedeur Sanders (Field Level Media preview)",
        "style": "plain"
       },
       {
        "label": "VS PROJECTION",
-       "value": "Priced. ESPN's 13.4 already assumes Judkins out; the gain is the projection, not an override.",
+       "value": "Priced. 13.4 already assumes he starts; the Saturday-night confirmation matches it.",
        "style": "priced"
       },
       {
        "label": "CHECKED",
-       "value": "Sat 12 Dec 16:00 run: teamrankings Browns table (11 Dec: Judkins OUT); ClevelandBrowns.com Week 14 chart (Sampson second behind Judkins); Yahoo (carried)",
+       "value": "Sun 13 Dec 07:00 run: ESPN inactives watch; Fantasy Footballers (11 Dec); Sharp Football (CLE implied 20.5)",
        "style": "italic"
       },
       {
@@ -3780,11 +3776,11 @@
        }
       ]
      },
-     "logic": "13.4 against Diggs 10.6 for your last seat: +2.8, outside the coin-flip line. Priced news, a free agent, a 0.0 drop. Would change: Cleveland reversing the plan before Sunday."
+     "logic": "13.4 vs Diggs 10.6 for the last seat — +2.8, outside the coin-flip line. The news is priced. Volume behind Judkins was 6–8 touches; Sunday is a role he has not held. Would change: Sampson inactive at 10:30."
     },
     "fa": {
-     "owned": 43.9,
-     "chg": 7.67,
+     "owned": 47.67,
+     "chg": 6.93,
      "chip": "ADD"
     }
    }
@@ -3853,6 +3849,7 @@
     "antonio williams",
     "chimere dike",
     "colston loveland",
+    "d'andre swift",
     "davante adams",
     "david montgomery",
     "de'von achane",
@@ -3861,6 +3858,7 @@
     "durham smythe",
     "erick all",
     "jadarian price",
+    "jahmyr gibbs",
     "jalen hurts",
     "jayden higgins",
     "jaylin noel",
@@ -3873,6 +3871,8 @@
     "malik washington",
     "michael penix jr.",
     "myles price",
+    "ollie gordon ii",
+    "parker washington",
     "quinshon judkins",
     "seth mcgowan",
     "skyy moore",
@@ -3899,7 +3899,7 @@
      "shareBefore": 0.2704347826086957,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Carried from Friday (no newcomers Saturday): Played Thursday (carried from 07:00): New England ran for 2.3 a carry. Week 14 is done for him.",
+     "reason": "Carried from Friday (no newcomers Sunday): Played Thursday (carried from 07:00): New England ran for 2.3 a carry. Week 14 is done for him.",
      "falsifiedIf": "A Week 15 game mattered and he took the lead role.",
      "drop": null
     },
@@ -3919,7 +3919,7 @@
       "INHERITS 80% (Quinshon Judkins)"
      ],
      "verdict": "CLAIM",
-     "reason": "Carried from Friday (no newcomers Saturday): Judkins ruled out Friday; Monken named Sampson and Sanders, Sampson to lead (Yahoo 18:52Z). ESPN 13.4, +2.8 over your last seat. Free agent.",
+     "reason": "Re-checked Sunday: Judkins out; ESPN's inactives watch names Sampson the starter. ESPN 13.4, +2.8 over your last seat. Free agent.",
      "falsifiedIf": "Diggs outscores Sampson in Week 14 (archive).",
      "drop": "Ollie Gordon II"
     },
@@ -3939,7 +3939,7 @@
       "INHERITS 89% (Ollie Gordon II)"
      ],
      "verdict": "PASS",
-     "reason": "Carried from Friday (no newcomers Saturday): Committee with Kaytron Allen if Gordon sits (Slowik, Rotowire 10 Dec); ESPN 11.9 below Sampson for the same seat.",
+     "reason": "Re-checked Sunday: Gordon doubtful; Wright takes passing downs, Kaytron Allen the rest (ESPN inactives watch). ESPN 11.9, below Sampson for the same seat.",
      "falsifiedIf": "Miami names him the lead back and he outscores Sampson in Week 14.",
      "drop": null
     },
@@ -3957,7 +3957,7 @@
      "shareBefore": 0.175,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Carried from Friday (no newcomers Saturday): Played Thursday (carried): 3.4 points. Week 14 is done.",
+     "reason": "Carried from Friday (no newcomers Sunday): Played Thursday (carried): 3.4 points. Week 14 is done.",
      "falsifiedIf": "A Week 15 game mattered and his 28% share held.",
      "drop": null
     },
@@ -3975,7 +3975,7 @@
      "shareBefore": 0.08,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Carried from Friday (no newcomers Saturday): Played Thursday (carried): 4 for 54. Nothing left this week.",
+     "reason": "Carried from Friday (no newcomers Sunday): Played Thursday (carried): 4 for 54. Nothing left this week.",
      "falsifiedIf": "A Week 15 game mattered and his 22% share held.",
      "drop": null
     },
@@ -3993,7 +3993,7 @@
      "shareBefore": 0.21500000000000002,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Carried from Friday (no newcomers Saturday): Played Thursday (carried); share down to 12%.",
+     "reason": "Carried from Friday (no newcomers Sunday): Played Thursday (carried); share down to 12%.",
      "falsifiedIf": "A Week 15 game mattered and he drew 8+ targets.",
      "drop": null
     },
@@ -4011,7 +4011,7 @@
      "shareBefore": null,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Carried from Friday (no newcomers Saturday): One target Thursday (carried). Nothing left this week.",
+     "reason": "Carried from Friday (no newcomers Sunday): One target Thursday (carried). Nothing left this week.",
      "falsifiedIf": "A Week 15 game mattered and he drew 5+ targets.",
      "drop": null
     },
@@ -4029,7 +4029,7 @@
      "shareBefore": 0.165,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Carried from Friday (no newcomers Saturday): Played Thursday (carried); Chem starts one TE and Likely is TE4.",
+     "reason": "Carried from Friday (no newcomers Sunday): Played Thursday (carried); Chem starts one TE and Likely is TE4.",
      "falsifiedIf": "Likely ruled out before Sunday — he has no designation.",
      "drop": null
     },
@@ -4047,7 +4047,7 @@
      "shareBefore": null,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Carried from Friday (no newcomers Saturday): Played Thursday (carried): two interceptions. Allen starts for you.",
+     "reason": "Carried from Friday (no newcomers Sunday): Played Thursday (carried): two interceptions. Allen starts for you.",
      "falsifiedIf": "A Week 15 game mattered and Allen were out.",
      "drop": null
     },
@@ -4065,7 +4065,7 @@
      "shareBefore": null,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Carried from Friday (no newcomers Saturday): Played Thursday (carried): 16 of 33, two interceptions. Allen starts.",
+     "reason": "Carried from Friday (no newcomers Sunday): Played Thursday (carried): 16 of 33, two interceptions. Allen starts.",
      "falsifiedIf": "A Week 15 game mattered and Allen were out.",
      "drop": null
     }
@@ -4075,16 +4075,20 @@
  "notes": {
   "cannotSee": [
    {
-    "label": "Monday",
-    "body": "Jacksonville's inactives (Tuten, Dobbins) come at Mon 17:45 CDMX; Pittsburgh's Dowdle call too. This brief cannot see them."
+    "label": "Inactives",
+    "body": "Sunday inactives come at 10:30 CDMX for the 12:00 games; Jacksonville–Pittsburgh at Mon 17:45. This 07:00 brief sees none of them — re-check Sampson at 10:30 and Tuten Monday."
    },
    {
     "label": "ESPN's Tuten zero",
-    "body": "Unchanged after Saturday's report. Consistent with three limited days and Tuten's own doubt, but no single report explains a flat zero."
+    "body": "Unchanged overnight after three limited practices; consistent with Coen's non-commitment, but no report explains a flat zero."
+   },
+   {
+    "label": "Dowdle",
+    "body": "The official Saturday report (DNP, illness) and ESPN's Saturday-night note (full, on track) disagree. Pittsburgh's Monday inactives settle it."
    },
    {
     "label": "Playoff format",
-    "body": "The file has no playoff-team count. At 5-8 AVIATO are out of a four-team bracket and need a win plus help in a six-team one."
+    "body": "The file has no playoff-team count. At 5-8 AVIATO need a win plus help in a six-team bracket."
    },
    {
     "label": "Matchup grades",
@@ -4092,10 +4096,18 @@
    },
    {
     "label": "Stale sources",
-    "body": "Search returned 2025 pages for Odunze ('out Week 14', 4for4 5 Dec 2025; CBS 14 Dec 2025) and Jacobs ('game-time decision', Oct 2025). All discarded."
+    "body": "Search returned a 2025 CBS 'Week 14 injury report' (Lamar Jackson v Pittsburgh) and a 2025 DraftSharks Parker Washington note. Both discarded."
+   },
+   {
+    "label": "Rival adds",
+    "body": "Sampson is a free agent: any manager can take him first, and this brief cannot see it until the next snapshot."
+   },
+   {
+    "label": "Trades",
+    "body": "The trade deadline passed on 2 Dec."
    }
   ],
   "lastWeek": "Week 13 left 5.0 points on the bench. The lineup scored 129.0 against 134.0 available — from the archive, not articles.",
-  "sources": "Built from 31 searches across both leagues (+27 page reads) · ESPN league file 22:07Z · Steelers Depot (Jaguars Saturday report, 20:52Z) · SI Jaguars On SI (21:02Z) · Steelers.com (Saturday report) · NBC Sports (Dowdle, 20:01Z) · Yahoo / Palm Beach Post (Dolphins, 21:18Z) · teamrankings injury tables (11–12 Dec) · Giants.com · Footballguys (10 Dec) · fantasytools.ai (grades, read 8 Dec, carried)"
+  "sources": "30 searches across both leagues · ESPN league file 12:52Z · NBC Sports (Rapoport 13 Dec) · ESPN inactives watch (12 Dec) · team injury reports (11–12 Dec) · Sharp Football · fantasytools.ai grades (carried)"
  }
 }
