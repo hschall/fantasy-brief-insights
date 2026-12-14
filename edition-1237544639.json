@@ -1,17 +1,17 @@
 {
  "schema": 1,
  "edition": {
-  "id": "1237544639-w14-20261213T2223Z",
+  "id": "1237544639-w14-20261214T1315Z",
   "leagueId": "1237544639",
   "leagueName": "Chem",
   "teamName": "AVIATO",
   "label": "CHEM EDITION",
   "week": 14,
   "record": "5–8",
-  "dateline": "SUNDAY, DECEMBER 13, 2026",
-  "time": "16:23",
+  "dateline": "MONDAY, DECEMBER 14, 2026",
+  "time": "07:15",
   "state": "GAMES UNDER WAY",
-  "generatedAt": "2026-12-13T22:23:34Z",
+  "generatedAt": "2026-12-14T13:15:01Z",
   "dryRun": false
  },
  "chart": {
@@ -22,38 +22,38 @@
  "front": {
   "lead": {
    "kicker": "SUNDAY NIGHT",
-   "headline": "Los Gigantes finished on 149 — you need 67 from Allen and Warren",
-   "deck": "ESPN gives AVIATO 9%. The lineup is the projection lineup; nothing left to change.",
-   "byline": "Fantasy Brief · Sunday 16:00 CDMX",
-   "dateline": "MEXICO CITY, Sun 13 Dec —",
-   "body": "Bad news first: Los Gigantes de Teca are done at 149.24, carried by Chuba Hubbard's 39.5, and AVIATO have 82.1 with Josh Allen tonight and Jaylen Warren on Monday — 32.5 projected against 67.2 needed. Ollie Gordon II did not play; the morning's Sampson add for him went unmade and Sampson scored 16.1. Bhayshul Tuten is back at 12.4 after Garafolo reported him likely to play, but that is 0.6 behind Warren for the one open seat — a coin flip, so Warren starts. At 5-8 a loss ends the season.",
+   "headline": "Allen's 35.1 leaves AVIATO 24.80 short. Warren needs 24.81",
+   "deck": "ESPN gives you 3%. The lineup is the projection lineup, and nothing is left to change.",
+   "byline": "Fantasy Brief · Monday 07:00 CDMX",
+   "dateline": "MEXICO CITY, Mon 14 Dec —",
+   "body": "Bad news first: Josh Allen scored 35.1 in Buffalo's 40-37 win at Green Bay, and AVIATO still trail Los Gigantes de Teca 124.44 to 149.24 with one player left. Jaylen Warren is projected for 13.0 on Monday night at Jacksonville and needs 24.81 to win. He played 90% of Pittsburgh's backfield the last time Rico Dowdle left a game, and Dowdle is questionable again after missing Saturday's practice with an illness. Tuten is 0.6 behind Warren, a coin flip, so Warren stays. A loss ends the season at 5-9. A win makes it 6-8, and the playoff spot then depends on a tiebreak rule the league file doesn't show.",
    "players": [
-    {
-     "playerId": 3918298,
-     "name": "Josh Allen",
-     "caption": "QB · Buffalo. Tonight — 19.5 projected.",
-     "logo": "buf"
-    },
     {
      "playerId": 4569987,
      "name": "Jaylen Warren",
-     "caption": "FLEX · Pittsburgh. Monday — 13.0; Tuten 0.6 behind.",
+     "caption": "FLEX · Pittsburgh. Needs 24.81 — Monday 19:15.",
      "logo": "pit"
+    },
+    {
+     "playerId": 3918298,
+     "name": "Josh Allen",
+     "caption": "QB · Buffalo. 35.1 — not quite enough.",
+     "logo": "buf"
     }
    ]
   },
   "matchup": {
    "me": {
     "name": "AVIATO",
-    "live": 82.1,
-    "proj": 121.4
+    "live": 124.44,
+    "proj": 137.4
    },
    "them": {
     "name": "Los Gigantes de Teca",
     "live": 149.24,
     "proj": 149.2
    },
-   "winProb": 0.08,
+   "winProb": 0.03,
    "slots": [
     {
      "slot": "QB",
@@ -62,8 +62,8 @@
       "name": "Allen",
       "pos": "QB",
       "proj": 19.5,
-      "value": 19.5,
-      "final": false
+      "value": 35.1,
+      "final": true
      },
      "theirs": {
       "id": 3046779,
@@ -147,7 +147,7 @@
       "name": "Likely",
       "pos": "TE",
       "proj": 11.3,
-      "value": 12.4,
+      "value": 19.6,
       "final": true
      },
      "theirs": {
@@ -261,13 +261,13 @@
  },
  "doFirst": {
   "headline": "Nothing left to decide",
-  "deck": "Allen tonight, Warren Monday. The lineup is the projection lineup.",
+  "deck": "Warren plays Monday. The lineup is the projection lineup.",
   "cards": [],
-  "note": "Mon 17:45: if Warren is inactive, start Tuten; if both sit, Dobbins.",
-  "empty": "Nothing to do before Monday: every open seat already holds ESPN's best option."
+  "note": "Mon 17:45 inactives: only if Warren is inactive, start Tuten (if active). Dowdle inactive helps Warren; it changes nothing you do.",
+  "empty": "Nothing to do this morning: Warren holds the only open seat as ESPN's best option, and the wire can't reach a Monday lineup."
  },
  "roster": {
-  "deck": "The lineup as set is the projection lineup; only Warren's FLEX seat is still open, and Tuten at 12.4 is a 0.6 coin flip behind him.",
+  "deck": "The lineup as set is the projection lineup. Only Warren's FLEX seat is still open, and Tuten (12.4) is a 0.6 coin flip behind him.",
   "asSet": 117.7,
   "best": 117.7,
   "lines": [
@@ -286,12 +286,12 @@
     "normalEstimated": false,
     "pct": -12,
     "tag": "TOUGH",
-    "reason": "Tonight at Green Bay; Bills list only Rousseau out",
+    "reason": "Final: 35.1, 5 total TDs in a 40-37 win at Green Bay",
     "sheet": {
      "slotLine": "STARTING · QB",
      "opponent": "BUF @ GB",
      "kickoff": "Sun 19:20",
-     "deck": "Start. Plays tonight; no change since the morning.",
+     "deck": "Done: 35.1 on 19.5.",
      "verdict": {
       "kind": "START",
       "text": "START"
@@ -456,7 +456,14 @@
      ],
      "current": {
       "week": 14,
-      "proj": 19.5
+      "proj": 19.5,
+      "pts": 35.1,
+      "touches": 44,
+      "eff": 0.8,
+      "share": null,
+      "posAvgTouches": 39.1,
+      "posAvgEff": 0.57,
+      "posAvgShare": null
      },
      "shareKey": null,
      "series": {
@@ -476,17 +483,17 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE — not on Buffalo's final report (Packers.com Bills section, 11 Dec: Rousseau OUT, Bernard and Oliver rest days)",
+       "value": "Played — 35.1 (archive); four TD passes and a rushing TD in a 40-37 comeback (StatChasers recap, 14 Dec); no injury reported",
        "style": "plain"
       },
       {
        "label": "ROLE",
-       "value": "31 pass attempts and 8 carries in Week 13 (archive)",
+       "value": "31 pass attempts, 10 carries in Week 14 (archive)",
        "style": "plain"
       },
       {
        "label": "CHECKED",
-       "value": "Sun 13 Dec 16:00 run, 22:07Z snapshot: Packers.com final report (11 Dec) Bills section — Allen not listed; no Sunday news found",
+       "value": "Mon 14 Dec 07:00 run, 12:52Z snapshot: StatChasers Bills–Packers recap (14 Dec) and Field Level Media roundup (13 Dec): no injury; archive 35.1",
        "style": "italic"
       }
      ],
@@ -504,7 +511,7 @@
        }
       ]
      },
-     "logic": "19.5, QB3, no challenger on the roster. No news since the morning. Would change: an inactive at 17:50 — none expected.",
+     "logic": "Graded against the result: 35.1 on a 19.5 projection, the call was right. One week of results never overrides the projection.",
      "next": {
       "playerId": 4239996,
       "surname": "Etienne"
@@ -648,9 +655,9 @@
       "touches": 13,
       "eff": 1.15,
       "share": 0.714,
-      "posAvgTouches": 14.9,
-      "posAvgEff": 0.8,
-      "posAvgShare": 0.743
+      "posAvgTouches": 18.1,
+      "posAvgEff": 0.82,
+      "posAvgShare": 0.738
      },
      "shareKey": "carries",
      "series": {
@@ -694,7 +701,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Sun 13 Dec 16:00 run, 22:07Z snapshot: week-14 archive; CBS inactives tracker (Shough OUT confirmed); no in-game injury report found for Etienne",
+       "value": "Mon 14 Dec 07:00 run, 12:52Z snapshot: Panthers–Saints (52-35) search: no recap retrieved; Field Level Media roundup (13 Dec) names no Etienne injury; archive 14.9",
        "style": "italic"
       }
      ],
@@ -911,9 +918,9 @@
       "touches": 7,
       "eff": 1.84,
       "share": 0.211,
-      "posAvgTouches": 14.9,
-      "posAvgEff": 0.8,
-      "posAvgShare": 0.743
+      "posAvgTouches": 18.1,
+      "posAvgEff": 0.82,
+      "posAvgShare": 0.738
      },
      "shareKey": "carries",
      "series": {
@@ -957,7 +964,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Sun 13 Dec 16:00 run, 22:07Z snapshot: week-14 archive; Ravens–Bucs search found no in-game news on Hill",
+       "value": "Mon 14 Dec 07:00 run, 12:52Z snapshot: Bucs–Ravens (33-32) search: no recap retrieved; Field Level Media roundup (13 Dec): Wiggins, Walker, Edoga hurt — not Hill or Henry; archive 12.9",
        "style": "italic"
       }
      ],
@@ -1159,9 +1166,9 @@
       "touches": 14,
       "eff": 1.09,
       "share": 0.438,
-      "posAvgTouches": 7.7,
-      "posAvgEff": 1.67,
-      "posAvgShare": 0.291
+      "posAvgTouches": 8,
+      "posAvgEff": 1.9,
+      "posAvgShare": 0.285
      },
      "shareKey": "targets",
      "series": {
@@ -1205,7 +1212,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Sun 13 Dec 16:00 run, 22:07Z snapshot: ClutchPoints (11 Dec): Jefferson brushed off a late-game injury scare; week-14 archive",
+       "value": "Mon 14 Dec 07:00 run, 12:52Z snapshot: Played Thursday; no new Minnesota news searched this run (carried: ClutchPoints 11 Dec); archive 15.3",
        "style": "italic"
       }
      ],
@@ -1245,7 +1252,7 @@
     "normalEstimated": false,
     "pct": -13,
     "tag": "TOUGH",
-    "reason": "Final: 9.6 on 8 targets from Geno Smith",
+    "reason": "Final: 5-46 on 8 targets, a quiet day with Geno Smith",
     "sheet": {
      "slotLine": "STARTING · WR",
      "opponent": "NYJ vs DEN",
@@ -1409,9 +1416,9 @@
       "touches": 8,
       "eff": 1.2,
       "share": 0.222,
-      "posAvgTouches": 7.7,
-      "posAvgEff": 1.67,
-      "posAvgShare": 0.291
+      "posAvgTouches": 8,
+      "posAvgEff": 1.9,
+      "posAvgShare": 0.285
      },
      "shareKey": "targets",
      "series": {
@@ -1455,7 +1462,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Sun 13 Dec 16:00 run, 22:07Z snapshot: week-14 archive; Jets–Broncos search returned only 2025 pages (discarded) — no in-game news found",
+       "value": "Mon 14 Dec 07:00 run, 12:52Z snapshot: NBC/Rotoworld (22:52Z 13 Dec): 5-46 on 8 targets, Geno Smith at QB, no injury; Broncos won 24-22 (ESPN)",
        "style": "italic"
       }
      ],
@@ -1495,12 +1502,12 @@
     "normalEstimated": false,
     "pct": -9,
     "tag": "TOUGH",
-    "reason": "In progress at Seattle: 12.4 so far",
+    "reason": "Final: 7 catches, the Giants' only TD in a 38-10 loss",
     "sheet": {
      "slotLine": "STARTING · TE",
      "opponent": "NYG @ SEA",
      "kickoff": "Sun 15:25",
-     "deck": "In play: 12.4 so far on 11.3.",
+     "deck": "Done: 19.6 on 11.3.",
      "verdict": {
       "kind": "START",
       "text": "START"
@@ -1668,7 +1675,14 @@
      ],
      "current": {
       "week": 14,
-      "proj": 11.3
+      "proj": 11.3,
+      "pts": 19.6,
+      "touches": 12,
+      "eff": 1.63,
+      "share": 0.414,
+      "posAvgTouches": 6.7,
+      "posAvgEff": 1.74,
+      "posAvgShare": 0.265
      },
      "shareKey": "targets",
      "series": {
@@ -1692,7 +1706,7 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "Playing — 12.4 so far (3 catches, 34 yards, 22:07Z archive)",
+       "value": "Played — 19.6 (7 of 12 targets, 66 yards, the Giants' only TD; Yahoo 14 Dec; archive)",
        "style": "plain"
       },
       {
@@ -1702,17 +1716,17 @@
       },
       {
        "label": "COMPETITION",
-       "value": "Nabers limited, 'will play' (ESPN inactives watch); Skattebo returned and will play; Tracy questionable",
+       "value": "Mooney (knee) questionable to return late; Fields (head) left briefly, cleared and returned (Yahoo 14 Dec)",
        "style": "plain"
       },
       {
        "label": "PASSER",
-       "value": "J.J. McCarthy — 59.3% completions since taking over in Week 7 (Sharp Football 10 Dec)",
+       "value": "J.J. McCarthy — 17 of 30, 166 yards, 1 TD, 1 INT; Jameis Winston played late (Yahoo 14 Dec)",
        "style": "plain"
       },
       {
        "label": "CHECKED",
-       "value": "Sun 13 Dec 16:00 run, 22:07Z snapshot: Giants–Seahawks search: preview pages only, no in-game news; live archive 22:07Z",
+       "value": "Mon 14 Dec 07:00 run, 12:52Z snapshot: Yahoo Giants–Seahawks recap (14 Dec): Likely 7-66-1, no injury; archive 19.6",
        "style": "italic"
       }
      ],
@@ -1730,7 +1744,7 @@
        }
       ]
      },
-     "logic": "Graded against the result: In play: 12.4 so far on 11.3. One week of results never overrides the projection.",
+     "logic": "Graded against the result: 19.6 on 11.3, the start was right. One week of results never overrides the projection.",
      "next": {
       "playerId": 4569987,
       "surname": "Warren"
@@ -1752,12 +1766,12 @@
     "normalEstimated": false,
     "pct": -15,
     "tag": "TOUGH",
-    "reason": "Monday at Jacksonville behind Rudolph; Dowdle questionable",
+    "reason": "Monday at Jacksonville behind Rudolph; Dowdle questionable (illness)",
     "sheet": {
      "slotLine": "STARTING · FLEX",
      "opponent": "PIT @ JAX",
      "kickoff": "Mon 19:15",
-     "deck": "Start at FLEX. Tuten is back at 12.4 — 0.6 behind, a coin flip: ESPN's number, no thesis.",
+     "deck": "Start at FLEX — the only seat still open. Needs 24.81 to win the week; Tuten 0.6 behind is a coin flip.",
      "verdict": {
       "kind": "START",
       "text": "START"
@@ -1960,22 +1974,22 @@
       },
       {
        "label": "COMPETITION",
-       "value": "Rico Dowdle QUESTIONABLE — concussion/illness: LP Thu, FP Fri, DNP Sat (Steelers.com 12 Dec). If he sits, Warren's 90% share from Week 13 holds; Sharp Football: volume RB1/RB2 without Dowdle, touchdown-dependent RB2/RB3 with him",
+       "value": "Rico Dowdle QUESTIONABLE: cleared concussion protocol, then missed Saturday with an illness (LP Thu, FP Fri, DNP Sat — Steelers.com 12 Dec; SteelerNation 12 Dec). If he sits, Lew Nichols and Travis Homer are next — no planned role (Nacionale, 13 Dec 18:53 ET)",
        "style": "plain"
       },
       {
        "label": "PASSER",
-       "value": "Mason Rudolph — named starter when Rodgers was benched (AP, 25 Nov); started the last two (Sharp Football 10 Dec)",
+       "value": "Mason Rudolph — has started since Pittsburgh moved on from Rodgers (Field Level Media 10 Dec)",
        "style": "plain"
       },
       {
        "label": "VS PROJECTION",
-       "value": "Upside, not priced. Dowdle's Saturday DNP (illness) is not in Warren's flat 13.0; believe the official report until Monday's inactives.",
+       "value": "Upside, not priced. Dowdle's Saturday DNP (illness) after a full Friday; believe the official report until Monday's 17:45 inactives.",
        "style": "priced"
       },
       {
        "label": "CHECKED",
-       "value": "Sun 13 Dec 16:00 run, 22:07Z snapshot: Steelers.com Saturday report (12 Dec); Sharp Football MNF worksheet (10 Dec); AP on Rudolph (25 Nov). No Sunday news on Warren",
+       "value": "Mon 14 Dec 07:00 run, 12:52Z snapshot: Steelers.com Saturday report (12 Dec); SteelerNation (12 Dec); Nacionale (13 Dec 18:53 ET); no Monday news before inactives",
        "style": "italic"
       }
      ],
@@ -1993,7 +2007,7 @@
        }
       ]
      },
-     "logic": "13.0 to Tuten's 12.4 for the only open seat — 0.6, inside the 2-point coin-flip line, so ESPN's number and no thesis. 90% of the backfield in Week 13 once Dowdle left (description). Would change: Warren inactive at Mon 17:45 → Tuten.",
+     "logic": "Warren 13.0 against Tuten 12.4: a 0.6 gap, inside the 2-point coin-flip line, so the projection decides it and no thesis is written. News: Dowdle missed Saturday with an illness after clearing concussion protocol. That is upside the flat 13.0 may not fully price, and it only strengthens Warren. In Week 13 he had 90% of the backfield once Dowdle left. What would change it: Warren himself inactive at 17:45.",
      "next": {
       "playerId": -16003,
       "surname": "Bears D/ST"
@@ -2095,7 +2109,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Sun 13 Dec 16:00 run, 22:07Z snapshot: week-14 archive; Bears–Dolphins search returned no recap",
+       "value": "Mon 14 Dec 07:00 run, 12:52Z snapshot: Field Level Media roundup (13 Dec): Bears beat Miami 29-23; Bush, Lewis, Phillips, Booker hurt; archive 2",
        "style": "italic"
       }
      ],
@@ -2250,7 +2264,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Sun 13 Dec 16:00 run, 22:07Z snapshot: week-14 archive",
+       "value": "Mon 14 Dec 07:00 run, 12:52Z snapshot: Texans–Commanders search: injury previews only; archive 15",
        "style": "italic"
       }
      ],
@@ -2290,7 +2304,7 @@
     "normalEstimated": false,
     "pct": -9,
     "tag": "TOUGH",
-    "reason": "Likely back Monday (Garafolo); ESPN restored him to 12.4",
+    "reason": "Likely back Monday (Garafolo); questionable, limited all week",
     "sheet": {
      "slotLine": "BENCH · RB",
      "opponent": "JAX vs PIT",
@@ -2464,7 +2478,7 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "QUESTIONABLE — ankle/foot, limited Thu-Sat (Steelers.com 12 Dec); 'likely' to play Monday (Garafolo, NFL Network, via Rotoworld 18:02Z 13 Dec). ESPN restored him 0.0 → 12.4 at 20:37Z",
+       "value": "QUESTIONABLE — ankle/foot, limited Thu–Sat (Steelers.com 12 Dec); 'likely to be available' (Garafolo, via CBS/RotoWire 12:57 ET 13 Dec). Inactives Mon 17:45 CDMX",
        "style": "plain"
       },
       {
@@ -2474,7 +2488,7 @@
       },
       {
        "label": "COMPETITION",
-       "value": "Rotoworld: could lose work to Dobbins and Abdullah in his first game back. ESPN now has Abdullah 2.4 and Rodriguez 0.0 behind him",
+       "value": "If he plays: Rodriguez, Abdullah, LeQuint Allen and Dobbins behind him. Coen says Dobbins will be active (Nacionale 13 Dec)",
        "style": "plain"
       },
       {
@@ -2489,7 +2503,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Sun 13 Dec 16:00 run, 22:07Z snapshot: NBC Sports/Rotoworld (Garafolo, 18:02Z 13 Dec); Steelers.com report (12 Dec, Jaguars section); league-file history (restored 20:37Z); a CBS 'downgraded to out' item was 27 Dec 2025 and discarded",
+       "value": "Mon 14 Dec 07:00 run, 12:52Z snapshot: CBS/RotoWire (12:57 ET 13 Dec); Nacionale (13 Dec); Steelers.com report, Jaguars section (12 Dec). No Monday update before inactives",
        "style": "italic"
       }
      ],
@@ -2700,9 +2714,9 @@
       "touches": 5,
       "eff": 1.76,
       "share": 0.333,
-      "posAvgTouches": 7.7,
-      "posAvgEff": 1.67,
-      "posAvgShare": 0.291
+      "posAvgTouches": 8,
+      "posAvgEff": 1.9,
+      "posAvgShare": 0.285
      },
      "shareKey": "targets",
      "series": {
@@ -2746,7 +2760,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Sun 13 Dec 16:00 run, 22:07Z snapshot: week-14 archive; B/R (10 Dec): Daniels full, expected to play — he did (13.2)",
+       "value": "Mon 14 Dec 07:00 run, 12:52Z snapshot: Texans–Commanders search: previews only, no postgame news; archive 8.8",
        "style": "italic"
       }
      ],
@@ -2979,9 +2993,9 @@
       "touches": 4,
       "eff": 2.42,
       "share": 0.154,
-      "posAvgTouches": 7.7,
-      "posAvgEff": 1.67,
-      "posAvgShare": 0.291
+      "posAvgTouches": 8,
+      "posAvgEff": 1.9,
+      "posAvgShare": 0.285
      },
      "shareKey": "targets",
      "series": {
@@ -3025,7 +3039,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Sun 13 Dec 16:00 run, 22:07Z snapshot: week-14 archive; no in-game news found",
+       "value": "Mon 14 Dec 07:00 run, 12:52Z snapshot: Broncos 24-22 at the Jets (ESPN recap title); no Waddle news found; archive 9.7",
        "style": "italic"
       }
      ],
@@ -3081,12 +3095,12 @@
     "normalEstimated": false,
     "pct": -66,
     "tag": "AVOID",
-    "reason": "Behind a returning Tuten; ESPN 3.5",
+    "reason": "Jaguars debut Monday; Coen says he'll be active",
     "sheet": {
      "slotLine": "BENCH · RB",
      "opponent": "JAX vs PIT",
      "kickoff": "Mon 19:15",
-     "deck": "Bench. Third in line behind Tuten and Warren for the one open seat.",
+     "deck": "Bench. Third in line for the one open seat. His Week 14 score decides the owner's Dobbins-for-Vaki thesis: he needs 6.5+ (Vaki 6.4).",
      "verdict": {
       "kind": "BENCH",
       "text": "BENCH"
@@ -3251,17 +3265,17 @@
      "table": [
       {
        "label": "AVAILABILITY",
-       "value": "ACTIVE — no designation; ESPN 3.5",
+       "value": "ACTIVE — Coen said he will be active and make his Jaguars debut (Nacionale, 13 Dec)",
        "style": "plain"
       },
       {
        "label": "ROLE",
-       "value": "No Jacksonville snaps yet",
+       "value": "No Jacksonville snaps yet; still learning the scheme (PrizePicks 10 Dec)",
        "style": "plain"
       },
       {
        "label": "COMPETITION",
-       "value": "Tuten likely back (Garafolo 18:02Z) — Dobbins is a rotation piece at most (Rotoworld)",
+       "value": "Tuten likely back (Garafolo via CBS 13 Dec); Rodriguez and Abdullah also in the rotation",
        "style": "plain"
       },
       {
@@ -3271,7 +3285,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Sun 13 Dec 16:00 run, 22:07Z snapshot: NBC Sports/Rotoworld (18:02Z 13 Dec)",
+       "value": "Mon 14 Dec 07:00 run, 12:52Z snapshot: Nacionale (13 Dec); CBS/RotoWire (13 Dec); PrizePicks (10 Dec)",
        "style": "italic"
       }
      ],
@@ -3305,7 +3319,7 @@
        }
       ]
      },
-     "logic": "3.5, third in line for one Monday seat. Would change: both Warren and Tuten inactive.",
+     "logic": "ESPN 3.5, third in line for the seat; no projection gap close enough to matter. What would change it: Tuten inactive and Dobbins named the lead back.",
      "next": {
       "playerId": 4711533,
       "surname": "Gordon"
@@ -3530,7 +3544,7 @@
       },
       {
        "label": "CHECKED",
-       "value": "Sun 13 Dec 16:00 run, 22:07Z snapshot: league file (OUT); week-14 archive",
+       "value": "Mon 14 Dec 07:00 run, 12:52Z snapshot: Gordon ankle search: only earlier day-to-day items; league file OUT; did not play",
        "style": "italic"
       }
      ],
@@ -3572,7 +3586,7 @@
  },
  "wire": {
   "headline": "Nothing to add",
-  "deck": "Every screened player's Week 14 game is played and waivers clear after the regular season. Monday covers are named on the lineup cards.",
+  "deck": "Every screened player has played his Week 14 game, and waivers clear Wed 02:00 CDMX, after the regular season.",
   "candidates": [],
   "market": {
    "kicker": {
@@ -3666,6 +3680,7 @@
     "seth mcgowan",
     "skyy moore",
     "treveyon henderson",
+    "tucker kraft",
     "tyjae spears",
     "tyler huntley",
     "tyler shough",
@@ -3690,7 +3705,7 @@
       "INHERITS 56% (Quinshon Judkins)"
      ],
      "verdict": "PASS",
-     "reason": "Judkins (concussion) ruled out (CBS tracker); Sanders led Cleveland with 24 carries, 22.7. Regular season ends Monday (regularSeasonWeeks 14); his Week 14 game is played and waivers clear Wed 02:00 CDMX — nothing he does can reach your lineup.",
+     "reason": "Judkins (concussion) ruled out (CBS tracker); Sanders led Cleveland with 24 carries, 22.7. Regular season ends Monday (regularSeasonWeeks 14); his Week 14 game is played and waivers clear Wed 02:00 CDMX — nothing he does can reach your lineup. (verdict carried from the Sunday 16:00 run.)",
      "falsifiedIf": "AVIATO win tonight, reach the playoffs, and his role holds into Week 15.",
      "drop": null
     },
@@ -3710,7 +3725,7 @@
       "INHERITS 53% (Jahmyr Gibbs)"
      ],
      "verdict": "PASS",
-     "reason": "Gibbs out; Pacheco took 15 carries to Vaki's 7 — Detroit's split went his way (archive). Regular season ends Monday (regularSeasonWeeks 14); his Week 14 game is played and waivers clear Wed 02:00 CDMX — nothing he does can reach your lineup.",
+     "reason": "Gibbs out; Pacheco took 15 carries to Vaki's 7 — Detroit's split went his way (archive). Regular season ends Monday (regularSeasonWeeks 14); his Week 14 game is played and waivers clear Wed 02:00 CDMX — nothing he does can reach your lineup. (verdict carried from the Sunday 16:00 run.)",
      "falsifiedIf": "AVIATO win tonight, reach the playoffs, and his role holds into Week 15.",
      "drop": null
     },
@@ -3730,7 +3745,7 @@
       "INHERITS 56% (Ollie Gordon II)"
      ],
      "verdict": "PASS",
-     "reason": "Gordon out; 15 carries, 7.5 — the early-down half of Miami's split (archive). Regular season ends Monday (regularSeasonWeeks 14); his Week 14 game is played and waivers clear Wed 02:00 CDMX — nothing he does can reach your lineup.",
+     "reason": "Gordon out; 15 carries, 7.5 — the early-down half of Miami's split (archive). Regular season ends Monday (regularSeasonWeeks 14); his Week 14 game is played and waivers clear Wed 02:00 CDMX — nothing he does can reach your lineup. (verdict carried from the Sunday 16:00 run.)",
      "falsifiedIf": "AVIATO win tonight, reach the playoffs, and his role holds into Week 15.",
      "drop": null
     },
@@ -3750,7 +3765,7 @@
       "INHERITS 33% (Ollie Gordon II)"
      ],
      "verdict": "PASS",
-     "reason": "Gordon out; passing-down half of Miami's split, 14.7 (archive). Regular season ends Monday (regularSeasonWeeks 14); his Week 14 game is played and waivers clear Wed 02:00 CDMX — nothing he does can reach your lineup.",
+     "reason": "Gordon out; passing-down half of Miami's split, 14.7 (archive). Regular season ends Monday (regularSeasonWeeks 14); his Week 14 game is played and waivers clear Wed 02:00 CDMX — nothing he does can reach your lineup. (verdict carried from the Sunday 16:00 run.)",
      "falsifiedIf": "AVIATO win tonight, reach the playoffs, and his role holds into Week 15.",
      "drop": null
     },
@@ -3770,7 +3785,7 @@
       "INHERITS 24% (Quinshon Judkins)"
      ],
      "verdict": "PASS",
-     "reason": "Started for Judkins (CBS tracker); 16.1 on 16 touches — the morning's add, not made. Regular season ends Monday (regularSeasonWeeks 14); his Week 14 game is played and waivers clear Wed 02:00 CDMX — nothing he does can reach your lineup.",
+     "reason": "Started for Judkins (CBS tracker); 16.1 on 16 touches — the morning's add, not made. Regular season ends Monday (regularSeasonWeeks 14); his Week 14 game is played and waivers clear Wed 02:00 CDMX — nothing he does can reach your lineup. (verdict carried from the Sunday 16:00 run.)",
      "falsifiedIf": "AVIATO win tonight, reach the playoffs, and his role holds into Week 15.",
      "drop": null
     },
@@ -3788,8 +3803,26 @@
      "shareBefore": 0.1375,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Tampa's share rose with Godwin OUT (league file); 25.5 today on 9 touches. Regular season ends Monday (regularSeasonWeeks 14); his Week 14 game is played and waivers clear Wed 02:00 CDMX — nothing he does can reach your lineup.",
+     "reason": "Tampa's share rose with Godwin OUT (league file); 25.5 today on 9 touches. Regular season ends Monday (regularSeasonWeeks 14); his Week 14 game is played and waivers clear Wed 02:00 CDMX — nothing he does can reach your lineup. (verdict carried from the Sunday 16:00 run.)",
      "falsifiedIf": "AVIATO win tonight, reach the playoffs, and his role holds into Week 15.",
+     "drop": null
+    },
+    {
+     "playerId": 4429025,
+     "name": "Quentin Johnston",
+     "pos": "WR",
+     "team": "LAC",
+     "touches": [
+      3,
+      4,
+      8
+     ],
+     "share": 0.38095238095238093,
+     "shareBefore": 0.13461538461538464,
+     "flags": [],
+     "verdict": "PASS",
+     "reason": "5-136-1 against the Raiders (NBC/Rotoworld 13 Dec); 38% share on 8 touches. Regular season ends Monday (regularSeasonWeeks 14) and his game is played, so nothing he does can reach your lineup.",
+     "falsifiedIf": "AVIATO win tonight, reach the playoffs, and his share holds into Week 15.",
      "drop": null
     },
     {
@@ -3806,7 +3839,7 @@
      "shareBefore": 0.1875,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Alec Pierce expected to be shut down for the season (Fantasy Footballers) — the share is real but his week is played. Regular season ends Monday (regularSeasonWeeks 14); his Week 14 game is played and waivers clear Wed 02:00 CDMX — nothing he does can reach your lineup.",
+     "reason": "Alec Pierce expected to be shut down for the season (Fantasy Footballers) — the share is real but his week is played. Regular season ends Monday (regularSeasonWeeks 14); his Week 14 game is played and waivers clear Wed 02:00 CDMX — nothing he does can reach your lineup. (verdict carried from the Sunday 16:00 run.)",
      "falsifiedIf": "AVIATO win tonight, reach the playoffs, and his role holds into Week 15.",
      "drop": null
     },
@@ -3824,7 +3857,7 @@
      "shareBefore": 0.171875,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Share up to 36%; no role cause identified this run; 6.1 on 9 touches. Regular season ends Monday (regularSeasonWeeks 14); his Week 14 game is played and waivers clear Wed 02:00 CDMX — nothing he does can reach your lineup.",
+     "reason": "Share up to 36%; no role cause identified this run; 6.1 on 9 touches. Regular season ends Monday (regularSeasonWeeks 14); his Week 14 game is played and waivers clear Wed 02:00 CDMX — nothing he does can reach your lineup. (verdict carried from the Sunday 16:00 run.)",
      "falsifiedIf": "AVIATO win tonight, reach the playoffs, and his role holds into Week 15.",
      "drop": null
     },
@@ -3842,25 +3875,7 @@
      "shareBefore": 0.23281907433380084,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Carolina's share with Waller questionable (CBS tracker); 17.0 today. Regular season ends Monday (regularSeasonWeeks 14); his Week 14 game is played and waivers clear Wed 02:00 CDMX — nothing he does can reach your lineup.",
-     "falsifiedIf": "AVIATO win tonight, reach the playoffs, and his role holds into Week 15.",
-     "drop": null
-    },
-    {
-     "playerId": 2973405,
-     "name": "Kalif Raymond",
-     "pos": "WR",
-     "team": "CHI",
-     "touches": [
-      5,
-      4,
-      8
-     ],
-     "share": 0.3181818181818182,
-     "shareBefore": 0.16145833333333331,
-     "flags": [],
-     "verdict": "PASS",
-     "reason": "Chicago's share up with Loveland out (CBS tracker); 15.5 today. Regular season ends Monday (regularSeasonWeeks 14); his Week 14 game is played and waivers clear Wed 02:00 CDMX — nothing he does can reach your lineup.",
+     "reason": "Carolina's share with Waller questionable (CBS tracker); 17.0 today. Regular season ends Monday (regularSeasonWeeks 14); his Week 14 game is played and waivers clear Wed 02:00 CDMX — nothing he does can reach your lineup. (verdict carried from the Sunday 16:00 run.)",
      "falsifiedIf": "AVIATO win tonight, reach the playoffs, and his role holds into Week 15.",
      "drop": null
     },
@@ -3872,13 +3887,13 @@
      "touches": [
       3,
       3,
-      3
+      9
      ],
-     "share": 0.6,
+     "share": 0.32142857142857145,
      "shareBefore": 0.17708333333333331,
      "flags": [],
      "verdict": "PASS",
-     "reason": "3 touches in each of the last three weeks; no role cause identified this run. Regular season ends Monday (regularSeasonWeeks 14); his Week 14 game is played and waivers clear Wed 02:00 CDMX — nothing he does can reach your lineup.",
+     "reason": "3 touches in each of the last three weeks; no role cause identified this run. Regular season ends Monday (regularSeasonWeeks 14); his Week 14 game is played and waivers clear Wed 02:00 CDMX — nothing he does can reach your lineup. (verdict carried from the Sunday 16:00 run.)",
      "falsifiedIf": "AVIATO win tonight, reach the playoffs, and his role holds into Week 15.",
      "drop": null
     },
@@ -3896,44 +3911,46 @@
      "shareBefore": 0.10023041474654378,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Tennessee's share rose; 10 touches, 14.3 (archive). Regular season ends Monday (regularSeasonWeeks 14); his Week 14 game is played and waivers clear Wed 02:00 CDMX — nothing he does can reach your lineup.",
+     "reason": "Tennessee's share rose; 10 touches, 14.3 (archive). Regular season ends Monday (regularSeasonWeeks 14); his Week 14 game is played and waivers clear Wed 02:00 CDMX — nothing he does can reach your lineup. (verdict carried from the Sunday 16:00 run.)",
      "falsifiedIf": "AVIATO win tonight, reach the playoffs, and his role holds into Week 15.",
      "drop": null
     },
     {
-     "playerId": 4576297,
-     "name": "AJ Barner",
+     "playerId": 4372780,
+     "name": "Tommy Tremble",
      "pos": "TE",
-     "team": "SEA",
-     "touches": [
-      6,
-      5,
-      2
-     ],
-     "share": 0.4,
-     "shareBefore": 0.20833333333333331,
-     "flags": [],
-     "verdict": "PASS",
-     "reason": "Seattle TE share; 2 touches so far today, game in progress. Regular season ends Monday (regularSeasonWeeks 14); his Week 14 game is played and waivers clear Wed 02:00 CDMX — nothing he does can reach your lineup.",
-     "falsifiedIf": "AVIATO win tonight, reach the playoffs, and his role holds into Week 15.",
-     "drop": null
-    },
-    {
-     "playerId": 3123076,
-     "name": "David Njoku",
-     "pos": "TE",
-     "team": "LAC",
+     "team": "CAR",
      "touches": [
       2,
       5,
-      3
+      7
      ],
-     "share": 0.375,
-     "shareBefore": 0.13461538461538464,
+     "share": 0.2692307692307692,
+     "shareBefore": 0.1241234221598878,
+     "flags": [
+      "EFFICIENCY-DRIVEN"
+     ],
+     "verdict": "PASS",
+     "reason": "25.7 on 7 touches, flagged as efficiency-driven; the search returned only older Tremble notes, so no role cause was found. His Week 14 game is played.",
+     "falsifiedIf": "AVIATO win tonight, reach the playoffs, and Carolina keep him as their lead TE.",
+     "drop": null
+    },
+    {
+     "playerId": 3929645,
+     "name": "Juwan Johnson",
+     "pos": "TE",
+     "team": "NO",
+     "touches": [
+      0,
+      2,
+      8
+     ],
+     "share": 0.25,
+     "shareBefore": 0.1111111111111111,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Chargers' share with 3 touches; nothing identifiable. Regular season ends Monday (regularSeasonWeeks 14); his Week 14 game is played and waivers clear Wed 02:00 CDMX — nothing he does can reach your lineup.",
-     "falsifiedIf": "AVIATO win tonight, reach the playoffs, and his role holds into Week 15.",
+     "reason": "8 touches, 13.0 (archive). The quad-injury note found has no year and was not used, so no dated 2026 reporting. His Week 14 game is played.",
+     "falsifiedIf": "AVIATO win tonight, reach the playoffs, and a dated report shows a lead-TE role.",
      "drop": null
     },
     {
@@ -3950,7 +3967,7 @@
      "shareBefore": 0.18333333333333335,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Tampa's TE with Godwin OUT (league file); 21.5 today. Regular season ends Monday (regularSeasonWeeks 14); his Week 14 game is played and waivers clear Wed 02:00 CDMX — nothing he does can reach your lineup.",
+     "reason": "Tampa's TE with Godwin OUT (league file); 21.5 today. Regular season ends Monday (regularSeasonWeeks 14); his Week 14 game is played and waivers clear Wed 02:00 CDMX — nothing he does can reach your lineup. (verdict carried from the Sunday 16:00 run.)",
      "falsifiedIf": "AVIATO win tonight, reach the playoffs, and his role holds into Week 15.",
      "drop": null
     },
@@ -3968,7 +3985,7 @@
      "shareBefore": null,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Miami's starter with Willis not activated (morning research); 18.1 today. Regular season ends Monday (regularSeasonWeeks 14); his Week 14 game is played and waivers clear Wed 02:00 CDMX — nothing he does can reach your lineup.",
+     "reason": "Miami's starter with Willis not activated (morning research); 18.1 today. Regular season ends Monday (regularSeasonWeeks 14); his Week 14 game is played and waivers clear Wed 02:00 CDMX — nothing he does can reach your lineup. (verdict carried from the Sunday 16:00 run.)",
      "falsifiedIf": "AVIATO win tonight, reach the playoffs, and his role holds into Week 15.",
      "drop": null
     },
@@ -3986,7 +4003,7 @@
      "shareBefore": null,
      "flags": [],
      "verdict": "PASS",
-     "reason": "The Jets' starter; 13.4 today. Regular season ends Monday (regularSeasonWeeks 14); his Week 14 game is played and waivers clear Wed 02:00 CDMX — nothing he does can reach your lineup.",
+     "reason": "The Jets' starter; 13.4 today. Regular season ends Monday (regularSeasonWeeks 14); his Week 14 game is played and waivers clear Wed 02:00 CDMX — nothing he does can reach your lineup. (verdict carried from the Sunday 16:00 run.)",
      "falsifiedIf": "AVIATO win tonight, reach the playoffs, and his role holds into Week 15.",
      "drop": null
     },
@@ -4004,7 +4021,7 @@
      "shareBefore": null,
      "flags": [],
      "verdict": "PASS",
-     "reason": "Cleveland's starter; 15.7 today. Regular season ends Monday (regularSeasonWeeks 14); his Week 14 game is played and waivers clear Wed 02:00 CDMX — nothing he does can reach your lineup.",
+     "reason": "Cleveland's starter; 15.7 today. Regular season ends Monday (regularSeasonWeeks 14); his Week 14 game is played and waivers clear Wed 02:00 CDMX — nothing he does can reach your lineup. (verdict carried from the Sunday 16:00 run.)",
      "falsifiedIf": "AVIATO win tonight, reach the playoffs, and his role holds into Week 15.",
      "drop": null
     }
@@ -4014,28 +4031,28 @@
  "notes": {
   "cannotSee": [
    {
-    "label": "Tonight and Monday",
-    "body": "Allen plays at 19:20; Warren, Tuten and Dobbins at Mon 19:15. Jacksonville and Pittsburgh inactives come at Mon 17:45 CDMX — this snapshot sees neither."
-   },
-   {
-    "label": "Giants–Seahawks",
-    "body": "In progress at 22:07Z; Likely's 12.4 is a live number."
+    "label": "Monday night",
+    "body": "Warren, Tuten and Dobbins play at 19:15 CDMX, and inactives come at 17:45. This 07:00 brief sees neither."
    },
    {
     "label": "Playoff rules",
-    "body": "The league file has no seeding or tiebreak rules. At 5-8 AVIATO need a win and help; this brief cannot say which help."
+    "body": "The league file has no bracket size or tiebreak rule. The points-for reading in Tonight is arithmetic on the file, not the league's rule."
    },
    {
-    "label": "In-game news",
-    "body": "Page fetches returned morning copies of the injury trackers; no in-game injury reports for today's finished games were retrievable. Numbers come from the archive only."
+    "label": "Week 15",
+    "body": "If AVIATO get in, the next opponent and the wire after Wednesday's 02:00 CDMX waiver run don't exist in this snapshot."
+   },
+   {
+    "label": "Recaps",
+    "body": "No recap was retrievable for Panthers–Saints, Bucs–Ravens, Texans–Commanders or Bears–Dolphins; the searches returned 2022–2025 pages, which were discarded. The numbers come from the archive."
    },
    {
     "label": "Stale sources",
-    "body": "Search returned a 27 Dec 2025 CBS Tuten 'downgraded to out' item, a 2025 SI Steelers QB story and 2025 Jets–Broncos and Saints–Panthers box scores. All discarded."
+    "body": "A 2025 ESPN highs-and-lows page, a 2025 NFL.com takeaways page and a 2025 Parkinson note all came back as Week 14 results and were discarded."
    },
    {
     "label": "Rival claims",
-    "body": "Invisible to this snapshot. Waivers clear Wed 02:00 CDMX, after the regular season."
+    "body": "This snapshot can't see them."
    },
    {
     "label": "Trades",
@@ -4043,6 +4060,6 @@
    }
   ],
   "lastWeek": "Week 13 left 5.0 points on the bench. The lineup scored 129.0 against 134.0 available — from the archive, not articles.",
-  "sources": "Built from 30 searches across both leagues (+14 page reads) · ESPN league file 22:07Z · NBC Sports/Rotoworld (Garafolo via Dvorchak, 18:02Z 13 Dec) · Athlon (11:53Z 13 Dec) · Packers.com final report (11 Dec) · Steelers.com Saturday report (12 Dec) · CBS inactives tracker (13 Dec, morning) · Sharp Football (10 Dec) · Fantasy Footballers (Montgomery IR, Jordan, Lamb, Pierce) · ClutchPoints (Jefferson) · week-14 live archive 22:07Z"
+  "sources": "Built from 36 searches across both leagues (+19 page reads) · ESPN league file 12:52Z · week-14 live archive 12:07Z · Steelers.com Saturday report (12 Dec) · CBS/RotoWire (Garafolo, 12:57 ET 13 Dec) · Nacionale (Tuten/Dowdle backups, 18:53 ET 13 Dec) · SteelerNation (12 Dec) · Field Level Media injury roundup (13 Dec) · StatChasers Bills–Packers recap · Yahoo Giants–Seahawks (14 Dec) · RotoWire Kraft (13 Dec) · NBC/Rotoworld Wilson, Mendoza (13 Dec)"
  }
 }
