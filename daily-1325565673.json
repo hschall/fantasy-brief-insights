@@ -2,31 +2,31 @@
  "week": 15,
  "leagueName": "IPADE Football Leagu",
  "teamName": "Bloodsports",
- "generatedAt": "2026-12-18T22:22:14Z",
- "snapshotNote": "Snapshot 22:07 UTC (16:07 CDMX) · this brief does not refresh on its own",
- "sources": "Built from 32 searches · Steelers Depot, Russell Street Report, Packers.com, Commanders.com, Chiefs.com, Horseshoe Heroes, SI All Cowboys, Black & Teal, ChicagoBears.com, NewYorkJets.com, PhillyVoice, NBC Sports/Rotoworld, CBS/RotoWire, FantasyPros, StatChasers",
+ "generatedAt": "2026-12-19T13:08:20Z",
+ "snapshotNote": "Snapshot 12:52 UTC (06:52 CDMX, Sat 19 Dec) · this brief does not refresh on its own",
+ "sources": "Built from 28 searches and 22 page reads · CBS Sports, Steelers.com, On SI, ClutchPoints, Giants.com, Commanders.com, Chiefs.com, MiamiDolphins.com, NewYorkJets.com, Raiders.com, Athlon, Field Level Media, Sportsbook Review",
  "tonight": {
-  "headline": "Favoured at 57%, and Boswell is still your kicker after a third limited day",
+  "headline": "Favoured at 57%, and Pittsburgh just signed a kicker",
   "status": "LOSING",
   "winProbability": 57,
   "myScore": 0,
   "theirScore": 8.6,
   "opponent": "Metcalf Gala",
   "body": [
-   "Bad news first: Chris Boswell is questionable after a third limited practice with a back injury, Pittsburgh still hadn't signed a kicker by Friday afternoon, and there's no kicker on your bench. Odunze and Wilson are still starting over Pickens and Tuten.",
-   "Josh Jacobs and Bhayshul Tuten both came off the final reports this afternoon, so the running backs are settled. ESPN has it 131.7 to 117.2. Three free moves are open: Drew Stevens for Boswell, Pickens for Odunze before Saturday 19:20, and Tuten into the FLEX."
+   "Bad news first: Chris Boswell is still your kicker, still questionable after three limited practices with a back injury, and on Friday evening Pittsburgh signed Michael Badgley to the practice squad as cover. There's no kicker on your bench. Odunze and Wilson are still starting over Pickens and Tuten.",
+   "ESPN has it 131.7 to 117.2. The three free moves from yesterday are all still open at 12:52Z: Drew Stevens for Boswell, Pickens for Odunze before Chicago kick off at 19:20 tonight, and Tuten into the FLEX before Sunday 12:00."
   ],
   "case": [
    {
     "label": "The script that beats you",
-    "body": "Boswell is inactive at 10:30 with nobody moved in and the free kickers gone, and Odunze, still in the lineup, has a quiet night in Buffalo."
+    "body": "Boswell is inactive at 10:30 with nobody moved in and Stevens gone, and Odunze, still in the lineup, has a quiet night in Buffalo."
    },
    {
     "label": "What would change it",
-    "body": "A kicker signing in Pittsburgh on Saturday would say Boswell is out. No signing says nothing."
+    "body": "Badgley elevated to the active roster on Saturday afternoon would say Boswell is out. No elevation says little: Pittsburgh can elevate him any time before the game."
    }
   ],
-  "caseSources": "Steelers Depot · Packers.com · NBC Sports · ESPN"
+  "caseSources": "On SI · ClutchPoints · Steelers.com · ESPN"
  },
  "doFirst": [
   {
@@ -37,26 +37,26 @@
    "deadlineLabel": "Free agent now · no priority spent · both kick off Sun 12:00",
    "deadline": "2026-12-20T18:00:00Z",
    "title": "Add Drew Stevens, drop Chris Boswell",
-   "subtitle": "Boswell was limited all week with a back injury and is questionable. Stevens is a free agent.",
+   "subtitle": "Boswell was limited all week with a back injury, and Pittsburgh signed a kicker to the practice squad on Friday evening. Stevens is a free agent.",
    "case": [
     {
      "label": "The injury",
-     "body": "Limited Wednesday, Thursday and Friday (back), QUESTIONABLE, and he declined to speak to reporters Friday. Pittsburgh worked out three kickers on Thursday and hadn't signed one at 20:08Z (Steelers Depot, 18 Dec)."
+     "body": "Limited Wednesday, Thursday and Friday (back), QUESTIONABLE (Steelers.com final, 18 Dec). After three Thursday workouts, Pittsburgh signed Michael Badgley to the practice squad on Friday evening (On SI 20:19Z; ClutchPoints 22:06Z, via Schefter), so they can elevate him if Boswell can't go."
     },
     {
      "label": "Not priced",
-     "body": "ESPN still projects Boswell at 9.9 under the questionable tag. There's no kicker on your bench, so if he's out at 10:30 the seat is empty unless a free agent is still there."
+     "body": "The Badgley signing came after yesterday's brief and after ESPN's 9.9, which hasn't moved. There's no kicker on your bench, so if Boswell is out at 10:30 the seat is empty unless a free agent is still there."
     },
     {
      "label": "The replacement",
-     "body": "Stevens is 10.8 and Washington host an Atlanta offence led by Andy Dalton (NewsBreak, Week 15). It's a free-agent add, so it costs no priority."
+     "body": "Stevens is 10.8 and Washington host an Atlanta team whose only ruled-out player is S Billy Bowman (CBS, 18 Dec). It's a free-agent add, so it costs no priority. Justin Tucker and Trey Smack (9.5 each) are the fallbacks if he goes."
     },
     {
      "label": "Falsified if",
      "body": "Boswell outscores Stevens in Week 15 (archive)."
     }
    ],
-   "sources": "Steelers Depot · Russell Street Report · NewsBreak",
+   "sources": "Steelers.com · On SI · ClutchPoints · CBS Sports",
    "ghost": false,
    "action": {
     "type": "ADD",
@@ -73,7 +73,7 @@
    "deadlineLabel": "Odunze locks Sat 19:20 CDMX",
    "deadline": "2026-12-20T01:20:00Z",
    "title": "Start George Pickens, bench Rome Odunze",
-   "subtitle": "A 1.2 coin flip, so the projection decides. It has to happen before Chicago kick off on Saturday night.",
+   "subtitle": "A 1.2 coin flip, so the projection decides. It has to happen before Chicago kick off at 19:20 tonight.",
    "case": [
     {
      "label": "The gap",
@@ -81,14 +81,14 @@
     },
     {
      "label": "The check",
-     "body": "Pickens isn't on Dallas' final report; only Ferguson and Turpin are questionable (SI All Cowboys, 18 Dec). Dak Prescott starts. Odunze isn't on Chicago's final report either (ChicagoBears.com)."
+     "body": "Pickens isn't on Dallas' final report; only Ferguson and Turpin are questionable (Athlon, NBC, 18 Dec). Dak Prescott starts. Odunze isn't on Chicago's final list either (CBS, 18 Dec)."
     },
     {
      "label": "What would change it",
      "body": "Nothing left on the reports. Inactives for Dallas come after Odunze locks, so the call is made on projection now."
     }
    ],
-   "sources": "SI All Cowboys · ChicagoBears.com · ESPN",
+   "sources": "Athlon · NBC Sports · CBS Sports · ESPN",
    "ghost": false,
    "action": {
     "type": "SWAP",
@@ -113,7 +113,7 @@
     },
     {
      "label": "The news",
-     "body": "Limited all week (ankle/foot) but left off Jacksonville's final report and expected to play (NBC/Rotoworld 18 Dec 20:59Z)."
+     "body": "Limited all week (ankle/foot) but left off Jacksonville's final report and expected to play (NBC/Rotoworld 18 Dec 20:59Z). CBS's final list (18 Dec) has only Lawrence and McLeod out for Jacksonville."
     },
     {
      "label": "Falsified if",
@@ -133,24 +133,24 @@
  "whatWentWrong": [
   {
    "id": "w1",
-   "title": "Boswell is still yours after a third limited practice",
-   "lead": "Yesterday's Stevens add hasn't been made, and Boswell is now officially questionable.",
+   "title": "Boswell is still yours, and Pittsburgh now has cover",
+   "lead": "Yesterday's Stevens add hasn't been made, and the Steelers signed Badgley on Friday evening.",
    "case": [
     {
      "label": "The record",
-     "body": "Three kickers worked out Thursday, no signing by Friday afternoon (Steelers Depot). Stevens is still a free agent at 22:07Z, and Bloodsports haven't made a move this week."
+     "body": "Three kickers worked out Thursday; Badgley signed to the practice squad Friday (On SI, ClutchPoints). Stevens is still a free agent at 12:52Z, and Bloodsports haven't made a move this week."
     },
     {
      "label": "What would change it",
      "body": "Another IPADE team adding Stevens first. Then Justin Tucker (9.5, free agent, Monday night) or Trey Smack (9.5) is the same move."
     }
    ],
-   "sources": "Steelers Depot · league file"
+   "sources": "On SI · ClutchPoints · league file"
   },
   {
    "id": "w2",
    "title": "Odunze and Wilson still start",
-   "lead": "The lineup as set is 2.6 below the projection lineup, and Odunze locks first.",
+   "lead": "The lineup as set is 2.6 below the projection lineup, and Odunze locks tonight.",
    "case": [
     {
      "label": "The gap",
@@ -166,7 +166,7 @@
  ],
  "roster": {
   "state": "THURSDAY",
-  "footnote": "No Bloodsports player has kicked off. Grades are carried from a dated preview (StatChasers, 16 Dec) where it named a defence's rank against the position; the rest are flagged not researched.",
+  "footnote": "No Bloodsports player has kicked off (Seattle play at 16:00 CDMX today, Odunze at 19:20). Grades are carried from a dated preview (StatChasers, 16 Dec) where it named a defence's rank against the position; the rest are flagged not researched.",
   "starting": [
    {
     "playerId": 4426348,
@@ -182,7 +182,7 @@
      "flags": [],
      "availability": "ACTIVE: full Wednesday to Friday (left elbow), no game status (Commanders.com, 18 Dec)",
      "role": "17 pass attempts and 9 carries in Week 14 (archive)",
-     "checked": "Commanders.com game statuses (18 Dec). Atlanta stay with Andy Dalton (NewsBreak, Week 15)",
+     "checked": "Commanders.com game statuses (18 Dec). Atlanta stay with Andy Dalton (NewsBreak, Week 15). Re-checked Sat 19 Dec 07:00: Commanders.com Wed-Thu (16 Dec) and CBS league-wide final report (18 Dec 20:58 ET): Daniels not designated",
      "verdict": "START",
      "summary": "No change. Mahomes (17.4, free agent) is a coin flip with him and isn't worth a move."
     }
@@ -206,7 +206,7 @@
      "role": "31 carries, 100% of the backfield in Week 14 (archive)",
      "competition": "Seth McGowan back from a hamstring, mostly as a returner (Horseshoe Heroes, 18 Dec)",
      "passer": "Anthony Richardson, healthy, two starts since Daniel Jones' release (Horseshoe Heroes)",
-     "checked": "Colts final report via Horseshoe Heroes (18 Dec)",
+     "checked": "Colts final report via Horseshoe Heroes (18 Dec). Re-checked Sat 19 Dec 07:00: CBS league-wide final report (18 Dec 20:58 ET): Colts out Key, Mallory, Ogletree; Taylor and Richardson not listed",
      "verdict": "START",
      "summary": "RB5. McGowan's return is the only change, and he isn't a threat to the carries."
     }
@@ -229,7 +229,7 @@
      "role": "19 carries, 95% of Green Bay's backfield in Week 14 (archive)",
      "competition": "No other Packers back on the report",
      "passer": "Jordan Love, not on the report",
-     "checked": "Packers.com Friday statuses (18 Dec); league snapshots 12:37Z-22:07Z",
+     "checked": "Packers.com Friday statuses (18 Dec); league snapshots 12:37Z-22:07Z. Re-checked Sat 19 Dec 07:00: CBS league-wide final report (18 Dec 20:58 ET): Packers designations are all defenders plus Banks and Skyy Moore",
      "verdict": "START",
      "summary": "This morning's worry is gone: practised Friday, no designation. Start him."
     }
@@ -253,7 +253,7 @@
      "role": "6 targets, 19% of Green Bay's in Week 14, after 36% in Week 13 (archive)",
      "competition": "Tucker Kraft on IR, so ~4 targets a week are vacated; that's been true for weeks and is priced. Christian Watson 34% in Week 14",
      "passer": "Jordan Love, not on the report",
-     "checked": "Packers.com Friday statuses (18 Dec)",
+     "checked": "Packers.com Friday statuses (18 Dec). Re-checked Sat 19 Dec 07:00: CBS league-wide final report (18 Dec 20:58 ET)",
      "verdict": "START",
      "summary": "WR5. One low-share week is a slump, not a role change."
     }
@@ -274,11 +274,11 @@
       "ROLE_UP",
       "QB_CHANGE"
      ],
-     "availability": "ACTIVE: not on Chicago's final report (ChicagoBears.com, 17 Dec)",
+     "availability": "ACTIVE: not on Chicago's final list (CBS, 18 Dec: Trapilo, Phillips III, Loveland, Lewis out)",
      "role": "6 targets, 27% of Chicago's in Week 14 (archive)",
      "competition": "Colston Loveland OUT (knee) (ChicagoBears.com); Luther Burden 23%, Kalif Raymond 32% in Week 14 (archive)",
      "passer": "Caleb Williams, not on the report",
-     "checked": "ChicagoBears.com final report (17 Dec)",
+     "checked": "ChicagoBears.com final report (17 Dec). Re-checked Sat 19 Dec 07:00: CBS league-wide final report (18 Dec 20:58 ET); Buffalo 30°F, 8 mph forecast (Sportsbook Review, 17 Dec)",
      "verdict": "BENCH",
      "summary": "Pickens is 1.2 better, a coin flip taken on projection, and it has to happen before Saturday 19:20."
     }
@@ -302,7 +302,7 @@
      "role": "12 targets, 41% of New York's in Week 14 (archive)",
      "competition": "Darnell Mooney ruled OUT (knee) Friday (NBC/Rotoworld 18 Dec 21:28Z); Nabers, Likely and Malachi Fields absorb his targets",
      "passer": "J.J. McCarthy, not on the report",
-     "checked": "Giants.com report (17 Dec); NBC/Rotoworld Mooney note (18 Dec 21:28Z)",
+     "checked": "Giants.com report (17 Dec); NBC/Rotoworld Mooney note (18 Dec 21:28Z). Re-checked Sat 19 Dec 07:00: Giants.com statuses (18 Dec): full all week (calf), no game status; Mooney OUT",
      "verdict": "START",
      "summary": "TE3. Mooney's absence is upside the 12.6 hasn't priced."
     }
@@ -319,11 +319,11 @@
     "notResearched": true,
     "report": {
      "flags": [],
-     "availability": "ACTIVE: the Jets have a clean bill of health bar four players in 21-day windows (NewYorkJets.com notebook, 18 Dec). A 'Jets shut down Garrett Wilson' NFL.com item is from 19 Dec 2025 and wasn't used",
+     "availability": "ACTIVE: not on the Jets' final list (CBS, 18 Dec: Tyler Brown and Anez Cooper out). A 'Jets shut down Garrett Wilson' NFL.com item is from 19 Dec 2025 and wasn't used",
      "role": "8 targets, 22% of New York's in Week 14 (archive)",
      "competition": "Adonai Mitchell full Friday, off the final report (NBC/Rotoworld 18 Dec 20:33Z); Omar Cooper Jr. 14%",
      "passer": "Geno Smith, not on the report",
-     "checked": "NewYorkJets.com notebook (18 Dec); NBC/Rotoworld Mitchell note (18 Dec)",
+     "checked": "NewYorkJets.com notebook (18 Dec); NBC/Rotoworld Mitchell note (18 Dec). Re-checked Sat 19 Dec 07:00: NewYorkJets.com game preview (18 Dec) quotes him with no injury; CBS league-wide final report (18 Dec 20:58 ET)",
      "verdict": "BENCH",
      "summary": "Tuten is 1.4 better in the FLEX, a coin flip taken on projection. Wilson plays later (15:05), so he's the natural fallback."
     }
@@ -339,8 +339,8 @@
     "tier": "ELITE",
     "notResearched": true,
     "report": {
-     "availability": "Philadelphia start Joe Milton, with Jalen Hurts on IR (PhillyVoice, 17 Dec); Seattle DL DeMarcus Lawrence DNP Tue-Wed (shoulder)",
-     "checked": "PhillyVoice Week 15 report (17 Dec); FantasyPros: 1st of the week's D/STs, 14 points allowed (15 Dec)",
+     "availability": "Philadelphia start Joe Milton with Hurts on IR, and ruled out TE Dallas Goedert (CBS, 18 Dec). Seattle ruled out DeMarcus Lawrence, Ty Okada and Nehemiah Pritchett (CBS)",
+     "checked": "CBS final list (18 Dec); PhillyVoice Week 15 report (17 Dec); FantasyPros: 1st of the week's D/STs, 14 points allowed (15 Dec). Seattle elevated DBs Dansby and Hook from the practice squad (Yahoo; the Field Gulls page couldn't be read)",
      "verdict": "START",
      "summary": "DST1 against a backup quarterback. No change."
     }
@@ -356,12 +356,12 @@
     "tier": "DEPTH",
     "notResearched": true,
     "report": {
-     "availability": "QUESTIONABLE (back): limited Wednesday, Thursday and Friday; declined to speak to reporters Friday. Pittsburgh worked out three kickers Thursday and hadn't signed one at 20:08Z (Steelers Depot, 18 Dec)",
-     "checked": "Steelers Depot Friday report (18 Dec 20:08Z); Russell Street Report game statuses (18 Dec)",
+     "availability": "QUESTIONABLE (back): limited Wednesday, Thursday and Friday (Steelers.com final, 18 Dec). Pittsburgh signed Michael Badgley to the practice squad Friday evening (On SI 20:19Z; ClutchPoints 22:06Z)",
+     "checked": "Steelers.com final report (18 Dec 15:05); On SI and ClutchPoints Badgley signing (18 Dec); CBS final list (18 Dec)",
      "verdict": "CONDITIONAL",
      "trigger": "Still rostered and active at Sun 10:30 CDMX",
      "fallback": "Drew Stevens",
-     "summary": "Replace him with Stevens now. If you don't, check 10:30 Sunday: there's no kicker on the bench."
+     "summary": "Replace him with Stevens now: the Badgley signing is news ESPN's 9.9 hasn't priced. If you don't, check 10:30 Sunday: there's no kicker on the bench."
     }
    }
   ],
@@ -386,7 +386,7 @@
      "role": "20 carries, 69% of the backfield in his Week 14 return (archive)",
      "competition": "J.K. Dobbins expected to take a fair share of snaps (Rotoworld, 18 Dec). Parker Washington full, no designation",
      "passer": "Quinn Ewers. Trevor Lawrence ruled out with a concussion (Black & Teal, 18 Dec); ESPN marked him OUT at 15:52Z and cut Tuten 15.2 -> 14.7 at 19:07Z, so it's priced",
-     "checked": "Jaguars final report (Black & Teal, 18 Dec 21:41Z); NBC/Rotoworld Tuten note (20:59Z); league snapshots 12:37Z-22:07Z",
+     "checked": "Jaguars final report (Black & Teal, 18 Dec 21:41Z); NBC/Rotoworld Tuten note (20:59Z); league snapshots 12:37Z-22:07Z. Re-checked Sat 19 Dec 07:00: Field Level Media (17 Dec, updated 18 Dec): Ewers starts; CBS league-wide final report (18 Dec 20:58 ET)",
      "verdict": "START",
      "summary": "Cleared. The projection lineup starts him in the FLEX over Wilson (1.4, a coin flip taken on projection)."
     }
@@ -404,11 +404,11 @@
     "gradeEvidence": "Rams allow 5th-fewest to WR (StatChasers 16 Dec, carried)",
     "report": {
      "flags": [],
-     "availability": "ACTIVE: not on Dallas' final report (only Ferguson and Turpin questionable) (SI All Cowboys, 18 Dec)",
+     "availability": "ACTIVE: not on Dallas' final report (only Ferguson and Turpin questionable) (Athlon; NBC, 18 Dec)",
      "role": "5 targets, 20% of Dallas' in Week 13; bye in Week 14 (archive)",
      "competition": "Jake Ferguson QUESTIONABLE (knee/ankle); CeeDee Lamb off the report (CBS)",
      "passer": "Dak Prescott, not on the report",
-     "checked": "SI All Cowboys final report (18 Dec)",
+     "checked": "Athlon and NBC Cowboys final report (18 Dec); Rams out Speights and Wallace, Garrett questionable (Rams.com headline, 18 Dec)",
      "verdict": "START",
      "summary": "The projection lineup starts him over Odunze (1.2, coin flip). Make the swap before Saturday 19:20."
     }
@@ -429,11 +429,11 @@
       "ROLE_UP",
       "QB_CHANGE"
      ],
-     "availability": "QUESTIONABLE (ankle): DNP Wednesday, limited Thursday and Friday (Packers.com, 18 Dec). He expects to play; Hafley: 'He'll be limited today, so we'll see' (NBC/Rotoworld 18 Dec 21:17Z)",
+     "availability": "QUESTIONABLE (ankle): DNP Wednesday, limited Thursday and Friday (Miami's report; CBS, 18 Dec). No Saturday update found",
      "role": "Missed Week 14; 64% of Miami's backfield in Week 13 and 69-89% in Weeks 10-12 (archive)",
      "competition": "Kaytron Allen (15 carries) and Jaylen Wright (9) split it in Week 14 without him (Rotoworld)",
      "passer": "Malik Willis QUESTIONABLE (groin), limited Friday (Packers.com, 18 Dec); Kyle McCord has been starting",
-     "checked": "Packers.com Friday statuses (18 Dec); NBC/Rotoworld Gordon note (18 Dec 21:17Z)",
+     "checked": "Packers.com Friday statuses (18 Dec); NBC/Rotoworld Gordon note (18 Dec 21:17Z). Re-checked Sat 19 Dec 07:00: MiamiDolphins.com report (18 Dec) and CBS league-wide final report (18 Dec 20:58 ET)",
      "verdict": "BENCH",
      "summary": "Third back behind Taylor, Jacobs and Tuten, who are all cleared. No seat this week."
     }
@@ -452,7 +452,7 @@
      "flags": [],
      "availability": "ACTIVE: not on the Raiders' report (Raiders.com, 17 Dec)",
      "role": "33 pass attempts in Week 14 (archive)",
-     "checked": "Raiders.com Week 15 report (17 Dec)",
+     "checked": "Raiders.com Week 15 report (17 Dec). Re-checked Sat 19 Dec 07:00: CBS league-wide final report (18 Dec 20:58 ET): Raiders designations are Bech, Luter, Pegues, Zuhn; Mendoza not listed",
      "verdict": "BENCH",
      "summary": "Daniels' backup, and the natural drop for any free-agent add."
     }
@@ -473,7 +473,7 @@
      "role": "4 targets, 14% of Kansas City's in Week 14 (archive)",
      "competition": "Travis Kelce 36% in Week 14 (archive); Josh Downs full both days",
      "passer": "Patrick Mahomes, full Thursday and Friday (Chiefs.com); New England's Drake Maye DNP both days",
-     "checked": "Chiefs.com Week 15 report (18 Dec)",
+     "checked": "Chiefs.com Week 15 report (18 Dec). Re-checked Sat 19 Dec 07:00: Chiefs.com Thu-Fri report (18 Dec 15:16): Rice and Mahomes full both days; Maye DNP both days",
      "verdict": "BENCH",
      "summary": "WR36, Monday night. No seat."
     }
@@ -488,7 +488,7 @@
    "contingencies": [
     {
      "player": "Chris Boswell",
-     "if": "Still rostered and inactive at Sun 10:30 CDMX",
+     "if": "Still rostered and inactive at Sun 10:30 CDMX (or Badgley elevated on Saturday)",
      "then": "Nobody eligible on the bench: add Drew Stevens (free agent, kicks off 12:00) for him. Better: make that swap now"
     }
    ]
@@ -581,9 +581,9 @@
     ],
     "ppg": 9.0,
     "trend": 6.0,
-    "roleReason": "His Week 14 spike came with the room thinned; Tank Dell is back and questionable for Sunday (Black & Teal, 18 Dec)",
+    "roleReason": "His Week 14 spike came with the room thinned. Black & Teal (18 Dec) had Tank Dell questionable, but CBS's later final list gives Dell no designation, so Dell looks set to play",
     "action": "WATCH — 8.1 projected",
-    "sources": "Black & Teal · ESPN archive"
+    "sources": "CBS Sports · Black & Teal · ESPN archive"
    },
    {
     "playerId": 5220680,
@@ -596,9 +596,9 @@
     ],
     "ppg": 7.3,
     "trend": 9.0,
-    "roleReason": "The spike came with Chris Godwin out. Godwin practised in full Friday and has no game status (Buccaneers.com, 18 Dec), so the role shrinks",
+    "roleReason": "The spike came with Chris Godwin out. Godwin practised in full Friday and isn't on Tampa's final list (Buccaneers.com; CBS, 18 Dec), so the role shrinks",
     "action": "WATCH — the role shrinks with Godwin back",
-    "sources": "Buccaneers.com · ESPN archive"
+    "sources": "Buccaneers.com · CBS Sports · ESPN archive"
    },
    {
     "playerId": 4428718,
@@ -642,11 +642,11 @@
  "cannotSee": [
   {
    "label": "Sunday inactives",
-   "body": "Boswell (questionable) is decided at 10:30 CDMX on Sunday, and a kicker signing would come Saturday. This brief sees neither."
+   "body": "Boswell (questionable) is decided at 10:30 CDMX on Sunday, and a Badgley elevation would come Saturday afternoon. This brief sees neither."
   },
   {
-   "label": "Kicker market",
-   "body": "Pittsburgh hadn't signed a kicker by Friday 20:08Z. A signing would say Boswell is out; no signing says nothing."
+   "label": "Stale and unretrievable",
+   "body": "Search returned a 2019 Rams-Cowboys report, SI Jaguars and Texans 'final report' pages from November 2025, and a 'Jets shut down Garrett Wilson' item from 19 Dec 2025. None was used. An AOL 'Wilson to miss final three games' page couldn't be retrieved; the Jets' 18 Dec 2026 preview quotes Wilson with no injury."
   },
   {
    "label": "Rival adds",
@@ -666,7 +666,7 @@
   },
   {
    "label": "The Insights edition",
-   "body": "edition.py still crashes on this week's schedule (KeyError 'away': playoff byes have no opponent). With that patched locally, validate_edition.py still fails 'chart.slots is smaller than the current week' (14 regular-season slots, Week 15). The text was written but not published, so the app falls back to this brief."
+   "body": "edition.py still crashes on this week's schedule (KeyError 'away': playoff byes have no opponent). The text was rewritten for Week 15 but held back, so the app falls back to this brief."
   }
  ]
 }
