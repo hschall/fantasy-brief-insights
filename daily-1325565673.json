@@ -2,99 +2,151 @@
  "week": 15,
  "leagueName": "IPADE Football Leagu",
  "teamName": "Bloodsports",
- "generatedAt": "2026-12-20T22:40:00Z",
- "snapshotNote": "Snapshot 22:09 UTC (16:09 CDMX, Sun 20 Dec) · games under way · this brief does not refresh on its own",
- "sources": "Built from 28 searches and 22 page reads across both leagues · Steelers Depot · Yahoo · Chiefs.com · NewYorkJets.com · Giants.com · PFT · Raiders.com · Fantasy Footballers · ABC News · ESPN archive",
+ "generatedAt": "2026-12-21T13:08:00Z",
+ "snapshotNote": "Snapshot 12:54 UTC (06:54 CDMX, Mon 21 Dec) · your matchup is final; Rice plays tonight on your bench · this brief does not refresh on its own",
+ "sources": "Built from 52 searches and 42 page reads across both leagues · ESPN · Yahoo · NBC Sports · Draft Sharks · Fantasy Life · FantasyPros · Packers.com · Raiders.com · Chiefs.com · Steelers.com · fbschedules · ESPN archive",
  "tonight": {
-  "headline": "Up 4.14, and St. Brown is the threat",
-  "status": "WINNING",
-  "winProbability": 14,
-  "myScore": 83.98,
-  "theirScore": 79.84,
+  "headline": "Lost by 2.16, with a zero at kicker",
+  "status": "LOSING",
+  "winProbability": 0,
+  "myScore": 93.18,
+  "theirScore": 95.34,
   "opponent": "Metcalf Gala",
   "body": [
-   "Bad news first: Chris Boswell was inactive and scored 0 in your kicker seat, and Tuten's 13.9 sat on the bench while Wilson has 8.5 in the FLEX. You lead 83.98 to 79.84 anyway, but ESPN gives you 14%.",
-   "Metcalf Gala still have Amon-Ra St. Brown tonight, plus Javonte Williams and the Broncos D/ST in progress. Your only player still playing is Wilson. Every seat is locked, so there's nothing to do."
+   "You lost to Metcalf Gala, 95.34 to 93.18, with Chris Boswell inactive in your kicker seat. Any kicker with three points would have won it.",
+   "Both lineups are finished. Rice plays tonight, but on your bench. A stat correction of more than 2.16 is the only thing left that could flip it."
   ],
   "case": [
    {
-    "label": "The script that loses it",
-    "body": "St. Brown has a normal night at Minnesota (17.6 projected) and Javonte Williams finds his 15.6, while Wilson stays near 8.5."
+    "label": "The kicker",
+    "body": "Tuesday's card was Jason Sanders, who scored 9: a win by almost 7. From Thursday it was Drew Stevens, who scored 2: still a loss, by 0.16 (archive)."
+   },
+   {
+    "label": "The bench",
+    "body": "Mendoza's 25.5, Pickens' 14.0 and Tuten's 13.9 sat there. The best possible lineup scored 22.6 more. But that's hindsight. Before kickoff the projection had only Tuten and Pickens ahead of Wilson and Odunze, both by less than two points, and Wilson and Odunze outscored them."
    },
    {
     "label": "What would change it",
-    "body": "Nothing you control. Wilson finishing strong in Arizona is the only upside you have left."
+    "body": "An ESPN stat correction worth more than 2.16 points, usually posted midweek."
    }
   ],
-  "caseSources": "ESPN league file · Steelers Depot"
+  "caseSources": "ESPN league file · ESPN archive"
  },
  "doFirst": [
   {
    "id": "w16-replace-boswell",
    "tier": "SOLID",
    "urgency": "When the week rolls",
-   "kind": "Waiver claim",
-   "deadlineLabel": "Fallback only · when the week rolls, if Boswell isn't cleared",
+   "kind": "Free agent",
+   "deadlineLabel": "Fallback only · after Wed 02:00, if Boswell isn't practising",
    "deadline": "WHEN_UNLOCKED",
    "title": "Replace Chris Boswell if his back keeps him out",
-   "subtitle": "He was inactive today, there's no kicker on your bench, and a free agent costs no priority once waivers clear Wed 02:00 CDMX.",
+   "subtitle": "His zero cost you this week. After waivers clear Wed 02:00 CDMX, a free-agent kicker costs no priority.",
    "case": [
     {
      "label": "The injury",
-     "body": "Back, limited all week, then ruled inactive today — the first game he has missed this season. Pittsburgh elevated Badgley to kick (Steelers Depot 20 Dec 16:35Z). No timeline beyond this week was reported."
+     "body": "He hadn't progressed enough to be cleared (FantasyPros 20 Dec). Badgley made both his kicks in his place (Steelers.com). I found no published timeline."
     },
     {
      "label": "The slot",
-     "body": "Boswell is your only kicker. If he sits again, the K seat scores zero a second week."
+     "body": "Boswell is your only kicker, and Pittsburgh don't play until Sunday 12:00. Several replacements will already have kicked off by then."
     },
     {
      "label": "The cost",
-     "body": "Don't claim: IPADE priority never resets, and a kicker is a streamer. Waivers clear Wed 02:00 CDMX; after that every kicker is a free agent and costs nothing. Pick the best-projected free agent then."
+     "body": "Don't claim: IPADE priority never resets, and a kicker is a streamer. Once waivers clear Wed 02:00 CDMX, take the best-projected free agent."
     },
     {
      "label": "When to act",
-     "body": "Only if there's a Week 16 for you and Pittsburgh's midweek report still shows Boswell limited or out."
+     "body": "Wednesday, if you have a Week 16 and Pittsburgh's first practice report doesn't show Boswell practising in full."
     },
     {
      "label": "Falsified if",
      "body": "Boswell kicks in Week 16 and outscores the kicker who replaced him (archive)."
     }
    ],
-   "sources": "Steelers Depot · Yahoo · ESPN league file",
+   "sources": "FantasyPros · Steelers.com · fbschedules",
    "ghost": true,
    "action": {
     "type": "DROP",
     "dropPlayerId": 17372,
     "label": "Drop Boswell · add the best free-agent kicker"
    }
+  },
+  {
+   "id": "w16-add-braelon-allen",
+   "tier": "SOLID",
+   "urgency": "When the week rolls",
+   "kind": "Free agent",
+   "deadlineLabel": "Fallback only · if he clears waivers Wed 02:00",
+   "deadline": "WHEN_UNLOCKED",
+   "title": "Add Braelon Allen if he clears waivers",
+   "subtitle": "Drop Ollie Gordon, who has missed two straight games. Free only after Wed 02:00 CDMX; don't put in a claim.",
+   "case": [
+    {
+     "label": "The player",
+     "body": "A season-high 27 touches yesterday to Breece Hall's 15, and Draft Sharks expect him to keep the lead role (21 Dec). He faces New England at home."
+    },
+    {
+     "label": "The need",
+     "body": "Golden aggravated his ankle and Jacobs limped off with one. Both play Friday 12:00 CDMX on a short week, so your FLEX depth could matter."
+    },
+    {
+     "label": "The drop",
+     "body": "Gordon is 83% rostered, and I'd still drop him. He was inactive twice in a row, no return date is published, and Miami's run game has been weak for eight straight weeks (ESPN)."
+    },
+    {
+     "label": "The other side",
+     "body": "Hall is healthy and this was a 35-14 win against Arizona. A close game may split the work again."
+    },
+    {
+     "label": "When to act",
+     "body": "Wednesday after 02:00 CDMX, if you have a Week 16 and he's a free agent. Seven teams are ahead of you if anyone claims him."
+    },
+    {
+     "label": "Falsified if",
+     "body": "Gordon outscores Allen in Week 16 (archive)."
+    }
+   ],
+   "sources": "Draft Sharks · ESPN · Yahoo · Packers.com",
+   "ghost": true,
+   "action": {
+    "type": "ADD",
+    "playerId": 4685247,
+    "dropPlayerId": 4711533,
+    "label": "Add Allen · drop Gordon"
+   }
   }
  ],
  "whatWentWrong": [
   {
    "id": "w1",
-   "title": "Boswell sat with no kicker beside him",
-   "lead": "The Stevens add had been the card since Thursday. Boswell scored 0, Stevens 2.",
+   "title": "An empty kicker seat decided the week",
+   "lead": "Boswell scored 0 and you lost by 2.16.",
    "case": [
     {
      "label": "The record",
-     "body": "Boswell was inactive (Steelers Depot 16:35Z); Stevens scored 2 (archive). The add was right and worth two points; it was never made."
+     "body": "He was limited all week with his back and ruled out on Sunday morning. The swap had been on this page since Tuesday."
+    },
+    {
+     "label": "What it was worth",
+     "body": "Sanders, Tuesday's pick, scored 9 and wins it. Maye-day got him on Wednesday. Stevens, the pick from Thursday, scored 2 and still loses by 0.16 (archive)."
     },
     {
      "label": "What would change it",
-     "body": "Boswell back at full practice midweek. Otherwise the card above is the same mistake, a week later."
+     "body": "Boswell practising in full on Wednesday. If he isn't, the first card above is the same decision again."
     }
    ],
-   "sources": "Steelers Depot · ESPN archive"
+   "sources": "ESPN archive · FantasyPros"
   }
  ],
  "roster": {
   "state": "SUNDAY",
-  "footnote": "Games under way: rows show actual points so far. Every seat is locked.",
+  "footnote": "Rows show results. Only Rice is still to play (tonight 19:15 CDMX), on your bench.",
   "lineupCheck": {
    "asSet": 121.8,
    "best": 121.8,
    "gap": 0.0,
-   "verdict": "The lineup as set is the projection lineup among movable players; every seat is locked, and Boswell's zero was set before 12:00.",
+   "verdict": "With every seat locked, the lineup as set is the projection lineup. The two pregame coin flips (Wilson over Tuten, Odunze over Pickens) went your way; the zero at kicker didn't.",
    "moves": [],
    "contingencies": []
   },
@@ -111,12 +163,12 @@
     "tier": "SOLID",
     "notResearched": true,
     "report": {
-     "availability": "Played — 12.8 (archive)",
-     "role": "17 pass attempts, 9 carries in Week 14 (archive)",
-     "checked": "Sun 20 Dec 16:00 run: Falcons beat Washington 22-21 (Field Level Media 20 Dec); Dyami Brown OUT, Antonio Williams questionable (FLM 16 Dec)",
+     "flags": [],
+     "availability": "Missed three plays after hitting his funny bone, returned; 'fine' and unlikely to miss practice (Yahoo 21 Dec)",
+     "role": "22 attempts, 6 carries (archive); a late interception he called 'inexcusable' (Yahoo)",
+     "checked": "Mon 21 Dec 07:00 run: Yahoo (21 Dec); ESPN recap: Falcons 22-21. Next: @ MIN, Sat 26 Dec 19:00 CDMX",
      "verdict": "START",
-     "summary": "Done: 12.8 on 17.8 in a 22-21 loss to Atlanta.",
-     "flags": []
+     "summary": "12.8 on 17.8. Hurt briefly, fine for Saturday."
     },
     "delta": -5.0
    },
@@ -135,13 +187,13 @@
      "flags": [
       "QB_CHANGE"
      ],
-     "availability": "Played — 9.6; 11 carries for 16 yards, no injury reported (PFT 20 Dec)",
-     "role": "100% of Indianapolis' backfield in Week 14, 31 carries (archive)",
-     "competition": "Seth McGowan has had no share since Week 11 (archive)",
-     "passer": "Anthony Richardson, 18 of 32 for 145 (PFT 20 Dec)",
-     "checked": "Sun 20 Dec 16:00 run: Titans won 20-14; Taylor 11 carries for 16 yards, no injury mentioned; Richardson 18 of 32 for 145 (PFT 20 Dec)",
+     "availability": "Played; no injury reported (Yahoo 20 Dec)",
+     "role": "11 carries for 16 yards, no yards before contact; 5 catches kept him at 9.6 (archive; Yahoo)",
+     "competition": "Seth McGowan 4 carries, one a 57-yard TD (Fantasy Life 21 Dec)",
+     "passer": "Anthony Richardson, 32 attempts chasing a 20-0 deficit (archive; Yahoo)",
+     "checked": "Mon 21 Dec 07:00 run: Yahoo (20 Dec): third-lowest total of his career, blamed on blocking and an early deficit, not health. Next: vs CIN, Sat 26 Dec 15:30 CDMX",
      "verdict": "START",
-     "summary": "Done: 9.6 on 20.2. A bad game in a loss, not an injury."
+     "summary": "9.6 on 20.2. The blocking failed, not the role."
     },
     "delta": -10.6
    },
@@ -161,13 +213,13 @@
       "OWN_QUESTIONABLE",
       "ROLE_UP"
      ],
-     "availability": "Played through the flu — 17.5 (archive); lost 10 lbs, 82 yards and a TD (Yahoo 20 Dec)",
-     "role": "95% of Green Bay's backfield in Week 14 (archive)",
-     "competition": "Kaleb Johnson and Lloyd behind him (archive)",
+     "availability": "Played through the flu; limped off with a tender ankle in the 4th and returned (Packers.com 20 Dec). Finger and thigh also listed",
+     "role": "22 carries for 82, 105 total yards and a TD (archive; CBS)",
+     "competition": "Nobody close: Kaleb Johnson and Lloyd behind him",
      "passer": "Jordan Love — a stinger, no missed snaps (Yahoo 20 Dec)",
-     "checked": "Sun 20 Dec 16:00 run: Packers won 28-7: Jacobs had the flu, lost 10 lbs, still 82 yards and a TD; Love took a stinger, missed no snaps (Yahoo 20 Dec)",
+     "checked": "Mon 21 Dec 07:00 run: Packers.com and Yahoo injury updates (20 Dec). Short week: @ CHI, Fri 25 Dec 12:00 CDMX",
      "verdict": "START",
-     "summary": "Done: 17.5 on 17.8 while sick. The QUESTIONABLE tag was the illness."
+     "summary": "17.5 on 17.8 while sick. Flu, ankle and a Friday game: watch the report."
     },
     "delta": -0.3
    },
@@ -187,13 +239,13 @@
       "ROLE_DOWN",
       "VACATED"
      ],
-     "availability": "Played — 8.4 (archive)",
-     "role": "19% of Green Bay's targets in Week 14 (archive)",
-     "competition": "Tucker Kraft on IR (league file) — his ~4 targets a week were already gone before the projection",
-     "passer": "Jordan Love, stinger, no missed snaps (Yahoo 20 Dec)",
-     "checked": "Sun 20 Dec 16:00 run: Packers won 28-7: Jacobs had the flu, lost 10 lbs, still 82 yards and a TD; Love took a stinger, missed no snaps (Yahoo 20 Dec)",
+     "availability": "Finished the game but aggravated his ankle late in the 3rd: 'Just tweaked my ankle a little bit' (Yahoo 20 Dec)",
+     "role": "5 targets, 4 catches, 38 yards (archive)",
+     "competition": "Christian Watson took 11 targets to his 5; Kraft is on IR, which is old and priced",
+     "passer": "Jordan Love — stinger, no missed snaps (Yahoo 20 Dec)",
+     "checked": "Mon 21 Dec 07:00 run: Yahoo injury updates (20 Dec): the same ankle he was limited with on 2–3 Dec (NBC). A short week: @ CHI, Fri 25 Dec 12:00 CDMX",
      "verdict": "START",
-     "summary": "Done: 8.4 on 18.1 as the run game carried a 28-7 win."
+     "summary": "8.4 on 18.1, and he left with a sorer ankle. The one to watch before Friday noon."
     },
     "delta": -9.7
    },
@@ -213,13 +265,13 @@
       "ROLE_UP",
       "QB_CHANGE"
      ],
-     "availability": "Played Saturday — 15.2 (archive)",
-     "role": "27% of Chicago's targets in Week 14 (archive)",
-     "competition": "Kalif Raymond 32%, Luther Burden 23% (archive)",
-     "passer": "Caleb Williams",
-     "checked": "Sun 20 Dec 16:00 run: Bears played Sat 19 Dec at Buffalo; no 2026 recap retrieved, archive used",
+     "availability": "Played Saturday; no injury reported (ChicagoBears.com)",
+     "role": "6 targets, 5 catches, 102 yards (archive)",
+     "competition": "Burden 8 targets, Raymond 6 (archive); Loveland out with a knee",
+     "passer": "Caleb Williams, a career-high 391 yards (ChicagoBears.com)",
+     "checked": "Mon 21 Dec 07:00 run: ChicagoBears.com recap (19 Dec). Next: vs GB, Fri 25 Dec 12:00 CDMX",
      "verdict": "START",
-     "summary": "Done: 15.2 on 12.8."
+     "summary": "15.2 on 12.8."
     },
     "delta": 2.4
    },
@@ -239,13 +291,13 @@
       "ROLE_UP",
       "QB_CHANGE"
      ],
-     "availability": "Played — 4.0 (archive)",
-     "role": "41% of the Giants' targets in Week 14 (archive); McCarthy threw only 18 passes today",
-     "competition": "Skattebo, 18 carries for 117 (Giants.com 20 Dec)",
-     "passer": "J.J. McCarthy, 11 of 18, 133 yards (Giants.com 20 Dec)",
-     "checked": "Sun 20 Dec 16:00 run: Giants won 21-13; McCarthy 11 of 18, 133 yards, 1 TD; Skattebo 18 carries for 117 (Giants.com 20 Dec). Likely off the injury report (FantasyPros, Yahoo — calf)",
+     "availability": "Played; no injury reported (FantasyPros 21 Dec)",
+     "role": "5 targets, 2 catches, 20 yards (archive), down from 12 targets in Week 14",
+     "competition": "Nabers took over the comeback: 6 for 94 and a TD (archive)",
+     "passer": "J.J. McCarthy, 11 of 18 for 133 (Giants.com 20 Dec)",
+     "checked": "Mon 21 Dec 07:00 run: FantasyPros on Likely (21 Dec 04:39Z): quiet game, decent matchup next. Next: @ DET, Mon 28 Dec 19:15 CDMX",
      "verdict": "START",
-     "summary": "Done: 4.0 on 12.5 in a run-heavy win."
+     "summary": "4.0 on 12.5 in a run-first win."
     },
     "delta": -8.5
    },
@@ -255,22 +307,22 @@
     "slot": "FLEX",
     "position": "WR",
     "team": "NYJ",
-    "detail": "NYJ · @ ARI · in progress",
+    "detail": "NYJ · @ ARI · final",
     "projection": 13.3,
-    "actual": 8.5,
+    "actual": 17.7,
     "tier": "SOLID",
     "notResearched": true,
     "report": {
-     "availability": "ACTIVE — not on the Jets' Friday report (NewYorkJets.com 18 Dec)",
-     "role": "22% of the Jets' targets in Week 14 (archive); 3 targets so far today",
-     "competition": "Adonai Mitchell (hip) cleared to play",
-     "passer": "Geno Smith (Jets preview 20 Dec)",
-     "checked": "Sun 20 Dec 16:00 run: Jets Friday report (NewYorkJets.com 18 Dec): Wilson and Geno Smith not listed; Mitchell (hip) to play. NFL.com's 'Jets shut down Wilson' item is from Dec 2025 and was not used",
+     "flags": [],
+     "availability": "Played; no injury reported (NewYorkJets.com 20 Dec)",
+     "role": "8 targets, 4 catches, 77 yards and a TD (archive)",
+     "competition": "Adonai Mitchell and Cooper behind him; the Jets ran it with Braelon Allen, 27 touches (Draft Sharks 21 Dec)",
+     "passer": "Geno Smith — checked for a head injury in the 3rd quarter, cleared and returned; Klubnik threw Wilson's TD (NewYorkJets.com)",
+     "checked": "Mon 21 Dec 07:00 run: Jets recap (NewYorkJets.com 20 Dec); injury roundup (News Tribune 21 Dec). Next: vs NE, Sun 27 Dec 12:00 CDMX",
      "verdict": "START",
-     "summary": "In progress: 8.5 so far. Tuten scored 13.9 on your bench — the coin-flip swap wasn't made.",
-     "flags": []
+     "summary": "17.7 in the FLEX: right over Tuten's 13.9."
     },
-    "delta": -4.8
+    "delta": 4.4
    },
    {
     "playerId": -16026,
@@ -284,11 +336,11 @@
     "tier": "SOLID",
     "notResearched": true,
     "report": {
-     "availability": "Played Saturday — 8 (archive)",
-     "checked": "Sun 20 Dec 16:00 run: Seahawks won 25-17 at Philadelphia (ABC News, US News 19 Dec)",
+     "flags": [],
+     "availability": "Played Saturday; no defensive injury found (ABC News 19 Dec)",
+     "checked": "Mon 21 Dec 07:00 run: ABC News recap (19 Dec): 25-17. Next: vs LAR, Fri 25 Dec 19:15 CDMX",
      "verdict": "START",
-     "summary": "Done: 8 on 9.3 in a 25-17 win at Philadelphia.",
-     "flags": []
+     "summary": "8 on 9.3."
     },
     "delta": -1.3
    },
@@ -298,7 +350,7 @@
     "slot": "K",
     "position": "K",
     "team": "PIT",
-    "detail": "PIT · vs BAL · final",
+    "detail": "PIT · vs BAL · inactive",
     "projection": 0,
     "actual": 0,
     "tier": "DEPTH",
@@ -307,10 +359,10 @@
      "flags": [
       "OWN_OUT"
      ],
-     "availability": "OUT — ruled inactive (back), the first game he has missed this season; Badgley kicked (Steelers Depot 20 Dec 16:35Z)",
-     "checked": "Sun 20 Dec 16:00 run: Steelers–Ravens tied 13-13 in OT (VAVEL 20 Dec); Boswell inactive, Badgley kicked (Steelers Depot 20 Dec 16:35Z)",
+     "availability": "OUT — back; not progressed enough to be cleared (FantasyPros 20 Dec). No Week 16 timeline published",
+     "checked": "Mon 21 Dec 07:00 run: FantasyPros, Steelers.com (20 Dec): Badgley made both field goals, 29 and 37 yards. Next: vs CAR, Sun 27 Dec 12:00 CDMX",
      "verdict": "START",
-     "summary": "0 in your K seat. Locked since 12:00; see the card for Week 16."
+     "summary": "0. Any kicker with three points wins you this week."
     },
     "delta": 0
    }
@@ -332,13 +384,13 @@
       "ROLE_UP",
       "PASSER_OUT"
      ],
-     "availability": "Played — 13.9, 21 carries (archive)",
-     "role": "69% of Jacksonville's backfield in Week 14 (archive)",
-     "competition": "Dobbins and Rodriguez behind him (archive)",
-     "passer": "Quinn Ewers for the ruled-out Lawrence (ABC13)",
-     "checked": "Sun 20 Dec 16:00 run: Quinn Ewers made his fourth start with Lawrence ruled out Friday (ABC13 17–18 Dec)",
+     "availability": "Played; no injury reported (Jaguars.com 20 Dec)",
+     "role": "21 carries for 70 and a TD, plus the direct snap on 3rd-and-3 (archive; Jaguars.com). The lead back again",
+     "competition": "Dobbins 14 carries, Rodriguez 4 (archive); LeQuint Allen left with a shoulder injury (Jaguars.com)",
+     "passer": "Quinn Ewers, 11 of 23 for 80 (ESPN). Lawrence still in the protocol; Jaguars hopeful for Week 16 (Fowler via NBC 19 Dec)",
+     "checked": "Mon 21 Dec 07:00 run: ESPN and Jaguars.com game reports (20 Dec); both tackles, Faalele and Van Lanen, left with ankles. Next: @ DAL, Sun 27 Dec 19:20 CDMX",
      "verdict": "BENCH",
-     "summary": "13.9 on the bench while Wilson has 8.5 in the FLEX — the projection's swap, never made."
+     "summary": "13.9 on the bench, and the clear lead back."
     },
     "delta": -0.8
    },
@@ -348,22 +400,43 @@
     "slot": "BE",
     "position": "WR",
     "team": "DAL",
-    "detail": "DAL · @ LAR · in progress",
+    "detail": "DAL · @ LAR · final",
     "projection": 14.1,
-    "actual": 4.9,
+    "actual": 14,
     "tier": "SOLID",
     "notResearched": true,
     "report": {
-     "availability": "ACTIVE — no status; no Cowboys report retrieved",
-     "role": "20% of Dallas' targets in Week 13 (archive)",
-     "competition": "CeeDee Lamb, 36% (archive)",
-     "passer": "Dak Prescott (no report found)",
-     "checked": "Sun 20 Dec 16:00 run: FanDuel's week-15 Pickens page (16 Dec) carries no injury; no Cowboys report retrieved — thin source",
+     "flags": [],
+     "availability": "Played; no injury reported (Athlon 21 Dec)",
+     "role": "11 targets, 5 catches, 90 yards (archive)",
+     "competition": "CeeDee Lamb faded to 4 targets, no injury cited (Athlon)",
+     "passer": "Dak Prescott, 181 yards and three rushing TDs (Athlon)",
+     "checked": "Mon 21 Dec 07:00 run: Athlon takeaways (20–21 Dec): Dallas eliminated at 5-9. Next: vs JAX, Sun 27 Dec 19:20 CDMX",
      "verdict": "BENCH",
-     "summary": "In progress at the Rams; bench-only.",
-     "flags": []
+     "summary": "14.0 on the bench on 11 targets."
     },
-    "delta": -9.2
+    "delta": -0.1
+   },
+   {
+    "playerId": 4837248,
+    "name": "Fernando Mendoza",
+    "slot": "BE",
+    "position": "QB",
+    "team": "LV",
+    "detail": "LV · vs DEN · final",
+    "projection": 12.8,
+    "actual": 25.5,
+    "tier": "DEPTH",
+    "notResearched": true,
+    "report": {
+     "flags": [],
+     "availability": "Played; no injury reported (Raiders.com 20 Dec)",
+     "role": "24 attempts; 70 rushing yards, 56 on one TD scramble (archive; Raiders.com)",
+     "checked": "Mon 21 Dec 07:00 run: Raiders.com recap (20 Dec): 31-30 loss, late interception. Next: vs TEN, Sun 27 Dec 15:05 CDMX",
+     "verdict": "BENCH",
+     "summary": "25.5 on the bench. One long run made it; don't start him on that."
+    },
+    "delta": 12.7
    },
    {
     "playerId": 4428331,
@@ -377,36 +450,15 @@
     "tier": "DEPTH",
     "notResearched": true,
     "report": {
-     "availability": "ACTIVE — full practice Thu–Sat, no game status (Chiefs.com 19 Dec)",
-     "role": "14% of Kansas City's targets in Week 14 (archive)",
-     "competition": "Kelce 36%, Downs 18% (archive)",
-     "passer": "Patrick Mahomes, full all three days (Chiefs.com 19 Dec)",
-     "checked": "Sun 20 Dec 16:00 run: Chiefs final report (Chiefs.com 19 Dec): Rice full Thu–Sat (knee/hamstring), no status; Mahomes full all three days",
+     "flags": [],
+     "availability": "ACTIVE — full practice Thu–Sat (knee/hamstring), no game status (Chiefs.com 19 Dec)",
+     "role": "4 targets, 14% of Kansas City's, in Week 14 (archive)",
+     "competition": "Kelce 36%, Downs 18% in Week 14 (archive); Downs full all week",
+     "passer": "Patrick Mahomes, full Thu–Sat, no status (Chiefs.com 19 Dec)",
+     "checked": "Mon 21 Dec 07:00 run: Chiefs final report (Chiefs.com 19 Dec): no change found since. Next: vs SF, Sun 27 Dec 15:25 CDMX",
      "verdict": "BENCH",
-     "summary": "Plays Monday 19:15 CDMX, but every seat he fits is locked.",
-     "flags": []
+     "summary": "Plays tonight, but your lineup is locked and your matchup is over."
     }
-   },
-   {
-    "playerId": 4837248,
-    "name": "Fernando Mendoza",
-    "slot": "BE",
-    "position": "QB",
-    "team": "LV",
-    "detail": "LV · vs DEN · in progress",
-    "projection": 12.8,
-    "actual": 6.7,
-    "tier": "DEPTH",
-    "notResearched": true,
-    "report": {
-     "availability": "ACTIVE — not on the Raiders' report (Raiders.com 18 Dec)",
-     "role": "33 pass attempts in Week 14 (archive)",
-     "checked": "Sun 20 Dec 16:00 run: Mendoza not on the Raiders' week-15 report (Raiders.com 18 Dec)",
-     "verdict": "BENCH",
-     "summary": "In progress v Denver; backup QB.",
-     "flags": []
-    },
-    "delta": -6.1
    },
    {
     "playerId": 4711533,
@@ -414,7 +466,7 @@
     "slot": "BE",
     "position": "RB",
     "team": "MIA",
-    "detail": "MIA · @ GB · final",
+    "detail": "MIA · @ GB · inactive",
     "projection": 0,
     "actual": 0,
     "tier": "DEPTH",
@@ -423,15 +475,16 @@
      "flags": [
       "OWN_OUT",
       "ROLE_UP",
+      "VACATED",
       "QB_CHANGE"
      ],
-     "availability": "OUT — ankle, inactive for the second straight week (Fantasy Footballers 18 Dec + updates)",
-     "role": "64% of Miami's backfield in Week 13 (archive)",
-     "competition": "Jaylen Wright and Kaytron Allen led without him",
-     "passer": "Malik Willis, activated from IR (Fox Sports 20 Dec)",
-     "checked": "Sun 20 Dec 16:00 run: Gordon (ankle) ruled inactive after limited Thu–Fri (Fantasy Footballers 18 Dec + updates); Willis activated from IR to start (Fox Sports pregame 20 Dec); Packers won 28-7 (Yahoo 20 Dec)",
+     "availability": "OUT — ankle, inactive a second straight week after saying he'd play (NBC 20 Dec). No Week 16 outlook published",
+     "role": "64% of Miami's backfield in Week 13, the last time he played (archive)",
+     "competition": "Jaylen Wright had 11 carries and hurt a shoulder (FantasyPros; NFL.com); Kaytron Allen split it. Achane's IR is old news and priced",
+     "passer": "Malik Willis, back from IR; Miami scored 7 (ESPN)",
+     "checked": "Mon 21 Dec 07:00 run: NBC and FantasyPros on Gordon (20 Dec); ESPN takeaways: Miami's run game weak eight straight weeks. Next: vs LAC, Sun 27 Dec 12:00 CDMX",
      "verdict": "BENCH",
-     "summary": "Out again; bench-only."
+     "summary": "Out two weeks running, no return date. The drop if Braelon Allen clears."
     },
     "delta": 0
    }
@@ -440,27 +493,50 @@
  "trades": [],
  "worthALook": [
   {
+   "playerId": 4038941,
+   "name": "Justin Herbert",
+   "positionTeam": "QB · LAC",
+   "ownership": "33.2% owned",
+   "tier": "DEPTH",
+   "lead": "Cover for Daniels at Miami, if Daniels' arm turns out worse than reported.",
+   "case": [
+    {
+     "label": "The role",
+     "body": "Fantasy Life's top quarterback pickup: 26.5 points a game over the two games without Mike McDaniel, and Miami next (21 Dec)."
+    },
+    {
+     "label": "The number that kills it",
+     "body": "Daniels missed three plays with a funny-bone knock and is expected to practise (Yahoo 21 Dec). There's no seat to fill."
+    },
+    {
+     "label": "What would change it",
+     "body": "Daniels limited on Washington's midweek report. Herbert should be a free agent after Wed 02:00 CDMX, at no priority cost."
+    }
+   ],
+   "sources": "Fantasy Life · Yahoo"
+  },
+  {
    "playerId": 4601080,
    "name": "Raheim Sanders",
    "positionTeam": "RB · CLE",
    "ownership": "37.4% owned",
    "tier": "DEPTH",
-   "lead": "Cleveland's early-down back with Judkins out again. ESPN's number already prices it.",
+   "lead": "Cleveland's early-down back while Judkins is out. Braelon Allen is the better version of the same idea.",
    "case": [
     {
      "label": "The role",
-     "body": "Judkins was inactive with a concussion (Giants.com 20 Dec); Sanders had 13 touches for 12.2, a 55% share (screen), in a 21-13 loss."
+     "body": "Judkins missed a second straight game with a concussion (Yahoo 20 Dec); Sanders had 11 carries and 2 targets for 12.2 (archive)."
     },
     {
      "label": "The number that kills it",
-     "body": "Your backs are Taylor, Jacobs and Tuten. He doesn't start over any of them."
+     "body": "13 touches in a split with Sampson, against Allen's 27."
     },
     {
      "label": "What would change it",
-     "body": "Judkins out for Week 16 and one of your three backs ruled out. Wait for Wednesday: as a free agent he costs no priority."
+     "body": "Judkins ruled out for Week 16, Allen claimed by someone else, and Jacobs or Tuten in doubt."
     }
    ],
-   "sources": "Giants.com · wire_screen.py"
+   "sources": "Yahoo · ESPN archive"
   }
  ],
  "doNotChase": [
@@ -468,21 +544,21 @@
    "playerId": 3139477,
    "name": "Patrick Mahomes",
    "positionTeam": "QB · KC",
-   "ownership": "-0.01 owned",
+   "ownership": "-0.02 owned",
    "tier": "DEPTH",
-   "lead": "A free agent who plays Monday, but your QB seat is locked and Daniels is no worse.",
+   "lead": "A free agent playing tonight, but your lineup is locked and your matchup is over.",
    "case": [
     {
      "label": "The status",
-     "body": "Full practice all three days on the knee/hamstring (Chiefs.com 19 Dec)."
+     "body": "Full practice all three days on the knee and hamstring (Chiefs.com 19 Dec)."
     },
     {
      "label": "The number that kills it",
-     "body": "Daniels' seat locked at 12:00. For Week 16 the two are a coin flip by this week's projections (17.4 v 17.8)."
+     "body": "17.4 projected this week to Daniels' 17.8: a coin flip, so not worth a roster spot."
     },
     {
      "label": "What would change it",
-     "body": "Daniels hurt or ruled out for Week 16."
+     "body": "Daniels ruled out for Week 16."
     }
    ],
    "sources": "Chiefs.com"
@@ -491,30 +567,30 @@
    "playerId": 4038441,
    "name": "Justice Hill",
    "positionTeam": "RB · BAL",
-   "ownership": "-0.26 owned",
+   "ownership": "-0.16 owned",
    "tier": "DEPTH",
-   "lead": "The waiver tool's new riser after 13.0 today, but he's Henry's change-of-pace back.",
+   "lead": "13.0 yesterday, with an injury scare in the middle of it.",
    "case": [
     {
      "label": "The role",
-     "body": "21% of Baltimore's backfield in Week 14; 7 carries and 7 targets today in a 13-13 tie (archive)."
+     "body": "Seven carries and a season-high six catches as Henry's workload dipped (Yahoo 21 Dec; ESPN)."
     },
     {
      "label": "The number that kills it",
-     "body": "Henry still had 79% of the backfield in Week 14 (archive). A claim spends priority that never resets."
+     "body": "14 opportunities to Braelon Allen's 27, and his health is unclear: Yahoo names a scare but not the outcome."
     },
     {
      "label": "What would change it",
-     "body": "Henry out, which no report this week suggests."
+     "body": "Henry out, with Hill cleared."
     }
    ],
-   "sources": "ESPN archive · VAVEL"
+   "sources": "Yahoo · ESPN archive"
   }
  ],
  "waiverAnalysis": {
   "verdict": "QUESTIONS",
   "weeks": 14,
-  "summary": "Fourteen weeks of data. Two backs beat Gordon (who is out) and three receivers beat Rice on usage; none has a role reason that puts him in a seat.",
+  "summary": "Fourteen weeks of data, through Week 14. Braelon Allen is the one riser where the numbers and the reporting now agree. The rest have no route into your lineup.",
   "rising": [
    {
     "playerId": 4685247,
@@ -527,9 +603,9 @@
     ],
     "ppg": 10.5,
     "trend": 9.0,
-    "roleReason": "In a committee with a healthy Breece Hall (Jet Press, carried); neither on the Jets' Friday report (NewYorkJets.com 18 Dec)",
-    "action": "WATCH — a committee back, priority never resets",
-    "sources": "NewYorkJets.com · carried"
+    "roleReason": "Took the lead from a healthy Breece Hall: 27 touches to 15 in Week 15 (Draft Sharks 21 Dec; archive)",
+    "action": "ADD — only as a free agent after Wed 02:00 CDMX, for Gordon",
+    "sources": "Draft Sharks · ESPN archive"
    },
    {
     "playerId": 4038441,
@@ -542,9 +618,9 @@
     ],
     "ppg": 8.8,
     "trend": 1.0,
-    "roleReason": "Henry's change-of-pace back; Henry 79% of the backfield in Week 14 (archive). 13.0 today in a tie (VAVEL)",
-    "action": "WATCH — behind Henry",
-    "sources": "ESPN archive · VAVEL"
+    "roleReason": "Baltimore's passing-down back; Henry fell to 10 carries in a tie (ESPN). An injury scare is unresolved (Yahoo 21 Dec)",
+    "action": "WATCH — health first",
+    "sources": "ESPN · Yahoo"
    },
    {
     "playerId": 4686422,
@@ -557,9 +633,9 @@
     ],
     "ppg": 9.0,
     "trend": 6.0,
-    "roleReason": "Week 14's spike came with Houston's room thinned (carried); no 2026 Texans report retrieved this run",
-    "action": "WATCH — not a seat",
-    "sources": "carried"
+    "roleReason": "Week 14's spike came with Houston's receivers thinned (carried); back to 6 targets and 6.4 yesterday (archive)",
+    "action": "WATCH — the spike didn't hold",
+    "sources": "carried · ESPN archive"
    },
    {
     "playerId": 5220680,
@@ -572,9 +648,9 @@
     ],
     "ppg": 7.3,
     "trend": 9.0,
-    "roleReason": "The spike came with Godwin out; Godwin was full Friday and off Tampa's final list (Buccaneers.com 18 Dec, carried)",
-    "action": "WATCH — the role shrinks with Godwin back",
-    "sources": "carried"
+    "roleReason": "The spike came with Godwin out (carried); with Godwin off the list he had 6 targets for 3.9 (archive)",
+    "action": "WATCH — the role shrank as expected",
+    "sources": "carried · ESPN archive"
    },
    {
     "playerId": 4428718,
@@ -587,62 +663,77 @@
     ],
     "ppg": 10.9,
     "trend": 4.5,
-    "roleReason": "A starter with Mendoza at QB (Raiders.com 16 Dec, carried); not on the week-15 report (Raiders.com 18 Dec)",
-    "action": "WATCH — 7.3 projected",
-    "sources": "Raiders.com"
+    "roleReason": "A starter with Mendoza, but two targets yesterday, one a 2-yard TD (Raiders.com; archive)",
+    "action": "WATCH — two targets isn't a role",
+    "sources": "Raiders.com · ESPN archive"
    }
   ],
   "falling": []
  },
  "settled": [
   {
+   "correct": false,
+   "title": "Start Tuten over Wilson in the FLEX (all week)",
+   "result": "Wilson 17.7, Tuten 13.9 (archive). You kept Wilson; the swap would have cost 3.8. Closed WRONG."
+  },
+  {
+   "correct": false,
+   "title": "Add Richardson, drop Mendoza (Wednesday)",
+   "result": "Not executed. Mendoza 25.5, Richardson 15.4 (archive). Closed WRONG."
+  },
+  {
+   "correct": false,
+   "title": "Add Nix, drop Mendoza (Wednesday)",
+   "result": "Not executed. Mendoza 25.5, Nix 21.0 (archive). Closed WRONG, though Nix also beat Daniels' 12.8."
+  },
+  {
+   "correct": true,
+   "title": "Claim Jason Sanders for Boswell (Tuesday)",
+   "result": "Not executed (Maye-day took him). Sanders 9, Boswell 0 (archive). It would have won the week. Closed RIGHT."
+  },
+  {
    "correct": true,
    "title": "Add Stevens, drop Boswell (Thu–Sun)",
-   "result": "Not executed. Boswell inactive, 0; Stevens 2 (archive). Right, worth two points. Closed RIGHT."
+   "result": "Not executed. Stevens 2, Boswell 0 (archive). Right, but you'd still have lost by 0.16. Closed RIGHT."
   },
   {
    "correct": true,
    "title": "Claim Jordan Love (Tuesday)",
-   "result": "Not executed (Maye-day took him). Love 26.3, Daniels 12.8 (archive). Closed RIGHT."
-  },
-  {
-   "correct": false,
-   "title": "Start Wilson for Tuten (Week 14)",
-   "result": "Tuten 13.9, Wilson 9.6 (archive). Closed WRONG: overriding a coin flip cost 4.3."
+   "result": "Not executed (Maye-day took him). Love 26.3, Daniels 12.8 (archive). It would have won the week. Closed RIGHT."
   }
  ],
  "cannotSee": [
   {
-   "label": "Still in progress",
-   "body": "Wilson (Jets–Cardinals), Pickens (Cowboys–Rams) and Mendoza (Raiders–Broncos) are mid-game. Four open calls wait on them: Tuten for Wilson, Sanders for Boswell, and Richardson and Nix for Mendoza."
+   "label": "Week 16",
+   "body": "You lost a consolation game. The file carries no bracket, so whether you play Week 16, and against whom, is unknown. Everything about Week 16 here depends on it."
   },
   {
-   "label": "Week 16",
-   "body": "Week 15 is a consolation game (the regular season ended in Week 14). The file carries no bracket, so whether Bloodsports play Week 16 is unknown, and so is the Boswell card's trigger."
+   "label": "Kickoff times next week",
+   "body": "If you do play, seats lock early: Jacobs, Golden and Odunze Fri 25 Dec 12:00 CDMX; Seahawks D/ST Fri 19:15; Taylor Sat 15:30; Daniels Sat 19:00. The league file still holds Week 15 only; times come from fbschedules (20 Dec)."
+  },
+  {
+   "label": "Golden's and Jacobs' ankles",
+   "body": "Both finished on Sunday. No Monday report was out when this was written, and Green Bay's first Week 16 practice report comes later."
+  },
+  {
+   "label": "Week 16 projections",
+   "body": "They aren't in this snapshot, so no lineup is set and no kicker is named. The Seahawks scored 8; no defence swap is recommended without a Week 16 number."
   },
   {
    "label": "Boswell's timeline",
-   "body": "Nothing retrieved gives one. Steelers Depot and Yahoo say only that he was inactive this week."
-  },
-  {
-   "label": "Stale and unretrievable",
-   "body": "No 2026 recap came back for the Steelers–Ravens backfield split or the Cowboys' report; Pickens rests on a thin source. Dec 2025 items (SI on Jawhar Jordan, NFL.com on Wilson) weren't used."
-  },
-  {
-   "label": "Rival adds",
-   "body": "Free agents go to whoever moves first, and the file shows no one's pending claims."
+   "body": "None published. Every source found stops at Sunday's inactive list."
   },
   {
    "label": "Matchup grades",
-   "body": "No position defence was researched this run, so every row is flagged not researched."
+   "body": "No position defence was researched, so every row is flagged not researched."
   },
   {
-   "label": "Trades",
-   "body": "The deadline passed on 2 Dec."
+   "label": "Rival claims and trades",
+   "body": "The file never shows other managers' pending claims, so Allen may be gone by Wednesday. The trade deadline passed on 2 Dec."
   },
   {
    "label": "The Insights edition",
-   "body": "edition.py still crashes on this week's schedule (KeyError 'away': playoff byes have no opponent). The text layer passes with a one-line local fix, but it's held back because the GitHub Action runs the unfixed builder. The app falls back to this brief."
+   "body": "No new edition again: edition.py still crashes on this week's schedule (KeyError 'away' on playoff byes). The text is held back until the builder is fixed, and the app falls back to this brief."
   }
  ]
 }
