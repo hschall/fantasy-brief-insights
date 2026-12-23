@@ -2,35 +2,31 @@
  "week": 16,
  "leagueName": "IPADE Football Leagu",
  "teamName": "Bloodsports",
- "generatedAt": "2026-12-22T22:27:20Z",
- "snapshotNote": "Snapshot 22:09 UTC, Tue 22 Dec (16:09 CDMX) · this brief does not refresh on its own",
- "sources": "Built from 38 searches and 27 page reads · ESPN injuries (22 Dec), Packers.com, Vikings.com, Colts.com, AP via TSN, NBC Sports, DraftKings Network, Yahoo (Winks), ESPN usage, CBS (Heath, Pickens note), Cincinnati Enquirer via CBS, WLWT, SI, Rotowire, JetNation, Giants.com, ClutchPoints, Bolavip, ESPN archive",
+ "generatedAt": "2026-12-23T13:14:15Z",
+ "snapshotNote": "Snapshot 12:54 UTC · this brief does not refresh on its own",
+ "sources": "Built from 39 searches · ESPN, NBC, Yahoo, SI, CBS, NFL.com, Vikings.com, Seahawks.com, Giants.com, Lombardi Ave, duke.fm, Florida Press, Rotowire, Fantasy Life, RotoBaller",
  "tonight": {
-  "headline": "58% against Los Cachanillas, and 14.9 points sitting on your bench",
+  "headline": "58% against Los Cachanillas, and 14.9 points on your bench",
   "status": "TIED",
   "winProbability": 58,
   "myScore": 0,
   "theirScore": 0,
   "opponent": "Los Cachanillas",
   "body": [
-   "Nobody has played. ESPN projects Bloodsports 119.3 and Los Cachanillas 103.9 with your lineup as it stands. The projection lineup makes yours 134.1.",
-   "Don't file a claim tonight: IPADE priority never resets, and nothing on the wire starts for you. The kicker and running-back cover below are free-agent moves for after waivers clear, Wed 02:00 CDMX."
+   "Nobody has played. ESPN projects Bloodsports 119.3 and Los Cachanillas 103.9 with your lineup as it stands; the projection lineup makes yours 134.1.",
+   "Three changes are free and worth 14.9. The Tuten swap must be made before Friday 12:00 CDMX, when Odunze kicks off. Waivers processed overnight: Gay and Allen are now free agents, so the two fallback cards cost no priority."
   ],
   "case": [
    {
     "label": "Their side",
-    "body": "Los Cachanillas start Jaylen Wright at 3.5 (shoulder, day-to-day per Hafley) and Kirk Cousins at 13.5. They're 3-11."
-   },
-   {
-    "label": "Your risk",
-    "body": "Jacobs (finger/illness, limited Tuesday) plays Friday, and Boswell (back, listed out on Pittsburgh's page) Sunday. Pittsburgh decide after Wednesday's practice."
+    "body": "Los Cachanillas start Jaylen Wright at 3.5 (shoulder, day-to-day; Hafley 21 Dec) and Cousins at 13.5. Juwan Johnson (9.6) sits on their bench."
    },
    {
     "label": "What would change it",
-    "body": "Boswell out with no replacement: the same empty seat that lost Week 15 by 2.16."
+    "body": "Jacobs inactive Friday with Odunze already benched and not swapped back in — that's the contingency below."
    }
   ],
-  "caseSources": "ESPN league file · Packers.com · RotoBaller"
+  "caseSources": "Rotowire · ESPN"
  },
  "doFirst": [
   {
@@ -41,26 +37,26 @@
    "deadlineLabel": "Odunze locks Fri 25 Dec 12:00 CDMX",
    "deadline": "2026-12-25T18:00:00Z",
    "title": "Start Bhayshul Tuten; bench Rome Odunze",
-   "subtitle": "Tuten to RB, Jacobs to FLEX, Odunze to the bench: +5.0. And take Pickens over Wilson, a coin flip that goes to the projection.",
+   "subtitle": "Tuten to RB, Jacobs to FLEX, Odunze to the bench: +5.0. Then Pickens for Wilson, a coin flip that goes to the projection.",
    "case": [
     {
      "label": "The gap",
-     "body": "Tuten 18.3 against Odunze 13.3, through the FLEX: Jacobs moves to FLEX and Tuten takes his RB seat. That's 5.0 projected points, outside the coin-flip line."
+     "body": "Tuten 18.3 against Odunze 13.3. Odunze plays Christmas Day, so this has to be done before Friday 12:00 CDMX or he's locked in."
     },
     {
-     "label": "The quarterback",
-     "body": "Coen 'fully anticipates' Lawrence clearing protocol and practising Wednesday (AP via TSN, 22 Dec 16:59Z). If ESPN's number assumes Ewers, that's upside the projection doesn't hold."
+     "label": "The news",
+     "body": "Coen expects Lawrence to practise Wednesday and start in Dallas (Florida Press, 22 Dec); he's still questionable (SI, 23 Dec). If he plays, that's upside the 18.3 may not hold. Dallas allow the second-most points to backs (Winks, 22 Dec)."
     },
     {
      "label": "The coin flip",
-     "body": "Pickens 14.5, Wilson 12.6. The lineup check calls it a coin flip, so take the projection and write no thesis. Ferguson's absence and Pickens's Week 15 benching for the first series (CBS, 20 Dec) were both out before the number."
+     "body": "Pickens 14.5 over Wilson 12.6 is inside two points: take the projection and write no thesis."
     },
     {
      "label": "Falsified if",
      "body": "Odunze outscores Tuten in Week 16 (archive)."
     }
    ],
-   "sources": "AP · CBS · ESPN archive",
+   "sources": "Florida Press · SI · Yahoo",
    "ghost": false,
    "action": {
     "type": "SWAP",
@@ -81,22 +77,22 @@
    "case": [
     {
      "label": "The gap",
-     "body": "Mendoza 20.3 at home to Tennessee, Daniels 12.3 at Minnesota. Neither has news ESPN hasn't priced, so the projection decides, and it isn't close."
+     "body": "Mendoza 20.3 at home to Tennessee, Daniels 12.3 at Minnesota."
     },
     {
-     "label": "The reporting",
-     "body": "Brock Bowers is back to a full-time role (82.5% of snaps) and Las Vegas have a 27-point implied total (CBS Heath, 21 Dec). Washington have Burks doubtful and Dyami Brown and McLaurin on IR (ESPN, 22 Dec)."
+     "label": "The matchup",
+     "body": "Tennessee allow the most passing yards in the league and have given up a QB rushing TD five straight games (Big Lead via Yahoo, 22 Dec). Washington's receivers are thinning: Diggs and Burks didn't practise Tuesday (SI, 22 Dec)."
     },
     {
-     "label": "Not last week's points",
-     "body": "Mendoza scored 25.5 on your bench in Week 15. That isn't the reason. This week the projection has him 8.0 ahead."
+     "label": "Not last week",
+     "body": "This isn't Mendoza's 25.5 in Week 15. It's the projection, which the backtest says to follow."
     },
     {
      "label": "Falsified if",
      "body": "Daniels outscores Mendoza in Week 16 (archive)."
     }
    ],
-   "sources": "CBS · ESPN injuries · ESPN archive",
+   "sources": "Yahoo · SI",
    "ghost": false,
    "action": {
     "type": "SWAP",
@@ -108,35 +104,31 @@
   {
    "id": "w16-replace-boswell",
    "tier": "SOLID",
-   "urgency": "Wednesday",
-   "kind": "Free agent",
-   "deadlineLabel": "Fallback only · after Wed 02:00 CDMX, if Boswell isn't practising in full · Boswell locks Sun 27 Dec 12:00",
+   "urgency": "Before Sunday",
+   "kind": "Waiver claim",
+   "deadlineLabel": "Fallback only — after Pittsburgh's Wednesday report",
    "deadline": "2026-12-27T18:00:00Z",
-   "title": "Replace Chris Boswell if his back keeps him out",
-   "subtitle": "His zero lost Week 15 by 2.16. After waivers clear, a free-agent kicker costs no priority.",
+   "title": "Replace Chris Boswell with Matt Gay if his back keeps him from a full practice",
+   "subtitle": "Gay cleared waivers this morning: a free agent now, so no priority spent.",
    "case": [
     {
-     "label": "The injury",
-     "body": "Back. Inactive in Week 15, his first miss of the season. Pittsburgh's ESPN team page still lists him out, and the team will see how he feels Wednesday (PennLive via RotoBaller, 21 Dec). ESPN projects 9.8, as if he's healthy."
+     "label": "The trigger",
+     "body": "Pittsburgh said they'd check his back Wednesday (RotoBaller, 21 Dec). At 07:00 CDMX there's no report yet. Anything short of a full practice, act."
     },
     {
-     "label": "The slot",
-     "body": "He's your only kicker. Pittsburgh play Sunday 12:00; wait for inactives and most replacements will already have kicked."
+     "label": "The replacement",
+     "body": "Gay 10.7 for Las Vegas at home to Tennessee, against Boswell's 9.8. A free agent since 08:00 UTC today."
     },
     {
-     "label": "The cost",
-     "body": "Don't claim tonight: IPADE priority never resets, and a kicker is a streamer. Matt Gay (10.7, at home to Tennessee) is on waivers until Wed 02:00 CDMX. If a rival claims him, Joey Slye (9.1) and Andre Szmyt (8.9) are next."
-    },
-    {
-     "label": "When to act",
-     "body": "Wednesday, once Pittsburgh's report is out, if Boswell isn't a full participant."
+     "label": "Why it matters",
+     "body": "Boswell's zero lost Week 15 by 2.16 (archive)."
     },
     {
      "label": "Falsified if",
-     "body": "Boswell kicks in Week 16 and outscores the kicker who replaced him (archive)."
+     "body": "Boswell kicks in Week 16 and outscores Gay (archive)."
     }
    ],
-   "sources": "RotoBaller (PennLive) · ESPN",
+   "sources": "RotoBaller · ESPN archive",
    "ghost": true,
    "action": {
     "type": "ADD",
@@ -148,35 +140,31 @@
   {
    "id": "w16-add-braelon-allen",
    "tier": "DEPTH",
-   "urgency": "Wednesday",
-   "kind": "Free agent",
-   "deadlineLabel": "Fallback only · if he clears waivers Wed 02:00 CDMX and Gordon isn't practising",
+   "urgency": "Before Sunday",
+   "kind": "Waiver claim",
+   "deadlineLabel": "Fallback only — skip if Gordon practises fully Wednesday",
    "deadline": "2026-12-27T18:00:00Z",
    "title": "Add Braelon Allen for Gordon, if Gordon isn't practising",
-   "subtitle": "Free agent only, after Wed 02:00 CDMX. Don't claim. Skip it if Gordon practises in full Wednesday.",
+   "subtitle": "Free agent since this morning, so no priority. It only matters if two of your backs are out.",
    "case": [
     {
      "label": "The player",
-     "body": "A 58–39 touch edge over Breece Hall in the last three games, and every fourth-quarter snap against Arizona (ESPN usage, 21 Dec). He's at home to New England, who have allowed the second-most RB points over the past month (Winks, 22 Dec)."
-    },
-    {
-     "label": "The need",
-     "body": "Insurance, not a starter: 11.6 projected. Odunze covers the FLEX if Jacobs sits, so Allen only matters if two of your backs are out. Gordon is listed out by Miami."
+     "body": "Took the Jets' job from Breece Hall late last week: 27 touches, RB2 usage (Winks, 22 Dec); 24 carries and seven red-zone chances (Fantasy Life, 22 Dec). New England allow the second-most to backs over a month."
     },
     {
      "label": "The drop",
-     "body": "Gordon is 83% rostered and I'd still drop him for this. He's been inactive twice in a row with the ankle and has no timeline."
+     "body": "Gordon has been inactive two straight weeks with the ankle and hasn't practised (Rotowire, 21 Dec)."
     },
     {
-     "label": "When to act",
-     "body": "Wednesday after 02:00 CDMX, if Allen is a free agent and Miami's first report doesn't have Gordon practising in full."
+     "label": "The limit",
+     "body": "Odunze is the Jacobs fallback, so Allen only plays if Jacobs and another back are out."
     },
     {
      "label": "Falsified if",
      "body": "Gordon outscores Allen in Week 16 (archive)."
     }
    ],
-   "sources": "ESPN usage · Yahoo · DK Network",
+   "sources": "Yahoo · Fantasy Life · Rotowire",
    "ghost": true,
    "action": {
     "type": "ADD",
@@ -210,23 +198,23 @@
  ],
  "roster": {
   "state": "THURSDAY",
-  "footnote": "Nobody has played. Matchup grades weren't researched, so every tile is dashed. Projections are pregame, from the 22:09 UTC snapshot.",
+  "footnote": "No game has kicked off. Graded only where a source gave the opponent's rank against the position; every other tile reads not researched.",
   "lineupCheck": {
    "asSet": 119.2,
    "best": 134.1,
    "gap": 14.9,
-   "verdict": "Three changes, worth 14.9: Mendoza for Daniels (+8.0) and Tuten in, with Jacobs to FLEX, for Odunze (+5.0), both PROJECTION; Pickens for Wilson (+1.9) is a COIN FLIP that goes to the projection. Jacobs and Boswell are conditional.",
+   "verdict": "Three changes worth 14.9: Mendoza for Daniels (+8.0) and Tuten in with Jacobs to FLEX for Odunze (+5.0), both PROJECTION; Pickens for Wilson (+1.9) is a COIN FLIP that goes to the projection. Jacobs and Boswell are conditional.",
    "moves": [],
    "contingencies": [
     {
      "player": "Josh Jacobs",
      "if": "Inactive at Fri 25 Dec 10:30 CDMX",
-     "then": "Start Rome Odunze (13.3, same 12:00 kickoff) in his FLEX slot. The lineup check names Gordon (13.4), but Miami list Gordon out after two missed games."
+     "then": "Start Rome Odunze (13.3, same 12:00 kickoff) in his FLEX slot. The lineup check names Gordon (13.4), but Gordon hasn't practised and plays Sunday."
     },
     {
      "player": "Chris Boswell",
      "if": "Not a full participant Wednesday, or inactive at Sun 27 Dec 10:30 CDMX",
-     "then": "Nobody on the bench is eligible. Add the best free-agent kicker after Wed 02:00 CDMX: Matt Gay (10.7) if he clears."
+     "then": "Nobody on the bench kicks. Add Matt Gay (10.7, free agent since 08:00 UTC today, no priority cost) and drop Boswell."
     }
    ]
   },
@@ -240,15 +228,15 @@
     "detail": "WSH · @ MIN · SAT 19:00",
     "projection": 12.3,
     "tier": "DEPTH",
-    "notResearched": true,
     "report": {
      "flags": [],
-     "availability": "ACTIVE — not on Washington's list (ESPN, 22 Dec)",
-     "role": "22 pass attempts and 6 carries in Week 15, 12.8 points (archive). Burks doubtful; Dyami Brown and McLaurin on IR",
-     "checked": "Commanders list (ESPN 22 Dec); DK Network 22 Dec (Burks 'uphill battle'); CBS Heath 21 Dec: a faller at Minnesota under Brian Flores",
+     "availability": "ACTIVE — full practice Tuesday (elbow/finger, estimate)",
+     "role": "22 attempts and 6 carries in Week 15 (archive); QB19 in a 22-21 loss (Big Lead 22 Dec)",
+     "checked": "SI Commanders–Vikings Tuesday report 22 Dec 23:29Z",
      "verdict": "BENCH",
-     "summary": "Bench for Mendoza: 8.0 points under, with no news to override it."
-    }
+     "summary": "Bench him for Mendoza: 12.3 against 20.3. His receivers are thinning — Diggs and Burks DNP Tuesday."
+    },
+    "notResearched": true
    },
    {
     "playerId": 4242335,
@@ -256,23 +244,23 @@
     "slot": "RB",
     "position": "RB",
     "team": "IND",
-    "detail": "IND · vs CIN · SAT 15:30 · Anthony Richardson",
+    "detail": "IND · vs CIN · SAT 15:30 · Anthony Richardson Sr.",
     "projection": 17.6,
     "tier": "ELITE",
-    "notResearched": true,
     "report": {
      "flags": [
       "ROLE_DOWN",
       "QB_CHANGE"
      ],
-     "availability": "ACTIVE — first on Indianapolis' Week 16 depth chart (Colts.com, 22 Dec)",
-     "role": "73% of the Colts' backfield in Week 15: 11 carries, 5 targets, 9.6 points (archive)",
-     "competition": "Seth McGowan 27%. In six games where McGowan had 5+ carries Taylor was RB20; in the other eight, RB5 (Winks, Yahoo 22 Dec). ROLE_DOWN is McGowan's return, not a demotion",
-     "passer": "Anthony Richardson Sr., first on the depth chart (Colts.com 22 Dec); Steichen says he's 'making great strides' (AP, 21 Dec)",
-     "checked": "Colts.com depth chart 22 Dec; AP via WRAL 21 Dec: eliminated, Steichen insists the goal is to win; Winks 22 Dec",
+     "availability": "ACTIVE — not on Indianapolis' report",
+     "role": "73% of the carries in Week 15 (11). ROLE_DOWN answered: RB20 usage in six games when Seth McGowan gets five or more carries, RB5 otherwise (Winks 22 Dec) — McGowan returned in Week 15",
+     "competition": "Seth McGowan 27% in Week 15, active",
+     "passer": "Anthony Richardson Sr. — starting; 145 yards in Week 15 (Big Lead 22 Dec). QB_CHANGE answered; priced",
+     "checked": "BVM Colts report 22 Dec; Winks 22 Dec; CBS 'stifled by Titans'",
      "verdict": "START",
-     "summary": "RB2 for you. Indianapolis are out of it but say they're playing to win."
-    }
+     "summary": "RB10, nobody close. Week 15's 11 carries came with McGowan back."
+    },
+    "notResearched": true
    },
    {
     "playerId": 4047365,
@@ -283,22 +271,23 @@
     "detail": "GB · @ CHI · FRI 12:00",
     "projection": 15.9,
     "tier": "SOLID",
-    "notResearched": true,
     "report": {
      "flags": [
       "OWN_QUESTIONABLE",
       "ROLE_UP"
      ],
-     "availability": "QUESTIONABLE — limited Tuesday with finger/illness, a walkthrough estimate (Packers.com, 22 Dec). He played Week 15 through the flu: 22 of 29 RB carries (ESPN usage 21 Dec)",
-     "role": "76% of Green Bay's backfield in Week 15: 22 carries, 2 targets, 17.5 points (archive)",
-     "competition": "Chris Brooks 17%. ROLE_UP is the return to a lead workload after Week 9's 15%",
-     "passer": "Jordan Love, not on the report",
-     "checked": "Packers.com first report 22 Dec; ESPN usage 21 Dec; Winks 22 Dec (Green Bay 3.5-point road underdogs)",
+     "availability": "QUESTIONABLE — limited Tuesday (estimate), 'still limited, but not ruled out' (duke.fm 23 Dec 05:25)",
+     "role": "76% of Green Bay's carries in Week 15 (22). ROLE_UP answered: back to his full share after missing time — 18.2 carries and 4.4 targets in five healthy games (Winks 22 Dec)",
+     "competition": "Chris Brooks 17%; MarShawn Lloyd absent since Week 12",
+     "passer": "Jordan Love — healthy, not on the report",
+     "checked": "duke.fm 23 Dec; SI Packers–Bears 21 Dec; Lombardi Ave 23 Dec 11:00Z",
      "verdict": "CONDITIONAL",
      "trigger": "Active at inactives, Fri 25 Dec 10:30 CDMX",
      "fallback": "Rome Odunze",
-     "summary": "FLEX if active. Green Bay report again Wednesday and Thursday."
-    }
+     "summary": "Start if active: RB3 usage in his five healthy games, 18.2 carries a game (Winks). Friday 10:30 CDMX is the check."
+    },
+    "grade": "AVERAGE",
+    "gradeEvidence": "neutral matchup (Winks)"
    },
    {
     "playerId": 4701936,
@@ -309,21 +298,21 @@
     "detail": "GB · @ CHI · FRI 12:00",
     "projection": 16.5,
     "tier": "ELITE",
-    "notResearched": true,
     "report": {
      "flags": [
       "ROLE_DOWN",
       "RIVAL_QUESTIONABLE",
       "VACATED"
      ],
-     "availability": "ACTIVE — not on Green Bay's Tuesday report (Packers.com, 22 Dec)",
-     "role": "16% of Green Bay's targets in Week 15: 5 targets, 4 catches, 8.4 points (archive)",
-     "competition": "Christian Watson limited Tuesday with a quad (Packers.com 22 Dec); if he sits, Golden's share grows. Tucker Kraft on IR since 17 Dec: about 4 targets a week vacated, and priced by now. ROLE_DOWN is two quiet weeks; no reporting found of a role change",
-     "passer": "Jordan Love, not on the report",
-     "checked": "Packers.com report 22 Dec; ESPN list 22 Dec",
+     "availability": "ACTIVE — not on Green Bay's report",
+     "role": "16% of Green Bay's targets in Week 15 (5), 19% in Week 14. ROLE_DOWN answered: no reporting on a role change; both of the last two weeks had Watson at 34–35%",
+     "competition": "RIVAL_QUESTIONABLE answered: Christian Watson added to the report, limited Tuesday with a quad (Lombardi Ave 23 Dec). VACATED answered: Tucker Kraft on IR, ~4 targets a week; ESPN already has Kraft at IR, so it's priced",
+     "passer": "Jordan Love — healthy",
+     "checked": "Lombardi Ave 23 Dec 11:00Z; duke.fm 23 Dec; SI 21 Dec",
      "verdict": "START",
-     "summary": "Your top receiver at 16.5."
-    }
+     "summary": "WR7. Kraft's absence leaves targets; Watson's quad could leave more."
+    },
+    "notResearched": true
    },
    {
     "playerId": 4431299,
@@ -334,19 +323,19 @@
     "detail": "CHI · vs GB · FRI 12:00",
     "projection": 13.3,
     "tier": "SOLID",
-    "notResearched": true,
     "report": {
      "flags": [
       "QB_CHANGE"
      ],
-     "availability": "ACTIVE — not on Chicago's Tuesday report (Packers.com, 22 Dec)",
-     "role": "21% of Chicago's targets in Week 15: 6 targets, 5 catches, 15.2 points (archive); ran 11 more routes than Burden (ESPN usage 21 Dec)",
-     "competition": "Luther Burden III 28%, Kalif Raymond 21%; Loveland limited (knee); Kmet on IR",
-     "passer": "Caleb Williams, not on the report",
-     "checked": "Packers.com report 22 Dec (Bears side); ESPN usage 21 Dec. Two search hits saying Odunze is out were from December 2025 and are discarded",
+     "availability": "ACTIVE — not on Chicago's Tuesday report",
+     "role": "21% of Chicago's targets in Week 15 (6), 24–29% the three weeks before (archive)",
+     "competition": "Luther Burden III 28%, Kalif Raymond 21%; Colston Loveland limited Tuesday (knee)",
+     "passer": "Caleb Williams — back from a hamstring in Week 15 (SI 21 Dec). QB_CHANGE answered",
+     "checked": "Yahoo/Athlon Bears Tuesday report 22 Dec 21:37Z; SI Packers–Bears 21 Dec",
      "verdict": "BENCH",
-     "summary": "Bench for Tuten, 5.0 under. He's also the Friday fallback if Jacobs sits."
-    }
+     "summary": "Bench him for Tuten (+5.0). He's also the Jacobs fallback: same Friday 12:00 kickoff."
+    },
+    "notResearched": true
    },
    {
     "playerId": 4361050,
@@ -354,60 +343,40 @@
     "slot": "TE",
     "position": "TE",
     "team": "NYG",
-    "detail": "NYG · @ DET · MON 19:15 · J.J. McCarthy",
+    "detail": "NYG · @ DET · MON 19:15",
     "projection": 14,
     "tier": "ELITE",
-    "notResearched": true,
     "report": {
      "flags": [
       "QB_CHANGE"
      ],
-     "availability": "ACTIVE — no injury note in the Giants' Week 16 tracker (Giants.com, 22 Dec)",
-     "role": "29% of the Giants' targets in Week 15, but 2 catches for 20 yards on 5 targets, 4.0 points (archive; NBC 20 Dec)",
-     "competition": "Darnell Mooney missed Week 15 (knee) and is still listed out (ESPN 22 Dec); Nabers 47%",
-     "passer": "J.J. McCarthy, named the starter (ClutchPoints, 22 Dec); Jaxson Dart on IR",
-     "checked": "Giants.com tracker 22 Dec; ESPN list 22 Dec; ClutchPoints 22 Dec",
+     "availability": "ACTIVE — not on the Giants' report",
+     "role": "29% of the Giants' targets in Week 15 (5), 34–41% the two weeks before (archive)",
+     "competition": "Malik Nabers 47%; Darnell Mooney (knee) TBD",
+     "passer": "J.J. McCarthy — no change reported. QB_CHANGE answered",
+     "checked": "Giants.com tracker 22 Dec; DK Network 22 Dec: no change",
      "verdict": "START",
-     "summary": "TE3 by projection. Monday night closes the week."
-    }
-   },
-   {
-    "playerId": 4569618,
-    "name": "Garrett Wilson",
-    "slot": "FLEX",
-    "position": "WR",
-    "team": "NYJ",
-    "detail": "NYJ · vs NE · SUN 12:00",
-    "projection": 12.6,
-    "tier": "SOLID",
-    "notResearched": true,
-    "report": {
-     "flags": [],
-     "availability": "ACTIVE — not on the Jets' list (ESPN, 22 Dec)",
-     "role": "35% of the Jets' targets in Week 15: 8 targets, 4 catches, 77 yards and a TD, 17.7 points (archive; JetNation 21 Dec)",
-     "competition": "Kenyon Sadiq 17%, Mason Taylor 13%; Arian Smith on IR",
-     "passer": "Geno Smith — evaluated for a head hit in Week 15, returned to finish (JetNation 21 Dec)",
-     "checked": "Jets list (ESPN 22 Dec); JetNation 21 Dec",
-     "verdict": "BENCH",
-     "summary": "Bench for Pickens: 1.9 under, a coin flip that goes to the projection."
-    }
+     "summary": "TE3, Monday night. Nothing to decide."
+    },
+    "notResearched": true
    },
    {
     "playerId": -16026,
     "name": "Seahawks D/ST",
     "slot": "D/ST",
-    "position": "D/ST",
+    "position": "DST",
     "team": "SEA",
     "detail": "SEA · vs LAR · FRI 19:15",
     "projection": 7.2,
     "tier": "SOLID",
-    "notResearched": true,
     "report": {
-     "availability": "The Rams start Stafford without Puka Nacua or Davante Adams, both on IR (SI, 21 Dec). McVay says Adams 'might not be in the normal snap count' if he plays (DK Network, 22 Dec)",
-     "checked": "SI preview 21 Dec: Seattle −4.5, total 41.5; Rotowire streaming ranks 22 Dec: Seattle 3rd",
+     "flags": [],
+     "availability": "ACTIVE",
+     "checked": "Seahawks.com report 22 Dec (Stafford full); ClutchPoints 22 Dec",
      "verdict": "START",
-     "summary": "Hold. A top-three defence this week by Rotowire's ranks."
-    }
+     "summary": "Hold: 7.2, DST5, against the Saints' 8.5 free agent — 1.3, a coin flip. Seattle rank second in EPA per play."
+    },
+    "notResearched": true
    },
    {
     "playerId": 17372,
@@ -418,18 +387,66 @@
     "detail": "PIT · vs CAR · SUN 12:00",
     "projection": 9.8,
     "tier": "DEPTH",
-    "notResearched": true,
     "report": {
-     "availability": "QUESTIONABLE in ESPN fantasy, OUT on Pittsburgh's ESPN team page with no new comment. Back; inactive Week 15, his first miss. Pittsburgh will check on him Wednesday (PennLive via RotoBaller, 21 Dec)",
-     "checked": "ESPN list 22 Dec; RotoBaller 21 Dec; no Tuesday Steelers update found",
+     "flags": [
+      "OWN_QUESTIONABLE"
+     ],
+     "availability": "QUESTIONABLE — back; inactive Week 15. Pittsburgh check him Wednesday; no Wednesday report yet",
+     "checked": "RotoBaller 21 Dec ('check on Boswell's back Wednesday'); Steelers Depot Dec; no Wednesday report at 13:00Z",
      "verdict": "CONDITIONAL",
-     "trigger": "Full participant Wednesday, and active at Sun 27 Dec 10:30 CDMX",
-     "fallback": "No kicker on the bench: add Matt Gay, or the best free-agent kicker, after Wed 02:00 CDMX",
-     "summary": "Your only kicker, and his back decides Wednesday."
-    }
+     "trigger": "A full practice Wednesday 23 Dec; inactive at Sun 27 Dec 10:30 CDMX also triggers",
+     "fallback": "Matt Gay (free agent — add for Boswell)",
+     "summary": "Start him only if he practises fully Wednesday. Otherwise add Matt Gay (10.7, free agent) for him: nobody on the bench kicks."
+    },
+    "notResearched": true
+   },
+   {
+    "playerId": 4569618,
+    "name": "Garrett Wilson",
+    "slot": "FLEX",
+    "position": "WR",
+    "team": "NYJ",
+    "detail": "NYJ · vs NE · SUN 12:00 · Geno Smith, cleared concussion check",
+    "projection": 12.6,
+    "tier": "SOLID",
+    "report": {
+     "flags": [],
+     "availability": "ACTIVE — not named on the Jets' outlook",
+     "role": "35% of the Jets' targets in Week 15 (8)",
+     "competition": "Kenyon Sadiq 17%, Mason Taylor 13%",
+     "passer": "Geno Smith — cleared a concussion check, expected to start (SI 22 Dec)",
+     "checked": "SI Jets injury outlook 22 Dec: no change",
+     "verdict": "BENCH",
+     "summary": "Bench for Pickens: 12.6 against 14.5 is a coin flip, so it goes to the projection, with no thesis."
+    },
+    "notResearched": true
    }
   ],
   "bench": [
+   {
+    "playerId": 4882093,
+    "name": "Bhayshul Tuten",
+    "slot": "BE",
+    "position": "RB",
+    "team": "JAX",
+    "detail": "JAX · @ DAL · SUN 19:20 · Lawrence questionable, Ewers if not",
+    "projection": 18.3,
+    "tier": "ELITE",
+    "report": {
+     "flags": [
+      "QB_CHANGE"
+     ],
+     "availability": "ACTIVE — not on Jacksonville's report",
+     "role": "54% of Jacksonville's carries in Week 15 (21), most of the goal-line work (Winks)",
+     "competition": "J.K. Dobbins 36%, Chris Rodriguez Jr. 10%",
+     "passer": "QB_CHANGE answered: Lawrence still in protocol, questionable, expected to practise Wednesday and start (Coen 21 Dec); Ewers if not",
+     "checked": "Florida Press 22 Dec (Coen); SI Jaguars–Cowboys 23 Dec 12:30Z; Winks 22 Dec",
+     "verdict": "START",
+     "summary": "Start him at RB, Jacobs to FLEX, Odunze to the bench: +5.0. Dallas allow the second-most to backs."
+    },
+    "grade": "GREAT",
+    "gradeEvidence": "2nd-most to RBs (Winks)"
+   },
    {
     "playerId": 4837248,
     "name": "Fernando Mendoza",
@@ -439,38 +456,16 @@
     "detail": "LV · vs TEN · SUN 15:05",
     "projection": 20.3,
     "tier": "ELITE",
-    "notResearched": true,
     "report": {
      "flags": [],
-     "availability": "ACTIVE — no injury reported",
-     "role": "24 pass attempts and 4 carries in Week 15, 25.5 points (archive)",
-     "checked": "CBS Heath 21 Dec: a riser, with Brock Bowers back to 82.5% of snaps and an implied total of 27 against Tennessee",
+     "availability": "ACTIVE — not on Las Vegas's report",
+     "role": "24 attempts and 4 carries in Week 15, 25.5 points (archive)",
+     "checked": "Yahoo/Big Lead QB column 22 Dec; NFL.com week 16 waivers; Raiders Beat 21 Dec",
      "verdict": "START",
-     "summary": "Start over Daniels: the biggest gap on either roster."
-    }
-   },
-   {
-    "playerId": 4882093,
-    "name": "Bhayshul Tuten",
-    "slot": "BE",
-    "position": "RB",
-    "team": "JAX",
-    "detail": "JAX · @ DAL · SUN 19:20 · Lawrence expected back",
-    "projection": 18.3,
-    "tier": "ELITE",
-    "notResearched": true,
-    "report": {
-     "flags": [
-      "QB_CHANGE"
-     ],
-     "availability": "ACTIVE — not on Jacksonville's list (ESPN, 22 Dec)",
-     "role": "54% of Jacksonville's backfield in Week 15: 21 carries, 2 targets, 13.9 points. He ran ahead of Dobbins and got both inside-the-5 chances (archive; Winks, Yahoo 22 Dec)",
-     "competition": "J.K. Dobbins 36%, Chris Rodriguez Jr. 10%; Rodriguez shares goal-line work (ESPN usage 21 Dec)",
-     "passer": "Trevor Lawrence, expected: Coen 'fully anticipates' him clearing protocol and practising Wednesday (AP via TSN, 22 Dec 16:59Z). Quinn Ewers if not",
-     "checked": "Jaguars list (ESPN 22 Dec); AP/TSN 22 Dec; Winks 22 Dec",
-     "verdict": "START",
-     "summary": "Start him at RB and move Jacobs to the FLEX. That's the first card."
-    }
+     "summary": "Start him over Daniels: 20.3 against 12.3. Tennessee allow the most passing yards and eight QB rushing TDs."
+    },
+    "grade": "GREAT",
+    "gradeEvidence": "most pass yds allowed (Yahoo)"
    },
    {
     "playerId": 4426354,
@@ -481,19 +476,19 @@
     "detail": "DAL · vs JAX · SUN 19:20",
     "projection": 14.5,
     "tier": "SOLID",
-    "notResearched": true,
     "report": {
      "flags": [
       "ROLE_UP"
      ],
-     "availability": "ACTIVE — not on Dallas's list (ESPN, 22 Dec)",
-     "role": "48% of Dallas's targets in Week 15: 11 targets, 5 catches, 14.0 points (archive)",
-     "competition": "Jake Ferguson OUT (ESPN, 20 Dec), so his targets are freed; CeeDee Lamb 17%. ROLE_UP is real",
-     "passer": "Dak Prescott, not on the list",
-     "checked": "Cowboys list (ESPN 22 Dec); CBS 20 Dec: benched for the first series in Week 15 for not meeting team standards, then led Dallas in receiving",
+     "availability": "ACTIVE — not on Dallas's report",
+     "role": "48% of Dallas's targets in Week 15 (11). ROLE_UP answered: CeeDee Lamb had 17% that week but is healthy and named a key player (SI 23 Dec) — expect the share back toward 20–38%",
+     "competition": "CeeDee Lamb active; Jake Ferguson questionable (SI 23 Dec)",
+     "passer": "Dak Prescott — healthy",
+     "checked": "SI Jaguars–Cowboys 23 Dec 12:30Z; DK Network 22 Dec",
      "verdict": "START",
-     "summary": "Start over Wilson. It's a coin flip, so the projection decides."
-    }
+     "summary": "Start him over Wilson: 14.5 against 12.6, a coin flip that goes to the projection."
+    },
+    "notResearched": true
    },
    {
     "playerId": 4711533,
@@ -501,10 +496,9 @@
     "slot": "BE",
     "position": "RB",
     "team": "MIA",
-    "detail": "MIA · vs LAC · SUN 12:00 · QB unsettled",
+    "detail": "MIA · vs LAC · SUN 12:00 · Malik Willis, groin",
     "projection": 13.4,
     "tier": "DEPTH",
-    "notResearched": true,
     "report": {
      "flags": [
       "OWN_QUESTIONABLE",
@@ -512,14 +506,16 @@
       "RIVAL_QUESTIONABLE",
       "QB_CHANGE"
      ],
-     "availability": "QUESTIONABLE in ESPN fantasy, OUT on Miami's ESPN team page with no comment. Inactive the last two games with the ankle (DK Network, 22 Dec)",
-     "role": "No game since Week 13 (7 carries, 64% of the backfield, archive). ROLE_UP is from the weeks before the ankle",
-     "competition": "Jaylen Wright took 69% in Week 15 and is day-to-day with a shoulder (Hafley, DK Network 22 Dec). If Wright sits too, Kaytron Allen (31%) leads",
-     "passer": "Unsettled: Malik Willis came off IR for Week 15 with a groin, and no Week 16 starter has been named",
-     "checked": "DK Network 22 Dec; ESPN list 22 Dec; Phin Phanatic 20 Dec. Miami's first practice is Wednesday",
+     "availability": "QUESTIONABLE — ankle; inactive Weeks 14–15; Miami TBD, first practice Wednesday",
+     "role": "ROLE_UP answered: his last share (64%, Week 13) predates the ankle",
+     "competition": "RIVAL_QUESTIONABLE answered: Jaylen Wright day-to-day with a shoulder (Hafley 21 Dec); Kaytron Allen 31%",
+     "passer": "Malik Willis — groin, not close to 100% (Winks 22 Dec). QB_CHANGE answered",
+     "checked": "Rotowire 21 Dec; DK Network 22 Dec; Winks 22 Dec. No Wednesday report at 13:00Z",
      "verdict": "BENCH",
-     "summary": "Bench. Not the Jacobs fallback while Miami list him out."
-    }
+     "summary": "Bench. If he doesn't practise fully Wednesday, swap him for Braelon Allen (free agent)."
+    },
+    "grade": "GREAT",
+    "gradeEvidence": "4th-worst vs RBs (Winks)"
    },
    {
     "playerId": 4428331,
@@ -530,17 +526,17 @@
     "detail": "KC · vs SF · SUN 15:25",
     "projection": 8.8,
     "tier": "DEPTH",
-    "notResearched": true,
     "report": {
      "flags": [],
-     "availability": "ACTIVE — not on Kansas City's list (ESPN, 22 Dec)",
-     "role": "18% of Kansas City's targets in Week 15: 4 targets, 2 catches, 2.7 points (archive)",
-     "competition": "Travis Kelce 36%; Tyquan Thornton and Jalen Royals on IR",
-     "passer": "Patrick Mahomes. Not on the list, but he dealt with hamstring pain last week (Bolavip, 22 Dec), and his projection fell 16.2 → 15.0 today",
-     "checked": "Chiefs list (ESPN 22 Dec); Bolavip 22 Dec",
+     "availability": "ACTIVE — not on Kansas City's report",
+     "role": "18% of Kansas City's targets in Week 15 (4); 2 catches for 7 yards (NBC)",
+     "competition": "Travis Kelce 36%, Josh Downs 9%; both active",
+     "passer": "Patrick Mahomes — healthy; 'sit' in the Big Lead column 22 Dec",
+     "checked": "NBC 22 Dec (Week 15 recap); DK Network 22 Dec: no change",
      "verdict": "BENCH",
-     "summary": "Fifth receiver."
-    }
+     "summary": "Bench: 'shaky FLEX status' since Josh Downs's role grew (NBC 22 Dec)."
+    },
+    "notResearched": true
    }
   ]
  },
@@ -550,101 +546,78 @@
    "playerId": 4431353,
    "name": "Xavier Restrepo",
    "positionTeam": "WR · TEN",
-   "ownership": "0.9% owned",
+   "ownership": "4.0% owned",
    "tier": "DEPTH",
-   "lead": "Tennessee's slot starter, and 2.3 more than Rice.",
+   "lead": "Tennessee's rising slot receiver, and 2.3 more than Rice.",
    "case": [
     {
      "label": "The role",
-     "body": "89 routes and 21 targets over three games (Yahoo, 22 Dec). Carnell Tate is week-to-week with a low-grade ankle sprain (ESPN, 21 Dec)."
+     "body": "Best game of the season, 8 catches on 10 targets; volume rising (NFL.com). 31% of Tennessee's targets in Week 15 (archive)."
     },
     {
-     "label": "The number that kills it",
-     "body": "11.1 projected: your sixth receiver. Rice's seat is the bench, so swapping them changes nothing this week."
+     "label": "The matchup",
+     "body": "Las Vegas allow the most yards per reception and TDs to receivers (NFL.com)."
     },
     {
      "label": "What would change it",
-     "body": "Golden or Pickens on a Wednesday report. Then add him after Wed 02:00 CDMX as a free agent, for Rice. Never by claim."
+     "body": "One of Golden, Pickens or Wilson ruled out. Then he's a free-agent add for Rice."
     }
    ],
-   "sources": "Yahoo · ESPN"
+   "sources": "NFL.com · ESPN archive"
   }
  ],
  "doNotChase": [
   {
-   "playerId": 3116389,
-   "name": "Samaje Perine",
-   "positionTeam": "RB · CIN",
-   "ownership": "+0.00 owned",
-   "tier": "DEPTH",
-   "lead": "His 15.2 assumes Chase Brown sits, and Zac Taylor says Brown 'has a shot'.",
-   "case": [
-    {
-     "label": "The role",
-     "body": "If Brown misses, Perine takes most of the rushing work (WLWT, 22 Dec). His projection jumped from 7.0 to 15.2 today, and Brown's went to 0."
-    },
-    {
-     "label": "The number that kills it",
-     "body": "Taylor said Tuesday that Brown 'has a shot' to play Saturday (Cincinnati Enquirer via CBS, 22 Dec 18:04Z). A claim would drop you to last in a priority that never resets, for a back who may share the job."
-    },
-    {
-     "label": "What would change it",
-     "body": "Brown ruled out, and Perine still a free agent after Wed 02:00 CDMX with Jacobs doubtful. Then he's the better cover than Allen."
-    }
-   ],
-   "sources": "WLWT · CBS (Cincinnati Enquirer)"
-  },
-  {
    "playerId": 4431459,
    "name": "Tyler Warren",
    "positionTeam": "TE · IND",
-   "ownership": "-0.06 owned",
+   "ownership": "-0.01 owned",
    "tier": "DEPTH",
-   "lead": "92% rostered elsewhere and somehow on your wire. He still has no seat on your roster.",
+   "lead": "A real role, and no seat on your roster.",
    "case": [
     {
      "label": "The role",
-     "body": "17 of 25 targets in Richardson's three starts, and routes on 33 of 34 dropbacks against Tennessee (ESPN usage, 21 Dec). First on the Colts' depth chart (22 Dec)."
+     "body": "25 targets in three games with Richardson; 8 of 10 in Week 15 (Rotowire, 20 Dec)."
     },
     {
      "label": "The number that kills it",
-     "body": "10.2 projected, under Likely's 14.0 at TE and every FLEX option. A claim would drop you to last in a priority that never resets."
+     "body": "He'd sit behind Likely at TE, and the FLEX already has Jacobs at 15.9."
     },
     {
      "label": "What would change it",
-     "body": "Likely hurt on a Wednesday report."
+     "body": "Likely ruled out."
     }
    ],
-   "sources": "ESPN usage · Colts.com"
+   "sources": "Rotowire"
   },
   {
    "playerId": 4038941,
    "name": "Justin Herbert",
    "positionTeam": "QB · LAC",
-   "ownership": "+0.02 owned",
+   "ownership": "+3.26 owned",
    "tier": "DEPTH",
    "lead": "A good passer playing Miami, and you already have two starting quarterbacks.",
    "case": [
     {
      "label": "The role",
-     "body": "A two-game breakout; Quentin Johnston has 16 targets, 11 catches and 198 yards over those games (Yahoo, 22 Dec)."
+     "body": "Multiple TD passes in three of his last four (NFL.com); Quentin Johnston's 17 targets since the coordinator change."
     },
     {
      "label": "The number that kills it",
-     "body": "16.0 projected, under Mendoza's 20.3."
+     "body": "Mendoza projects 20.3. A third quarterback is a wasted seat."
     },
     {
      "label": "What would change it",
-     "body": "Mendoza on the injury report."
+     "body": "Mendoza ruled out."
     }
    ],
-   "sources": "Yahoo"
+   "sources": "NFL.com"
   }
  ],
  "waiverAnalysis": {
   "verdict": "QUESTIONS",
   "weeks": 15,
-  "summary": "Fifteen weeks of data. Four receivers beat Rice, your weakest movable player, on usage, and none has a seat. Braelon Allen and Justice Hill drop out of this section: the tool now finds every rostered back inside the top 24, so none is movable. Allen's case lives on the Do-first card instead.",
+  "summary": "Fifteen weeks of data. Four receivers beat Rice, your weakest movable player, on usage, and none has a seat. All four are WATCH.",
   "rising": [
    {
     "playerId": 4431353,
@@ -657,9 +630,9 @@
     ],
     "ppg": 7.4,
     "trend": 12.0,
-    "roleReason": "Tennessee's starting slot receiver: 89 routes and 21 targets over three games (Yahoo, 22 Dec), with Carnell Tate week-to-week (ESPN, 21 Dec)",
+    "roleReason": "Tennessee's starting slot receiver: best game of the season, 8 of 10 targets (NFL.com week 16); Carnell Tate week-to-week (ESPN 21 Dec, carried)",
     "action": "WATCH — free agent only, and only if a receiver is hurt",
-    "sources": "Yahoo · ESPN"
+    "sources": "NFL.com · ESPN"
    },
    {
     "playerId": 4429205,
@@ -672,7 +645,7 @@
     ],
     "ppg": 6.7,
     "trend": 11.5,
-    "roleReason": "Minnesota's No. 2 behind Jefferson, and Hockenson was limited Tuesday with a chest injury (Vikings.com, 22 Dec), which could free targets",
+    "roleReason": "Minnesota's No. 2 behind Jefferson; Hockenson limited Tuesday with a chest injury (Vikings.com 22 Dec), Cousins starting",
     "action": "WATCH — 11.3 projected, sixth receiver at best",
     "sources": "Vikings.com"
    },
@@ -685,7 +658,7 @@
     ],
     "ppg": 7.6,
     "trend": 13.5,
-    "roleReason": "26% of Pittsburgh's targets in Week 15 (archive), but rookie Will Howard makes his first start (Pelissero, 21 Dec)",
+    "roleReason": "26% of Pittsburgh's targets in Week 15 (archive), with rookie Will Howard's first start (ESPN 21 Dec); no current role reporting found",
     "action": "WATCH — free agent, no route into your lineup",
     "sources": "NBC · ESPN archive"
    },
@@ -699,9 +672,10 @@
     ],
     "ppg": 6.7,
     "trend": 4.5,
-    "roleReason": "16 targets, 11 catches and 198 yards in two games under the new coordinator; Tre' Harris out (Yahoo, 22 Dec; ESPN)",
+    "roleReason": "11 catches, 198 yards, a TD on 17 targets since Mike McDaniel's firing (NFL.com week 16)",
     "action": "WATCH — free agent, no route into your lineup",
-    "sources": "Yahoo · ESPN"
+    "sources": "NFL.com",
+    "playerId": 4429025
    }
   ],
   "falling": []
@@ -741,31 +715,27 @@
  "cannotSee": [
   {
    "label": "Next week",
-   "body": "The file carries no bracket. Whether Bloodsports play Week 17 is unknown, which is also why IPADE priority isn't worth spending now."
+   "body": "The file carries no bracket. Whether Bloodsports play a Week 17 is unknown, which is also why IPADE priority isn't worth spending now."
   },
   {
-   "label": "Practice reports",
-   "body": "Green Bay and Chicago reported Tuesday, and those were walkthrough estimates. Pittsburgh (Boswell) and Miami (Gordon) start Wednesday, after waivers process."
-  },
-  {
-   "label": "Rival claims",
-   "body": "The file never shows other managers' pending claims. Bloodsports are 8th in priority, so seven teams get Gay, Allen or Perine before you if they claim them."
-  },
-  {
-   "label": "Matchup grades",
-   "body": "No position defence was researched, so every row is flagged not researched."
+   "label": "Wednesday practice",
+   "body": "At 13:00 UTC no Wednesday report exists. Boswell's back and Gordon's ankle — the triggers for both fallback cards — resolve later today."
   },
   {
    "label": "Lawrence",
-   "body": "Coen expects him to clear protocol (AP, 22 Dec), but he hasn't yet, and the file can't say whether Tuten's projection assumes him."
+   "body": "Still in protocol, questionable (SI, 23 Dec). The file can't say whether Tuten's projection assumes him."
   },
   {
-   "label": "Miami's quarterback",
-   "body": "Malik Willis came off IR for Week 15 with a groin, and nobody has named the Week 16 starter. It matters for Gordon only if he plays."
+   "label": "Matchup grades",
+   "body": "Graded only where a source gave the defence's rank: Dallas and the Chargers against backs, Tennessee against quarterbacks, Chicago 'neutral' against backs. Everything else is not researched."
   },
   {
    "label": "Stale sources discarded",
-   "body": "Search hits saying Odunze and Burden were out came from December 2025 (Yahoo, SI). They are not used: Odunze is not on Chicago's 2026 Tuesday report."
+   "body": "Bears–Packers results from December 2025 (Odunze foot, Watson chest) came back first and aren't used: Odunze isn't on Chicago's 2026 Tuesday report."
+  },
+  {
+   "label": "Rival claims",
+   "body": "Never visible. Maye-day claimed Samaje Perine at 08:57 UTC, so he's gone from Do not chase."
   },
   {
    "label": "Trades",
