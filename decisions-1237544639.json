@@ -1,1 +1,281 @@
-{"leagueId":"1237544639","updatedAt":"2026-12-24T13:15:46Z","open":[{"id":"chem-runbook-seasonproj-stale-2026-09-23","at":"2026-09-23T13:05:00Z","week":3,"kind":"HOLD","source":"assistant","playerName":"Process - RUNBOOK KNOWN LIMITATIONS is stale on seasonProj","thesis":"Split out of the validator-drift thesis, which was closed today on its validator half. RUNBOOK.md KNOWN LIMITATIONS still reads 'seasonProj is assumed live, not proven ... if two snapshots days apart show identical numbers, it is a preseason artifact.' That is settled and settled the other way: chem-seasonproj-live-2026-09-21 proved the field recomputes after each slate by diffing two commits, 245 of 250 season projections changed. A run that follows the runbook literally here will under-trust a live field. The REAL limitation, observed again today, is different and narrower: seasonProj does not price AVAILABILITY. Josh Jacobs reads 167.6 on the commissioner's exempt list; Jaxson Dart reads 238.5 in IPADE and 256.2 in Chem with a possibly season-ending knee; meanwhile Pacheco, Tank Dell and Stribling are correctly zeroed, so the behaviour is inconsistent rather than frozen. || [earlier review notes folded 2026-12-20; folds also noted 2026-11-15, 2026-11-21, 2026-11-28, 2026-12-03, 2026-12-10 and 2026-12-13; every review 12-20 Dec was UNRESOLVED, outcomes preserved in the closed list] || REVIEWED 2026-12-20T22:40:00Z (Sunday 16:00 CDMX run, 22:09Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj not re-diffed (one snapshot). || REVIEWED 2026-12-21T13:08:00Z (Monday 07:00 CDMX run, 12:54Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj re-diffed in the Chem file, 18 Dec 12:52Z against 21 Dec 12:54Z: 137 of 138 rostered players changed, so the field is live again. || REVIEWED 2026-12-21T22:30:00Z (Monday 16:00 CDMX run, 22:09Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj re-diffed in the Chem file, 21 Dec 12:54Z against 22:09Z: 128 of 140 rostered players changed while weekly proj changed for 0, so the field is live. || REVIEWED 2026-12-22T13:40:00Z (Tuesday 07:00 CDMX run, 12:54Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj re-diffed in the Chem file, 21 Dec 21:09Z against 22 Dec 12:54Z: 14 of 140 rostered players changed while weekly proj changed for 133 as the week rolled to 16, so the field still moves, but slowly. || REVIEWED 2026-12-22T22:27:45Z (Tuesday 16:00 CDMX run, 22:09Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj re-diffed in the Chem file, 22 Dec 12:54Z against 22:09Z: 46 of 140 rostered players changed while weekly proj changed for 31 (Chase Brown 15.1 -> 0 and Samaje Perine 7.0 -> 15.2 priced intraday), so the field is live. || REVIEWED 2026-12-23T13:14:36Z (Wednesday 07:00 CDMX run, 12:54Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj not re-diffed (depth-1 clone, one snapshot). || REVIEWED 2026-12-23T22:45:00Z (Wednesday 16:00 CDMX run, 22:09Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj not re-diffed (depth-1 clone, one snapshot). || REVIEWED 2026-12-24T13:15:46Z (Thursday 07:00 CDMX run, 12:54Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj re-diffed in the Chem file, 23 Dec 22:09Z against 24 Dec 12:54Z: 10 of 139 rostered players changed while weekly proj changed for 10 (Emanuel Wilson 7.3 -> 13.3 and Charbonnet 15.7 -> 0 priced overnight), so the field is live.","falsifiedIf":"RUNBOOK.md KNOWN LIMITATIONS being rewritten to say seasonProj is live but does not reflect availability. Or a future two-snapshot diff showing season projections identical across days, which would reinstate the runbook's original claim and close this WRONG.","reviewAfterWeek":5},{"id":"chem-w16-warren-over-hill-2026-12-22","at":"2026-12-22T13:40:00Z","week":16,"kind":"LINEUP","source":"assistant","playerId":4569987,"playerName":"Jaylen Warren","gaveUpName":"Justice Hill","thesis":"Projection lineup: Warren 14.1 over Hill 10.1, a 4.0 gap labelled PROJECTION by lineup_check.py. Will Howard's first start (Rudolph hamstring, ESPN 21 Dec) and Brissett for Baltimore were both known before the Week 16 numbers posted, so both are priced. Second test of the pairing after the Week 15 loss (chem-w15-warren-over-hill closed WRONG). || REVIEWED 2026-12-22T22:27:45Z (Tuesday 16:00 CDMX run, 22:09Z snapshot): HELD. Still 14.1 vs 10.1, PROJECTION. Brissett confirmed by Minter (NBC 22 Dec 20:56Z) and Howard's first start (Pelissero 21 Dec), both priced. Winks (Yahoo 22 Dec) argues against Warren on six weeks of under-expectation usage; under the backtest that is not a reason to override. Not yet executed by the owner. || REVIEWED 2026-12-23T13:14:36Z (Wednesday 07:00 CDMX run, 12:54Z snapshot): HELD. Still 14.1 vs 10.1, PROJECTION. Howard's first start (ESPN 21 Dec) and Brissett (Minter 22 Dec) priced. Winks (Yahoo 22 Dec): Warren under expectation six straight with Dowdle cutting in, Carolina 3rd-most to RBs; not a reason to override. Still not executed. || REVIEWED 2026-12-23T22:45:00Z (Wednesday 16:00 CDMX run, 22:09Z snapshot): HELD. Still 14.1 vs 10.1, PROJECTION. Howard's first start (NBC 21 Dec) and Brissett (Minter via NBC 22 Dec) priced; Pittsburgh's Wednesday report not retrievable. Still not executed. || REVIEWED 2026-12-24T13:15:46Z (Thursday 07:00 CDMX run, 12:54Z snapshot): HELD. Still 14.1 vs 10.1, PROJECTION. Warren off Pittsburgh's Wednesday report; Howard starts with Rudolph out multiple weeks (Steelers.com 23 Dec); Brissett starts (DK Network 22 Dec): all priced. Hill's role is real (46% of snaps, 18 routes to Henry's 15, 7 targets in Week 15; Draft Sharks 21 Dec), which is not a reason to override. Still not executed.","falsifiedIf":"Hill outscores Warren in Week 16 (archive). That would be the pairing's second loss, which closes it under two strikes.","reviewAfterWeek":16}],"closed":[{"id":"chem-contingency-w11-likely-okonkwo-2026-11-20","at":"2026-11-22T22:55:00Z","outcome":"EXPIRED","summary":"Not triggered: Likely was active, listed in the Giants' starting lineup (Rotowire JAX-NYG inactives, 22 Nov). Untested, as its own falsifier said."},{"id":"chem-lineup-w11-tuten-conditional-flex-2026-11-18","at":"2026-11-24T13:55:00Z","outcome":"WRONG","summary":"Falsified: Tuten active, 8.3; Diggs 8.5 (archive Week 11, both final). The first clause fired by 0.2. Tuten played hurt and limped off (NBC 23 Nov); the start was the projection call (17.0 vs 13.0), graded on the outcome."},{"id":"chem-owner-add-ayomanor-drop-boston-2026-11-19","closedAt":"2026-11-29T22:40:00Z","outcome":"WRONG","playerName":"Elic Ayomanor","summary":"Falsified on the Tate clause: with Tate back, Ayomanor drew 3 of 25 (Week 11) and 4 of 31 (Week 12) Tennessee pool targets, under 15% twice (archive); Tate caught 8 for 141 today (NerdSports). The owner dropped Ayomanor for Justice Hill at 16:33Z."},{"id":"chem-lineup-w12-tuten-conditional-2026-11-24","closedAt":"2026-11-29T22:40:00Z","outcome":"RIGHT","playerName":"Bhayshul Tuten","summary":"Tuten inactive; the fallback (Gordon to RB, Diggs to FLEX) was made at 16:33Z, before the 18:00Z lock, so the seat did not score zero (Diggs 8.5 live, archive). Diggs over Etienne (11.9) was a 0.6 coin flip with no thesis."},{"id":"chem-lineup-w12-likely-conditional-2026-11-25","closedAt":"2026-11-29T22:40:00Z","outcome":"EXPIRED","playerName":"Isaiah Likely","summary":"Not triggered: Likely was active and played (1 catch, 30 yards; Yahoo 29 Nov). Untested, as its own falsifier said."},{"id":"chem-owner-add-waddle-drop-allgeier-2026-11-15","closedAt":"2026-11-30T13:15:00Z","outcome":"WRONG","playerName":"Jaylen Waddle","summary":"Falsified on strike two: Week 10 Waddle bye (0.0) vs Allgeier 1.4; Week 12 Allgeier 16.6 vs Waddle 10.3 (archive, both final). Allgeier's 21 carries came after Bam Knight left at halftime with a back injury (ESPN recap 29 Nov) — the falsifier fired as written, so WRONG, not EXPIRED."},{"id":"chem-owner-add-chargers-dst-drop-steelers-dst-2026-11-25","closedAt":"2026-11-30T13:15:00Z","outcome":"WRONG","playerName":"Chargers D/ST","summary":"Falsified: Steelers D/ST 27, Chargers D/ST 0 (archive Week 12, both final). Uiagalelei fumbled four times in his first start and New England won 35-10 (Yahoo 30 Nov). Cost 27 points; the game was lost by 60.2."},{"id":"chem-lineup-w13-tuten-conditional-2026-12-01","at":"2026-12-02T22:23:19Z","kind":"LINEUP","playerName":"Bhayshul Tuten","outcome":"EXPIRED","summary":"Superseded before kickoff, never tested: Tuten DNP Wednesday and Coen says he won't practise much (NBC 21:21Z 2 Dec), so the 16:00 run replaced 'start Tuten with a fallback' by 'bench Tuten, start Warren now' (chem-lineup-w13-bench-tuten-start-warren-2026-12-02)."},{"id":"chem-w13-etienne-personal-2026-12-03","at":"2026-12-04T22:45:00Z","kind":"LINEUP","playerName":"Travis Etienne Jr.","outcome":"EXPIRED","summary":"Not triggered, never tested: Etienne returned in full Friday with no game status (Packers.com final report 4 Dec; Rotowire 11:13). The contingency card was withdrawn at the 16:00 run."},{"id":"chem-w13-warren-personal-2026-12-03","at":"2026-12-04T22:45:00Z","kind":"LINEUP","playerName":"Jaylen Warren","outcome":"EXPIRED","summary":"Not triggered, never tested: Warren practised in full Friday with no game status (Steelers Depot 20:04Z 4 Dec). The contingency card was withdrawn at the 16:00 run."},{"id":"chem-owner-add-vaki-drop-metcalf-2026-12-02","closedAt":"2026-12-05T22:45:00Z","outcome":"CHURN","summary":"The owner dropped Vaki for J.K. Dobbins at 18:11Z 5 Dec, three days after adding him for Metcalf: the seat changed hands twice inside seven days (STRATEGY §3). The Metcalf-vs-Vaki falsifier was never tested — no Week 13 game had been played by either."},{"id":"chem-w13-wilson-bye-2026-11-30","at":"2026-11-30T13:15:00Z","kind":"LINEUP","playerName":"Garrett Wilson","closedAt":"2026-12-06T22:30:00Z","outcome":"RIGHT","summary":"Wilson benched for the Jets' bye and the seat filled (lineup as set = projection lineup); the falsifier, a 0.0 seat, could not fire (league file 22:06Z)."},{"id":"chem-lineup-w13-gordon-flex-waddle-2026-12-03","at":"2026-12-03T13:20:00Z","kind":"LINEUP","playerName":"Ollie Gordon II","closedAt":"2026-12-06T22:30:00Z","outcome":"EXPIRED","summary":"Never tested: Gordon was active (5.6 live at 22:06Z, archive), so the Waddle cover was never needed."},{"id":"chem-lineup-w13-bench-tuten-start-warren-2026-12-02","at":"2026-12-02T22:23:19Z","kind":"LINEUP","playerName":"Jaylen Warren","closedAt":"2026-12-07T13:15:49Z","outcome":"RIGHT","summary":"Tuten did not play (Jaguars.com 4 Dec ruled out); Warren 11.7 (archive, week-13-live 12:06Z). The falsifier (Tuten active and outscoring Warren) could not fire; the outcome favours the call."},{"id":"chem-add-bucs-dst-drop-chargers-dst-2026-12-01","at":"2026-12-01T13:30:00Z","kind":"ADD","playerName":"Buccaneers D/ST","closedAt":"2026-12-07T13:15:49Z","outcome":"RIGHT","summary":"Archive Week 13: Chargers D/ST 5; Broncos D/ST (the defence the owner actually added) 8; Buccaneers (recommended) 10. Whichever defence is graded, it outscored the Chargers — falsifier did not fire."},{"id":"chem-w13-warren-inactive-dowdle-2026-12-06","at":"2026-12-06T22:30:00Z","kind":"LINEUP","playerName":"Rico Dowdle","closedAt":"2026-12-07T13:15:49Z","outcome":"EXPIRED","summary":"Never triggered: Warren was active and played (11.7, archive). Untested, not right. Dowdle then left the game with a concussion (NBC 02:48Z 7 Dec)."},{"id":"chem-w14-drop-dobbins-if-unsigned-2026-12-05","at":"2026-12-05T22:45:00Z","kind":"DROP","playerName":"J.K. Dobbins","closedAt":"2026-12-07T22:45:00Z","outcome":"EXPIRED","summary":"Never triggered: Jacksonville signed Dobbins Monday (NFL.com; CBS 16:34Z), before Week 14 opened. The WHEN_UNLOCKED card was withdrawn at the 16:00 run."},{"id":"chem-w14-tuten-saturday-contingency-2026-12-09","closedAt":"2026-12-11T13:50:00Z","outcome":"EXPIRED","summary":"Superseded before its trigger, never tested: the owner moved Justice Hill into Tuten's seat at 10:59Z Friday, before Saturday's report. Tuten then practised (limited) Thursday per the official report while ESPN cut him to 0.0. Replaced by chem-w14-tuten-saturday-return-2026-12-11."},{"id":"chem-owner-add-hill-drop-ayomanor-2026-11-29","closedAt":"2026-12-13T22:19:40Z","week":12,"kind":"ADD","playerName":"Justice Hill","outcome":"RIGHT","summary":"Hill 12.9 vs Ayomanor 7.9 in Week 14 (archive); Hill won two of Weeks 12-14, so the falsifier (Ayomanor wins two) did not fire."},{"id":"chem-w14-wilson-over-diggs-2026-12-08","closedAt":"2026-12-13T22:19:40Z","week":14,"kind":"LINEUP","playerName":"Garrett Wilson","outcome":"RIGHT","summary":"Wilson 9.6, Diggs 8.8 (archive)."},{"id":"chem-owner-claim-bears-dst-drop-broncos-dst-2026-12-09","closedAt":"2026-12-13T22:19:40Z","week":14,"kind":"CLAIM","playerName":"Bears D/ST","outcome":"RIGHT","summary":"Bears D/ST 2, Broncos D/ST 1 (archive) — right by one point; neither was a good week."},{"id":"chem-w14-tuten-saturday-return-2026-12-11","closedAt":"2026-12-13T22:19:40Z","week":14,"kind":"LINEUP","playerName":"Bhayshul Tuten","outcome":"EXPIRED","summary":"Untested: ESPN restored Tuten only at 20:37Z, after Hill's seat locked at 18:00Z, and to 12.4 — exactly 2.0, not more than 2, above Hill's 10.4. Never fired."},{"id":"chem-w14-add-sampson-drop-gordon-2026-12-11","closedAt":"2026-12-13T22:19:40Z","week":14,"kind":"ADD","playerName":"Dylan Sampson","outcome":"RIGHT","summary":"Not executed by the owner. Sampson 16.1 vs Diggs 8.8 (archive) — the falsifier did not fire; in Hill's seat (12.9) it was worth +3.2. Graded on outcome, unexecuted."},{"id":"chem-owner-add-dobbins-drop-vaki-2026-12-05","at":"2026-12-05T22:45:00Z","week":13,"kind":"ADD","playerName":"J.K. Dobbins","closedAt":"2026-12-15T13:25:00Z","outcome":"RIGHT","summary":"Dobbins 10.7, Vaki 6.4 in Week 14 (archive). Neither falsifier fired; the owner dropped Dobbins before his debut, so the right add bought nothing."},{"id":"chem-owner-add-strange-drop-dobbins-2026-12-14","at":"2026-12-14T22:20:00Z","week":14,"kind":"ADD","playerName":"Brenton Strange","closedAt":"2026-12-15T13:25:00Z","outcome":"WRONG","summary":"The falsifier fired: Dobbins 10.7, Strange 0.0 on one target (archive). Strange has no seat in Chem (TE behind Likely, RB/WR FLEX)."},{"id":"chem-w15-claim-49ers-dst-2026-12-15","closedAt":"2026-12-16T13:15:00Z","outcome":"EXPIRED","summary":"Never tested as a claim: no claim was placed and the 49ers cleared to FREEAGENT at 08:10Z. Same thesis carried as a free-agent add, chem-w15-add-49ers-dst-2026-12-16.","playerName":"49ers D/ST","kind":"CLAIM","week":15},{"id":"chem-w15-warren-over-hill-2026-12-15","closedAt":"2026-12-20T22:40:00Z","outcome":"WRONG","summary":"The falsifier fired: Hill 13.0, Warren 4.9 in Week 15 (archive), a 13-13 tie. Never executed by the owner, so the lineup as set gained 8.1; the projection call lost.","playerName":"Jaylen Warren","kind":"LINEUP","week":15},{"id":"chem-w15-add-49ers-dst-2026-12-16","closedAt":"2026-12-20T22:40:00Z","outcome":"RIGHT","summary":"49ers D/ST 9, Bears D/ST 4 in Week 15 (archive). Not executed (Guillo-tinas added the 49ers); the falsifier did not fire.","playerName":"49ers D/ST","kind":"ADD","week":15},{"id":"chem-w15-add-bucs-dst-2026-12-17","closedAt":"2026-12-20T22:40:00Z","outcome":"RIGHT","summary":"Buccaneers D/ST 5, Bears D/ST 4 in Week 15 (archive) — right by one point in a 32-20 loss to New Orleans. Not executed.","playerName":"Buccaneers D/ST","kind":"ADD","week":15},{"id":"chem-w15-claim-sanders-k-2026-12-15","at":"2026-12-15T13:25:00Z","week":15,"kind":"CLAIM","playerName":"Jason Sanders","closedAt":"2026-12-21T13:08:00Z","outcome":"RIGHT","summary":"Sanders 9, Fairbairn 6 in Week 15 (archive). Not executed (Talla Metralla had him); three points would not have closed a 13.66 loss."}],"note":"2026-12-21T13:08:00Z (Monday 07:00 CDMX run, 12:54Z snapshot): Week 15 graded final. Chem lost 124.94-138.60 with zero points left on the bench. Sanders claim RIGHT (unexecuted). No new recommendation."}
+{
+  "leagueId": "1237544639",
+  "updatedAt": "2026-12-24T22:40:00Z",
+  "open": [
+    {
+      "id": "chem-runbook-seasonproj-stale-2026-09-23",
+      "at": "2026-09-23T13:05:00Z",
+      "week": 3,
+      "kind": "HOLD",
+      "source": "assistant",
+      "playerName": "Process - RUNBOOK KNOWN LIMITATIONS is stale on seasonProj",
+      "thesis": "Split out of the validator-drift thesis, which was closed today on its validator half. RUNBOOK.md KNOWN LIMITATIONS still reads 'seasonProj is assumed live, not proven ... if two snapshots days apart show identical numbers, it is a preseason artifact.' That is settled and settled the other way: chem-seasonproj-live-2026-09-21 proved the field recomputes after each slate by diffing two commits, 245 of 250 season projections changed. A run that follows the runbook literally here will under-trust a live field. The REAL limitation, observed again today, is different and narrower: seasonProj does not price AVAILABILITY. Josh Jacobs reads 167.6 on the commissioner's exempt list; Jaxson Dart reads 238.5 in IPADE and 256.2 in Chem with a possibly season-ending knee; meanwhile Pacheco, Tank Dell and Stribling are correctly zeroed, so the behaviour is inconsistent rather than frozen. || [earlier review notes folded 2026-12-20; folds also noted 2026-11-15, 2026-11-21, 2026-11-28, 2026-12-03, 2026-12-10 and 2026-12-13; every review 12-20 Dec was UNRESOLVED, outcomes preserved in the closed list] || REVIEWED 2026-12-20T22:40:00Z (Sunday 16:00 CDMX run, 22:09Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj not re-diffed (one snapshot). || REVIEWED 2026-12-21T13:08:00Z (Monday 07:00 CDMX run, 12:54Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj re-diffed in the Chem file, 18 Dec 12:52Z against 21 Dec 12:54Z: 137 of 138 rostered players changed, so the field is live again. || REVIEWED 2026-12-21T22:30:00Z (Monday 16:00 CDMX run, 22:09Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj re-diffed in the Chem file, 21 Dec 12:54Z against 22:09Z: 128 of 140 rostered players changed while weekly proj changed for 0, so the field is live. || REVIEWED 2026-12-22T13:40:00Z (Tuesday 07:00 CDMX run, 12:54Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj re-diffed in the Chem file, 21 Dec 21:09Z against 22 Dec 12:54Z: 14 of 140 rostered players changed while weekly proj changed for 133 as the week rolled to 16, so the field still moves, but slowly. || REVIEWED 2026-12-22T22:27:45Z (Tuesday 16:00 CDMX run, 22:09Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj re-diffed in the Chem file, 22 Dec 12:54Z against 22:09Z: 46 of 140 rostered players changed while weekly proj changed for 31 (Chase Brown 15.1 -> 0 and Samaje Perine 7.0 -> 15.2 priced intraday), so the field is live. || REVIEWED 2026-12-23T13:14:36Z (Wednesday 07:00 CDMX run, 12:54Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj not re-diffed (depth-1 clone, one snapshot). || REVIEWED 2026-12-23T22:45:00Z (Wednesday 16:00 CDMX run, 22:09Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj not re-diffed (depth-1 clone, one snapshot). || REVIEWED 2026-12-24T13:15:46Z (Thursday 07:00 CDMX run, 12:54Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj re-diffed in the Chem file, 23 Dec 22:09Z against 24 Dec 12:54Z: 10 of 139 rostered players changed while weekly proj changed for 10 (Emanuel Wilson 7.3 -> 13.3 and Charbonnet 15.7 -> 0 priced overnight), so the field is live. || REVIEWED 2026-12-24T22:40:00Z (Thursday 16:00 CDMX run, 22:09Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj re-diffed in the Chem file, 24 Dec 12:54Z against 22:09Z: 7 of 140 rostered players changed while weekly proj changed for 10 (Fairbairn 9.6 -> 8.9), so the field is live.",
+      "falsifiedIf": "RUNBOOK.md KNOWN LIMITATIONS being rewritten to say seasonProj is live but does not reflect availability. Or a future two-snapshot diff showing season projections identical across days, which would reinstate the runbook's original claim and close this WRONG.",
+      "reviewAfterWeek": 5
+    },
+    {
+      "id": "chem-w16-warren-over-hill-2026-12-22",
+      "at": "2026-12-22T13:40:00Z",
+      "week": 16,
+      "kind": "LINEUP",
+      "source": "assistant",
+      "playerId": 4569987,
+      "playerName": "Jaylen Warren",
+      "gaveUpName": "Justice Hill",
+      "thesis": "Projection lineup: Warren 14.1 over Hill 10.1, a 4.0 gap labelled PROJECTION by lineup_check.py. Will Howard's first start (Rudolph hamstring, ESPN 21 Dec) and Brissett for Baltimore were both known before the Week 16 numbers posted, so both are priced. Second test of the pairing after the Week 15 loss (chem-w15-warren-over-hill closed WRONG). || REVIEWED 2026-12-22T22:27:45Z (Tuesday 16:00 CDMX run, 22:09Z snapshot): HELD. Still 14.1 vs 10.1, PROJECTION. Brissett confirmed by Minter (NBC 22 Dec 20:56Z) and Howard's first start (Pelissero 21 Dec), both priced. Winks (Yahoo 22 Dec) argues against Warren on six weeks of under-expectation usage; under the backtest that is not a reason to override. Not yet executed by the owner. || REVIEWED 2026-12-23T13:14:36Z (Wednesday 07:00 CDMX run, 12:54Z snapshot): HELD. Still 14.1 vs 10.1, PROJECTION. Howard's first start (ESPN 21 Dec) and Brissett (Minter 22 Dec) priced. Winks (Yahoo 22 Dec): Warren under expectation six straight with Dowdle cutting in, Carolina 3rd-most to RBs; not a reason to override. Still not executed. || REVIEWED 2026-12-23T22:45:00Z (Wednesday 16:00 CDMX run, 22:09Z snapshot): HELD. Still 14.1 vs 10.1, PROJECTION. Howard's first start (NBC 21 Dec) and Brissett (Minter via NBC 22 Dec) priced; Pittsburgh's Wednesday report not retrievable. Still not executed. || REVIEWED 2026-12-24T13:15:46Z (Thursday 07:00 CDMX run, 12:54Z snapshot): HELD. Still 14.1 vs 10.1, PROJECTION. Warren off Pittsburgh's Wednesday report; Howard starts with Rudolph out multiple weeks (Steelers.com 23 Dec); Brissett starts (DK Network 22 Dec): all priced. Hill's role is real (46% of snaps, 18 routes to Henry's 15, 7 targets in Week 15; Draft Sharks 21 Dec), which is not a reason to override. Still not executed. || REVIEWED 2026-12-24T22:40:00Z (Thursday 16:00 CDMX run, 22:09Z snapshot): HELD. Still 14.1 vs 10.1, PROJECTION. Warren off Pittsburgh's Thursday report; Howard starts with Rudolph expected out for the regular season (Steelers Depot 24 Dec); Hill off Baltimore's Wednesday report (Yahoo 23 Dec). All priced. Still not executed.",
+      "falsifiedIf": "Hill outscores Warren in Week 16 (archive). That would be the pairing's second loss, which closes it under two strikes.",
+      "reviewAfterWeek": 16
+    }
+  ],
+  "closed": [
+    {
+      "id": "chem-contingency-w11-likely-okonkwo-2026-11-20",
+      "at": "2026-11-22T22:55:00Z",
+      "outcome": "EXPIRED",
+      "summary": "Not triggered: Likely was active, listed in the Giants' starting lineup (Rotowire JAX-NYG inactives, 22 Nov). Untested, as its own falsifier said."
+    },
+    {
+      "id": "chem-lineup-w11-tuten-conditional-flex-2026-11-18",
+      "at": "2026-11-24T13:55:00Z",
+      "outcome": "WRONG",
+      "summary": "Falsified: Tuten active, 8.3; Diggs 8.5 (archive Week 11, both final). The first clause fired by 0.2. Tuten played hurt and limped off (NBC 23 Nov); the start was the projection call (17.0 vs 13.0), graded on the outcome."
+    },
+    {
+      "id": "chem-owner-add-ayomanor-drop-boston-2026-11-19",
+      "closedAt": "2026-11-29T22:40:00Z",
+      "outcome": "WRONG",
+      "playerName": "Elic Ayomanor",
+      "summary": "Falsified on the Tate clause: with Tate back, Ayomanor drew 3 of 25 (Week 11) and 4 of 31 (Week 12) Tennessee pool targets, under 15% twice (archive); Tate caught 8 for 141 today (NerdSports). The owner dropped Ayomanor for Justice Hill at 16:33Z."
+    },
+    {
+      "id": "chem-lineup-w12-tuten-conditional-2026-11-24",
+      "closedAt": "2026-11-29T22:40:00Z",
+      "outcome": "RIGHT",
+      "playerName": "Bhayshul Tuten",
+      "summary": "Tuten inactive; the fallback (Gordon to RB, Diggs to FLEX) was made at 16:33Z, before the 18:00Z lock, so the seat did not score zero (Diggs 8.5 live, archive). Diggs over Etienne (11.9) was a 0.6 coin flip with no thesis."
+    },
+    {
+      "id": "chem-lineup-w12-likely-conditional-2026-11-25",
+      "closedAt": "2026-11-29T22:40:00Z",
+      "outcome": "EXPIRED",
+      "playerName": "Isaiah Likely",
+      "summary": "Not triggered: Likely was active and played (1 catch, 30 yards; Yahoo 29 Nov). Untested, as its own falsifier said."
+    },
+    {
+      "id": "chem-owner-add-waddle-drop-allgeier-2026-11-15",
+      "closedAt": "2026-11-30T13:15:00Z",
+      "outcome": "WRONG",
+      "playerName": "Jaylen Waddle",
+      "summary": "Falsified on strike two: Week 10 Waddle bye (0.0) vs Allgeier 1.4; Week 12 Allgeier 16.6 vs Waddle 10.3 (archive, both final). Allgeier's 21 carries came after Bam Knight left at halftime with a back injury (ESPN recap 29 Nov) — the falsifier fired as written, so WRONG, not EXPIRED."
+    },
+    {
+      "id": "chem-owner-add-chargers-dst-drop-steelers-dst-2026-11-25",
+      "closedAt": "2026-11-30T13:15:00Z",
+      "outcome": "WRONG",
+      "playerName": "Chargers D/ST",
+      "summary": "Falsified: Steelers D/ST 27, Chargers D/ST 0 (archive Week 12, both final). Uiagalelei fumbled four times in his first start and New England won 35-10 (Yahoo 30 Nov). Cost 27 points; the game was lost by 60.2."
+    },
+    {
+      "id": "chem-lineup-w13-tuten-conditional-2026-12-01",
+      "at": "2026-12-02T22:23:19Z",
+      "kind": "LINEUP",
+      "playerName": "Bhayshul Tuten",
+      "outcome": "EXPIRED",
+      "summary": "Superseded before kickoff, never tested: Tuten DNP Wednesday and Coen says he won't practise much (NBC 21:21Z 2 Dec), so the 16:00 run replaced 'start Tuten with a fallback' by 'bench Tuten, start Warren now' (chem-lineup-w13-bench-tuten-start-warren-2026-12-02)."
+    },
+    {
+      "id": "chem-w13-etienne-personal-2026-12-03",
+      "at": "2026-12-04T22:45:00Z",
+      "kind": "LINEUP",
+      "playerName": "Travis Etienne Jr.",
+      "outcome": "EXPIRED",
+      "summary": "Not triggered, never tested: Etienne returned in full Friday with no game status (Packers.com final report 4 Dec; Rotowire 11:13). The contingency card was withdrawn at the 16:00 run."
+    },
+    {
+      "id": "chem-w13-warren-personal-2026-12-03",
+      "at": "2026-12-04T22:45:00Z",
+      "kind": "LINEUP",
+      "playerName": "Jaylen Warren",
+      "outcome": "EXPIRED",
+      "summary": "Not triggered, never tested: Warren practised in full Friday with no game status (Steelers Depot 20:04Z 4 Dec). The contingency card was withdrawn at the 16:00 run."
+    },
+    {
+      "id": "chem-owner-add-vaki-drop-metcalf-2026-12-02",
+      "closedAt": "2026-12-05T22:45:00Z",
+      "outcome": "CHURN",
+      "summary": "The owner dropped Vaki for J.K. Dobbins at 18:11Z 5 Dec, three days after adding him for Metcalf: the seat changed hands twice inside seven days (STRATEGY §3). The Metcalf-vs-Vaki falsifier was never tested — no Week 13 game had been played by either."
+    },
+    {
+      "id": "chem-w13-wilson-bye-2026-11-30",
+      "at": "2026-11-30T13:15:00Z",
+      "kind": "LINEUP",
+      "playerName": "Garrett Wilson",
+      "closedAt": "2026-12-06T22:30:00Z",
+      "outcome": "RIGHT",
+      "summary": "Wilson benched for the Jets' bye and the seat filled (lineup as set = projection lineup); the falsifier, a 0.0 seat, could not fire (league file 22:06Z)."
+    },
+    {
+      "id": "chem-lineup-w13-gordon-flex-waddle-2026-12-03",
+      "at": "2026-12-03T13:20:00Z",
+      "kind": "LINEUP",
+      "playerName": "Ollie Gordon II",
+      "closedAt": "2026-12-06T22:30:00Z",
+      "outcome": "EXPIRED",
+      "summary": "Never tested: Gordon was active (5.6 live at 22:06Z, archive), so the Waddle cover was never needed."
+    },
+    {
+      "id": "chem-lineup-w13-bench-tuten-start-warren-2026-12-02",
+      "at": "2026-12-02T22:23:19Z",
+      "kind": "LINEUP",
+      "playerName": "Jaylen Warren",
+      "closedAt": "2026-12-07T13:15:49Z",
+      "outcome": "RIGHT",
+      "summary": "Tuten did not play (Jaguars.com 4 Dec ruled out); Warren 11.7 (archive, week-13-live 12:06Z). The falsifier (Tuten active and outscoring Warren) could not fire; the outcome favours the call."
+    },
+    {
+      "id": "chem-add-bucs-dst-drop-chargers-dst-2026-12-01",
+      "at": "2026-12-01T13:30:00Z",
+      "kind": "ADD",
+      "playerName": "Buccaneers D/ST",
+      "closedAt": "2026-12-07T13:15:49Z",
+      "outcome": "RIGHT",
+      "summary": "Archive Week 13: Chargers D/ST 5; Broncos D/ST (the defence the owner actually added) 8; Buccaneers (recommended) 10. Whichever defence is graded, it outscored the Chargers — falsifier did not fire."
+    },
+    {
+      "id": "chem-w13-warren-inactive-dowdle-2026-12-06",
+      "at": "2026-12-06T22:30:00Z",
+      "kind": "LINEUP",
+      "playerName": "Rico Dowdle",
+      "closedAt": "2026-12-07T13:15:49Z",
+      "outcome": "EXPIRED",
+      "summary": "Never triggered: Warren was active and played (11.7, archive). Untested, not right. Dowdle then left the game with a concussion (NBC 02:48Z 7 Dec)."
+    },
+    {
+      "id": "chem-w14-drop-dobbins-if-unsigned-2026-12-05",
+      "at": "2026-12-05T22:45:00Z",
+      "kind": "DROP",
+      "playerName": "J.K. Dobbins",
+      "closedAt": "2026-12-07T22:45:00Z",
+      "outcome": "EXPIRED",
+      "summary": "Never triggered: Jacksonville signed Dobbins Monday (NFL.com; CBS 16:34Z), before Week 14 opened. The WHEN_UNLOCKED card was withdrawn at the 16:00 run."
+    },
+    {
+      "id": "chem-w14-tuten-saturday-contingency-2026-12-09",
+      "closedAt": "2026-12-11T13:50:00Z",
+      "outcome": "EXPIRED",
+      "summary": "Superseded before its trigger, never tested: the owner moved Justice Hill into Tuten's seat at 10:59Z Friday, before Saturday's report. Tuten then practised (limited) Thursday per the official report while ESPN cut him to 0.0. Replaced by chem-w14-tuten-saturday-return-2026-12-11."
+    },
+    {
+      "id": "chem-owner-add-hill-drop-ayomanor-2026-11-29",
+      "closedAt": "2026-12-13T22:19:40Z",
+      "week": 12,
+      "kind": "ADD",
+      "playerName": "Justice Hill",
+      "outcome": "RIGHT",
+      "summary": "Hill 12.9 vs Ayomanor 7.9 in Week 14 (archive); Hill won two of Weeks 12-14, so the falsifier (Ayomanor wins two) did not fire."
+    },
+    {
+      "id": "chem-w14-wilson-over-diggs-2026-12-08",
+      "closedAt": "2026-12-13T22:19:40Z",
+      "week": 14,
+      "kind": "LINEUP",
+      "playerName": "Garrett Wilson",
+      "outcome": "RIGHT",
+      "summary": "Wilson 9.6, Diggs 8.8 (archive)."
+    },
+    {
+      "id": "chem-owner-claim-bears-dst-drop-broncos-dst-2026-12-09",
+      "closedAt": "2026-12-13T22:19:40Z",
+      "week": 14,
+      "kind": "CLAIM",
+      "playerName": "Bears D/ST",
+      "outcome": "RIGHT",
+      "summary": "Bears D/ST 2, Broncos D/ST 1 (archive) — right by one point; neither was a good week."
+    },
+    {
+      "id": "chem-w14-tuten-saturday-return-2026-12-11",
+      "closedAt": "2026-12-13T22:19:40Z",
+      "week": 14,
+      "kind": "LINEUP",
+      "playerName": "Bhayshul Tuten",
+      "outcome": "EXPIRED",
+      "summary": "Untested: ESPN restored Tuten only at 20:37Z, after Hill's seat locked at 18:00Z, and to 12.4 — exactly 2.0, not more than 2, above Hill's 10.4. Never fired."
+    },
+    {
+      "id": "chem-w14-add-sampson-drop-gordon-2026-12-11",
+      "closedAt": "2026-12-13T22:19:40Z",
+      "week": 14,
+      "kind": "ADD",
+      "playerName": "Dylan Sampson",
+      "outcome": "RIGHT",
+      "summary": "Not executed by the owner. Sampson 16.1 vs Diggs 8.8 (archive) — the falsifier did not fire; in Hill's seat (12.9) it was worth +3.2. Graded on outcome, unexecuted."
+    },
+    {
+      "id": "chem-owner-add-dobbins-drop-vaki-2026-12-05",
+      "at": "2026-12-05T22:45:00Z",
+      "week": 13,
+      "kind": "ADD",
+      "playerName": "J.K. Dobbins",
+      "closedAt": "2026-12-15T13:25:00Z",
+      "outcome": "RIGHT",
+      "summary": "Dobbins 10.7, Vaki 6.4 in Week 14 (archive). Neither falsifier fired; the owner dropped Dobbins before his debut, so the right add bought nothing."
+    },
+    {
+      "id": "chem-owner-add-strange-drop-dobbins-2026-12-14",
+      "at": "2026-12-14T22:20:00Z",
+      "week": 14,
+      "kind": "ADD",
+      "playerName": "Brenton Strange",
+      "closedAt": "2026-12-15T13:25:00Z",
+      "outcome": "WRONG",
+      "summary": "The falsifier fired: Dobbins 10.7, Strange 0.0 on one target (archive). Strange has no seat in Chem (TE behind Likely, RB/WR FLEX)."
+    },
+    {
+      "id": "chem-w15-claim-49ers-dst-2026-12-15",
+      "closedAt": "2026-12-16T13:15:00Z",
+      "outcome": "EXPIRED",
+      "summary": "Never tested as a claim: no claim was placed and the 49ers cleared to FREEAGENT at 08:10Z. Same thesis carried as a free-agent add, chem-w15-add-49ers-dst-2026-12-16.",
+      "playerName": "49ers D/ST",
+      "kind": "CLAIM",
+      "week": 15
+    },
+    {
+      "id": "chem-w15-warren-over-hill-2026-12-15",
+      "closedAt": "2026-12-20T22:40:00Z",
+      "outcome": "WRONG",
+      "summary": "The falsifier fired: Hill 13.0, Warren 4.9 in Week 15 (archive), a 13-13 tie. Never executed by the owner, so the lineup as set gained 8.1; the projection call lost.",
+      "playerName": "Jaylen Warren",
+      "kind": "LINEUP",
+      "week": 15
+    },
+    {
+      "id": "chem-w15-add-49ers-dst-2026-12-16",
+      "closedAt": "2026-12-20T22:40:00Z",
+      "outcome": "RIGHT",
+      "summary": "49ers D/ST 9, Bears D/ST 4 in Week 15 (archive). Not executed (Guillo-tinas added the 49ers); the falsifier did not fire.",
+      "playerName": "49ers D/ST",
+      "kind": "ADD",
+      "week": 15
+    },
+    {
+      "id": "chem-w15-add-bucs-dst-2026-12-17",
+      "closedAt": "2026-12-20T22:40:00Z",
+      "outcome": "RIGHT",
+      "summary": "Buccaneers D/ST 5, Bears D/ST 4 in Week 15 (archive) — right by one point in a 32-20 loss to New Orleans. Not executed.",
+      "playerName": "Buccaneers D/ST",
+      "kind": "ADD",
+      "week": 15
+    },
+    {
+      "id": "chem-w15-claim-sanders-k-2026-12-15",
+      "at": "2026-12-15T13:25:00Z",
+      "week": 15,
+      "kind": "CLAIM",
+      "playerName": "Jason Sanders",
+      "closedAt": "2026-12-21T13:08:00Z",
+      "outcome": "RIGHT",
+      "summary": "Sanders 9, Fairbairn 6 in Week 15 (archive). Not executed (Talla Metralla had him); three points would not have closed a 13.66 loss."
+    }
+  ],
+  "note": "2026-12-21T13:08:00Z (Monday 07:00 CDMX run, 12:54Z snapshot): Week 15 graded final. Chem lost 124.94-138.60 with zero points left on the bench. Sanders claim RIGHT (unexecuted). No new recommendation."
+}
