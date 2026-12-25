@@ -1,357 +1,357 @@
 {
-  "leagueId": "1325565673",
-  "updatedAt": "2026-12-24T22:40:00Z",
-  "open": [
-    {
-      "id": "ipade-runbook-seasonproj-stale-2026-09-23",
-      "at": "2026-09-23T13:05:00Z",
-      "week": 3,
-      "kind": "HOLD",
-      "source": "assistant",
-      "playerName": "Process - RUNBOOK KNOWN LIMITATIONS is stale on seasonProj",
-      "thesis": "Split out of the validator-drift thesis, which was closed today on its validator half. RUNBOOK.md KNOWN LIMITATIONS still reads 'seasonProj is assumed live, not proven ... if two snapshots days apart show identical numbers, it is a preseason artifact.' That is settled and settled the other way: chem-seasonproj-live-2026-09-21 proved the field recomputes after each slate by diffing two commits, 245 of 250 season projections changed. A run that follows the runbook literally here will under-trust a live field. The REAL limitation, observed again today, is different and narrower: seasonProj does not price AVAILABILITY. Josh Jacobs reads 167.6 on the commissioner's exempt list; Jaxson Dart reads 238.5 in IPADE and 256.2 in Chem with a possibly season-ending knee; meanwhile Pacheco, Tank Dell and Stribling are correctly zeroed, so the behaviour is inconsistent rather than frozen. || [earlier review notes folded 2026-12-20; folds also noted 2026-11-15, 2026-11-21, 2026-11-28, 2026-12-03, 2026-12-10 and 2026-12-13; every review 12-20 Dec was UNRESOLVED, outcomes preserved in the closed list] || REVIEWED 2026-12-20T22:40:00Z (Sunday 16:00 CDMX run, 22:09Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj not re-diffed (one snapshot). Boswell's weekly field went 9.9 -> 0.0 after the Badgley elevation, so it priced that availability news. || REVIEWED 2026-12-21T13:08:00Z (Monday 07:00 CDMX run, 12:54Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj re-diffed in the Chem file, 18 Dec 12:52Z against 21 Dec 12:54Z: 137 of 138 rostered players changed, so the field is live again. || REVIEWED 2026-12-21T22:30:00Z (Monday 16:00 CDMX run, 22:09Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj re-diffed in the Chem file, 21 Dec 12:54Z against 22:09Z: 128 of 140 rostered players changed while weekly proj changed for 0, so the field is live. || REVIEWED 2026-12-22T13:40:00Z (Tuesday 07:00 CDMX run, 12:54Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj re-diffed in the Chem file, 21 Dec 21:09Z against 22 Dec 12:54Z: 14 of 140 rostered players changed while weekly proj changed for 133 as the week rolled to 16, so the field still moves, but slowly. || REVIEWED 2026-12-22T22:27:45Z (Tuesday 16:00 CDMX run, 22:09Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj re-diffed in the Chem file, 22 Dec 12:54Z against 22:09Z: 46 of 140 rostered players changed while weekly proj changed for 31 (Chase Brown 15.1 -> 0 and Samaje Perine 7.0 -> 15.2 priced intraday), so the field is live. || REVIEWED 2026-12-23T13:14:36Z (Wednesday 07:00 CDMX run, 12:54Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj not re-diffed (depth-1 clone, one snapshot). || REVIEWED 2026-12-23T22:45:00Z (Wednesday 16:00 CDMX run, 22:09Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj not re-diffed (depth-1 clone, one snapshot). || REVIEWED 2026-12-24T13:15:46Z (Thursday 07:00 CDMX run, 12:54Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj re-diffed in the Chem file, 23 Dec 22:09Z against 24 Dec 12:54Z: 10 of 139 rostered players changed while weekly proj changed for 10 (Emanuel Wilson 7.3 -> 13.3 and Charbonnet 15.7 -> 0 priced overnight), so the field is live. || REVIEWED 2026-12-24T22:40:00Z (Thursday 16:00 CDMX run, 22:09Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj re-diffed in the IPADE file, 24 Dec 12:39Z against 22:09Z: 9 of 139 rostered players changed, so the field is live.",
-      "falsifiedIf": "RUNBOOK.md KNOWN LIMITATIONS being rewritten to say seasonProj is live but does not reflect availability. Or a future two-snapshot diff showing season projections identical across days, which would reinstate the runbook's original claim and close this WRONG.",
-      "reviewAfterWeek": 5
-    },
-    {
-      "id": "ipade-w16-replace-boswell-2026-12-20",
-      "at": "2026-12-20T22:40:00Z",
-      "week": 15,
-      "kind": "DROP",
-      "source": "assistant",
-      "playerId": 17372,
-      "playerName": "Chris Boswell",
-      "thesis": "WHEN_UNLOCKED, conditional: if Bloodsports have a Week 16 and Pittsburgh's midweek report still shows Boswell limited or out (back; inactive Week 15, his first miss this season, Steelers Depot 20 Dec), drop him for the best-projected free-agent kicker after waivers clear Wed 02:00 CDMX. No claim: IPADE priority never resets and a kicker is a streamer. No kicker on the bench. || REVIEWED 2026-12-21T13:08:00Z (Monday 07:00 CDMX run, 12:54Z snapshot): HELD. No timeline published after the inactive (FantasyPros 20 Dec 11:46 EST); Badgley made both field goals (Steelers.com 20 Dec). Boswell's 0 decided a 2.16 loss. Still conditional on a Week 16 and Pittsburgh's Wednesday report. || REVIEWED 2026-12-21T22:30:00Z (Monday 16:00 CDMX run): HELD. Crossman: they'll see how he feels Wednesday before deciding Week 16 (PennLive via RotoBaller, 21 Dec 20:55Z). Still conditional on a Week 16 and that Wednesday check. || REVIEWED 2026-12-22T13:40:00Z (Tuesday 07:00 CDMX run): HELD. Bloodsports do have a Week 16 (vs Los Cachanillas, league schedule). ESPN fantasy restored him to QUESTIONABLE at 9.8; ESPN's team page still shows Out with no new comment (22 Dec 04:52Z copy). No practice yet; Wednesday's report is still the trigger. Named replacement: Matt Gay (10.7, LV vs TEN), on waivers until Wed 08:00Z, free agent after. || REVIEWED 2026-12-22T22:27:45Z (Tuesday 16:00 CDMX run, 22:09Z snapshot): HELD. No Tuesday Steelers update found; ESPN team page still Out with no comment; ESPN fantasy QUESTIONABLE 9.8. Wednesday's report is still the trigger. Card now names Matt Gay (10.7, WAIVERS until 23 Dec 08:00Z) with Slye/Szmyt as next options, and its deadline is Boswell's real kickoff (27 Dec 18:00Z) instead of WHEN_UNLOCKED. || REVIEWED 2026-12-23T13:14:36Z (Wednesday 07:00 CDMX run, 12:54Z snapshot): HELD. No Wednesday report at 13:00Z (Pittsburgh practise later today). Gay cleared waivers and is FREEAGENT at 10.7 (Boswell 9.8). Card stays a ghost until the report; deadline Boswell's kickoff 27 Dec 18:00Z. || REVIEWED 2026-12-23T22:45:00Z (Wednesday 16:00 CDMX run, 22:09Z snapshot): HELD. No Wednesday ruling found; steelers.com Week 16 report page failed to load. Badgley returned to the practice squad Monday and 'could be promoted again' if Boswell isn't cleared (Rotowire 23 Dec 07:30 ET). Gay still FREEAGENT at 10.7 (Boswell 9.8). Card stays a ghost; trigger is now Friday's report or a Badgley promotion; deadline Boswell's kickoff 27 Dec 18:00Z. || REVIEWED 2026-12-24T13:15:46Z (Thursday 07:00 CDMX run, 12:54Z snapshot): HELD, now less likely to fire. Boswell limited Wednesday (back), his first practice since sitting out Week 15 (Steelers.com 23 Dec). Trigger: Out on Friday's report, a Badgley promotion, or inactive Sun 10:30 CDMX. Gay still FREEAGENT at 10.7 (Boswell 9.8). Card stays a ghost; deadline Boswell's kickoff 27 Dec 18:00Z. || REVIEWED 2026-12-24T22:40:00Z (Thursday 16:00 CDMX run, 22:09Z snapshot): HELD, now unlikely to fire. Boswell full participant Thursday (back; Steelers Depot 24 Dec 20:12Z) and ESPN lists him ACTIVE at 9.8. Trigger is only an Out on Pittsburgh's Christmas Day final report, a Badgley promotion, or inactive Sun 10:30 CDMX. Gay FREEAGENT 10.7. Card stays a ghost.",
-      "falsifiedIf": "Boswell kicks in Week 16 and outscores the kicker who replaced him (archive).",
-      "reviewAfterWeek": 16
-    },
-    {
-      "id": "ipade-w16-add-allen-drop-gordon-2026-12-21",
-      "at": "2026-12-21T13:08:00Z",
-      "week": 16,
-      "kind": "ADD",
-      "source": "assistant",
-      "playerId": 4685247,
-      "playerName": "Braelon Allen",
-      "gaveUpName": "Ollie Gordon II",
-      "thesis": "WHEN_UNLOCKED, conditional: if Bloodsports have a Week 16 and Allen clears waivers Wed 23 Dec 02:00 CDMX, add him as a free agent for Gordon. No claim, no priority spent. Allen took the Jets' lead role (27 touches to Hall's 15 in Week 15; Draft Sharks 21 Dec); Gordon has been inactive two straight weeks (ankle) with no return date. Cover for Golden's and Jacobs' ankles on a Friday short week. || REVIEWED 2026-12-21T22:30:00Z (Monday 16:00 CDMX run): HELD, with a new condition. SI/Yahoo (21 Dec 17:38Z) has Gordon 'trending towards' a Week 16 return on the writer's read alone, no team quote. If Gordon practises fully Wednesday, the card is skipped rather than switched to another drop. No Allen news after Draft Sharks 21 Dec. || REVIEWED 2026-12-22T13:40:00Z (Tuesday 07:00 CDMX run): HELD. Week 16 confirmed. Allen still WAIVERS (clearsAt 23 Dec 08:00Z), 11.6 projected; Gordon QUESTIONABLE at 13.4, but ESPN's team page lists him Out with no comment (22 Dec). No Miami practice yet. Same skip rule: if Gordon practises fully Wednesday, skip it. || REVIEWED 2026-12-22T22:27:45Z (Tuesday 16:00 CDMX run, 22:09Z snapshot): HELD, value downgraded. Gordon still Out on Miami's page, inactive two straight (DK Network 22 Dec). Allen 58-39 touch edge over Hall in three games (ESPN usage 21 Dec). With Odunze as the Jacobs fallback, Allen only matters if two backs are out. waiver_analysis.py no longer prints him (every rostered RB is inside the expert top 24), so he left waiverAnalysis; the case lives on the Do-first card. || REVIEWED 2026-12-23T13:14:36Z (Wednesday 07:00 CDMX run, 12:54Z snapshot): HELD. Allen cleared to FREEAGENT (11.6). Winks (22 Dec): took the job from Hall, 27 touches, RB2 usage; Fantasy Life (22 Dec): 24 carries, 7 red-zone chances. Gordon: no practice yet (Miami practise Wednesday). Same skip rule. || REVIEWED 2026-12-23T22:45:00Z (Wednesday 16:00 CDMX run, 22:09Z snapshot): HELD for grading only, no longer actionable: Maye-day added Braelon Allen at 16:42Z today (activity log), so the card is gone. Gordon limited Wednesday and expected back (NBC 23 Dec 18:12Z). Graded on outcome after Week 16, as the Sanders and Love claims were. || REVIEWED 2026-12-24T13:15:46Z (Thursday 07:00 CDMX run, 12:54Z snapshot): HELD for grading only (Maye-day hold Allen). Gordon limited Wednesday and 'could be active' against the Chargers (NBC 23 Dec item); Jaylen Wright limited too (shoulder). || REVIEWED 2026-12-24T22:40:00Z (Thursday 16:00 CDMX run, 22:09Z snapshot): HELD for grading only (Maye-day hold Allen). Gordon limited again Thursday and 'hopeful' for the Chargers (Athlon via Yahoo 24 Dec).",
-      "falsifiedIf": "Gordon outscores Allen in Week 16 (archive).",
-      "reviewAfterWeek": 16
-    },
-    {
-      "id": "ipade-w16-mendoza-over-daniels-2026-12-22",
-      "at": "2026-12-22T13:40:00Z",
-      "week": 16,
-      "kind": "LINEUP",
-      "source": "assistant",
-      "playerId": 4837248,
-      "playerName": "Fernando Mendoza",
-      "gaveUpName": "Jayden Daniels",
-      "thesis": "Projection lineup: Mendoza 20.3 (vs TEN) over Daniels 12.3 (at MIN), an 8.0 gap labelled PROJECTION. Neither has unpriced news: Mendoza healthy (Rotowire via CBS, Dec), Daniels off Washington's report, with Burks doubtful and Brown and McLaurin on IR (ESPN 21 Dec). Not based on Week 15 points. || REVIEWED 2026-12-22T22:27:45Z (Tuesday 16:00 CDMX run, 22:09Z snapshot): HELD. 20.3 vs 12.3 unchanged. CBS Heath (21 Dec): Mendoza a riser with Bowers back to 82.5% of snaps and a 27-point implied total; Daniels a faller at Minnesota. Not yet executed. || REVIEWED 2026-12-23T13:14:36Z (Wednesday 07:00 CDMX run, 12:54Z snapshot): HELD. 20.3 vs 12.3 unchanged. Big Lead via Yahoo (22 Dec): Tennessee allow the most passing yards and a QB rushing TD five straight. Daniels full Tuesday but Diggs and Burks DNP (SI 22 Dec). Not executed. || REVIEWED 2026-12-23T22:45:00Z (Wednesday 16:00 CDMX run, 22:09Z snapshot): HELD. 20.3 vs 12.3 unchanged. PFN: Tennessee allow the most PPR points to QBs, Minnesota the fewest. Daniels full Tuesday; Diggs and Burks DNP Tuesday (Commanders.com 22 Dec). Not executed. || REVIEWED 2026-12-24T13:15:46Z (Thursday 07:00 CDMX run, 12:54Z snapshot): HELD. 20.3 vs 12.3 unchanged. Daniels full Tuesday and Wednesday; Diggs limited Wednesday, Burks DNP both days (Vikings.com 23 Dec). Mendoza not on the Raiders' injury page (ESPN). Not executed; Daniels locks Sat 19:00 CDMX. || REVIEWED 2026-12-24T22:40:00Z (Thursday 16:00 CDMX run, 22:09Z snapshot): HELD. 20.3 vs 12.3 unchanged. Daniels full all week, no designation; Burks ruled OUT, Diggs limited (Commanders.com 24 Dec). Mendoza not on any Raiders report found. Not executed; Daniels locks Sat 19:00 CDMX.",
-      "falsifiedIf": "Daniels outscores Mendoza in Week 16 (archive).",
-      "reviewAfterWeek": 16
-    },
-    {
-      "id": "ipade-w16-tuten-over-odunze-2026-12-22",
-      "at": "2026-12-22T13:40:00Z",
-      "week": 16,
-      "kind": "LINEUP",
-      "source": "assistant",
-      "playerId": 4882093,
-      "playerName": "Bhayshul Tuten",
-      "gaveUpName": "Rome Odunze",
-      "thesis": "Projection lineup: Tuten 18.3 to RB, Jacobs to FLEX, Odunze 13.2 benched, a 5.1 gap labelled PROJECTION. Ewers starting for Lawrence (concussion protocol, ESPN 21 Dec) is priced. Pickens over Wilson (1.8) is a COIN FLIP and gets no entry. || REVIEWED 2026-12-22T22:27:45Z (Tuesday 16:00 CDMX run, 22:09Z snapshot): HELD. Gap now 5.0 (Odunze 13.2 -> 13.3). Coen expects Lawrence to clear protocol and practise Wednesday (AP via TSN 22 Dec 16:59Z): upside for Tuten, maybe unpriced. Odunze healthy, not on Chicago's 22 Dec report. Jacobs contingency fallback changed from Gordon to Odunze because Miami list Gordon out. || REVIEWED 2026-12-23T13:14:36Z (Wednesday 07:00 CDMX run, 12:54Z snapshot): HELD. Gap 5.0. Lawrence still in protocol, questionable (SI 23 Dec 12:30Z), Coen expects him to practise Wednesday (Florida Press 22 Dec). Odunze not on Chicago's Tuesday report. Must be made before Fri 25 Dec 18:00Z when Odunze locks. Not executed. || REVIEWED 2026-12-23T22:45:00Z (Wednesday 16:00 CDMX run, 22:09Z snapshot): HELD, with a new risk. The lineup as set now has Odunze at WR and Wilson in FLEX; the projection lineup starts Tuten (RB, Jacobs to FLEX) and Pickens and benches both Wilson and Odunze, so this pairing still describes it and is graded as written. Tuten limited Wednesday, ankle/foot (Black and Teal 23 Dec 21:35Z), now QUESTIONABLE; Lawrence a full participant. Contingency: Gordon if Friday's report rules Tuten out (Gordon locks Sun 12:00, before Tuten's inactives). Not executed. || REVIEWED 2026-12-24T13:15:46Z (Thursday 07:00 CDMX run, 12:54Z snapshot): HELD. Tuten 18.3 vs Odunze 12.5. The brief now puts Tuten in the FLEX for Wilson and leaves Jacobs at RB, the same projection lineup in a different slot, so a Friday Tuten ruling can go to Gordon or Wilson and a Jacobs inactive Fri 10:30 is covered by sliding Tuten to RB. Tuten limited Wednesday, ankle/foot (Black and Teal 23 Dec); Lawrence full but in protocol. Odunze healthy and off Chicago's report; ABC7's 'Odunze ruled out' is Dec 2025. Not executed. || REVIEWED 2026-12-24T22:40:00Z (Thursday 16:00 CDMX run, 22:09Z snapshot): HELD. Tuten 18.3 vs Odunze 12.5. Tuten limited Thursday, 'firmly on track to play' (NBC 24 Dec 21:25Z); Lawrence cleared protocol and starts (NBC 24 Dec 19:40Z), after the projection: upside, not priced. Jacobs has no designation (Packers.com 24 Dec), so his contingency is gone. Not executed.",
-      "falsifiedIf": "Odunze outscores Tuten in Week 16 (archive).",
-      "reviewAfterWeek": 16
-    },
-    {
-      "id": "ipade-w16-pickens-over-odunze-2026-12-23",
-      "at": "2026-12-23T22:45:00Z",
-      "week": 16,
-      "kind": "LINEUP",
-      "source": "assistant",
-      "playerId": 4426354,
-      "playerName": "George Pickens",
-      "gaveUpName": "Rome Odunze",
-      "thesis": "Projection lineup: Pickens 14.6 (vs JAX) over Odunze 12.5 (vs GB), a 2.1 gap labelled PROJECTION by lineup_check.py — just outside the coin-flip line (this morning Pickens vs Wilson was 1.9, a coin flip with no entry; Odunze's projection fell 13.3 -> 12.5 since). Jacksonville 7th-most PPR to WRs (PFN); Ferguson to IR (SI 23 Dec); Loveland back to full practice for Chicago (Packers.com 23 Dec). Not based on Week 15 points. || REVIEWED 2026-12-24T13:15:46Z (Thursday 07:00 CDMX run, 12:54Z snapshot): HELD. 14.6 vs 12.5 (2.1). Odunze healthy; Loveland full Wednesday (Packers.com 23 Dec). No 2026 Dallas report retrievable (every Cowboys result was 2023-2025). Not executed; must be made before Fri 25 Dec 12:00 CDMX when Odunze locks. || REVIEWED 2026-12-24T22:40:00Z (Thursday 16:00 CDMX run, 22:09Z snapshot): HELD. 14.6 vs 12.5 (2.1). Odunze and Loveland available (Packers.com 24 Dec). Pickens' Week 15 opening-series benching was disciplinary and before this projection (Athlon 24 Dec). Not executed; must be made before Fri 25 Dec 12:00 CDMX.",
-      "falsifiedIf": "Odunze outscores Pickens in Week 16 (archive).",
-      "reviewAfterWeek": 16
-    }
-  ],
-  "closed": [
-    {
-      "id": "ipade-hold-rodriguez-churn-2026-11-28",
-      "closedAt": "2026-11-29T22:40:00Z",
-      "outcome": "RIGHT",
-      "playerName": "Chris Rodriguez Jr.",
-      "summary": "Overridden by the owner at 16:35Z, so graded on its falsifier and outcome: Rodriguez 21.8 beat the lower of Taylor/Gordon (Gordon 18.3) by 3.5, inside the 5-point line; and the held lineup (Taylor 32.9 + Gordon 18.3) would have outscored the one played (Rodriguez + Gordon) by 11.1 (archive)."
-    },
-    {
-      "id": "ipade-lineup-w13-tuten-conditional-2026-12-01",
-      "at": "2026-12-02T22:23:19Z",
-      "kind": "LINEUP",
-      "playerName": "Bhayshul Tuten",
-      "outcome": "EXPIRED",
-      "summary": "Superseded before kickoff, never tested: Tuten DNP Wednesday and Coen says he won't practise much (NBC 21:21Z 2 Dec), so the 16:00 run replaced the Rodriguez fallback with 'bench Tuten, start Gordon now' (ipade-lineup-w13-bench-tuten-start-gordon-2026-12-02)."
-    },
-    {
-      "id": "ipade-lineup-w13-gordon-noon-2026-12-03",
-      "at": "2026-12-03T22:24:27Z",
-      "kind": "LINEUP",
-      "playerName": "Ollie Gordon II",
-      "outcome": "EXPIRED",
-      "summary": "Superseded before kickoff, never tested: the owner left Gordon on the bench at 16:51Z (Rodriguez into Tuten's seat), so the 'decide Gordon by noon' rule has nothing to act on. Replaced by ipade-w13-jacobs-gtd-gordon-cover-2026-12-03."
-    },
-    {
-      "id": "ipade-w13-jacobs-gtd-gordon-cover-2026-12-03",
-      "at": "2026-12-03T22:24:27Z",
-      "kind": "LINEUP",
-      "playerName": "Ollie Gordon II",
-      "outcome": "EXPIRED",
-      "closedAt": "2026-12-04T13:10:00Z",
-      "summary": "Superseded before kickoff, never tested: Gordon practised in full Thursday (Rotowire 3 Dec), so the brief now starts him on the projection and makes Odunze the 10:30 cover for Jacobs and Golden (ipade-w13-packers-odunze-cover-2026-12-04)."
-    },
-    {
-      "id": "ipade-owner-drop-loveland-add-odunze-2026-11-13",
-      "at": "2026-11-13T22:50:00Z",
-      "kind": "ADD",
-      "playerName": "Rome Odunze",
-      "closedAt": "2026-12-06T22:30:00Z",
-      "outcome": "RIGHT",
-      "summary": "Week 13: Odunze 29.9, Loveland 0.0 (out) (archive). Loveland outscored Odunze once in Weeks 11-13, not twice; Likely played every week. Not falsified."
-    },
-    {
-      "id": "ipade-w13-wilson-bye-2026-11-30",
-      "at": "2026-11-30T13:15:00Z",
-      "kind": "LINEUP",
-      "playerName": "Garrett Wilson",
-      "closedAt": "2026-12-06T22:30:00Z",
-      "outcome": "RIGHT",
-      "summary": "Wilson benched for the bye; Golden active (25.6), no WR/FLEX seat scored 0.0 (archive)."
-    },
-    {
-      "id": "ipade-w13-packers-odunze-cover-2026-12-04",
-      "at": "2026-12-04T13:10:00Z",
-      "kind": "LINEUP",
-      "playerName": "Rome Odunze",
-      "closedAt": "2026-12-06T22:30:00Z",
-      "outcome": "EXPIRED",
-      "summary": "Never triggered: Jacobs (10.7) and Golden (25.6) both active (archive)."
-    },
-    {
-      "id": "ipade-owner-add-boswell-drop-zvada-2026-11-18",
-      "at": "2026-11-18T13:40:00Z",
-      "kind": "ADD",
-      "playerName": "Chris Boswell",
-      "closedAt": "2026-12-07T13:15:49Z",
-      "outcome": "RIGHT",
-      "summary": "Archive: Week 11 Zvada 15, Boswell 13; Week 12 10-10 (tie); Week 13 Boswell 7, Zvada 4. Zvada outscored Boswell in one of Weeks 11-13, not two — not falsified."
-    },
-    {
-      "id": "ipade-owner-claim-bills-dst-drop-rams-dst-2026-12-02",
-      "at": "2026-12-02T13:14:00Z",
-      "kind": "CLAIM",
-      "playerName": "Bills D/ST",
-      "closedAt": "2026-12-07T13:15:49Z",
-      "outcome": "WRONG",
-      "summary": "Re-graded 2026-12-07T22:45Z after an ESPN stat correction: archive Week 13 Bills D/ST 6 (was 5), Rams D/ST 6 — a tie. The written falsifier (Rams outscoring Bills) no longer fires, but graded on outcome (STRATEGY §9) the Bills did not outscore the Rams, so it stays WRONG: zero gain for a never-resetting priority spent on a streamer."
-    },
-    {
-      "id": "ipade-lineup-w13-bench-tuten-start-gordon-2026-12-02",
-      "at": "2026-12-02T22:23:19Z",
-      "kind": "LINEUP",
-      "playerName": "Ollie Gordon II",
-      "closedAt": "2026-12-07T13:15:49Z",
-      "outcome": "WRONG",
-      "summary": "Graded on the outcome, as STRATEGY §9 requires: the brief's lineup benched Odunze for Gordon; Odunze 29.9, Gordon 5.6 (archive). Gordon left at halftime with an ankle injury (NBC 01:59Z 7 Dec), but a 24.3-point gap is beyond what a full game would have closed. The written falsifier (Tuten active) could not fire and was badly written; the owner did not make the swap, so it cost nothing."
-    },
-    {
-      "id": "ipade-w14-daniels-qb-fallback-2026-12-06",
-      "at": "2026-12-06T22:30:00Z",
-      "kind": "ADD",
-      "playerName": "Jordan Love",
-      "closedAt": "2026-12-08T13:45:00Z",
-      "outcome": "EXPIRED",
-      "summary": "Superseded before it fired, never tested: no Daniels setback by Tuesday 07:00 (DraftSharks 20:35Z 7 Dec: on track to play). Replaced by a free-agent cover — Mendoza 16.9, Young 16.6, Nix 16.3 all clear waivers Wednesday, so a claim only buys first pick. Love was not claimed."
-    },
-    {
-      "id": "ipade-w14-daniels-fa-cover-2026-12-08",
-      "at": "2026-12-08T13:45:00Z",
-      "kind": "ADD",
-      "playerName": "Fernando Mendoza",
-      "closedAt": "2026-12-08T22:22:34Z",
-      "outcome": "EXPIRED",
-      "summary": "Superseded before it fired, never tested: Daniels has not been ruled out. The 16:00 run replaced the conditional free-agent add with a claim tonight (ipade-claim-mendoza-drop-rodriguez-2026-12-08), because at 4-9 the never-resetting priority has no use after Week 14."
-    },
-    {
-      "id": "ipade-w14-golden-friday-contingency-2026-12-09",
-      "at": "2026-12-09T22:20:00Z",
-      "kind": "LINEUP",
-      "playerName": "Matthew Golden",
-      "closedAt": "2026-12-11T22:20:39Z",
-      "outcome": "EXPIRED",
-      "summary": "Never tested: Golden came off Green Bay's final report Friday and will play (NBC 21:32Z), so the 'questionable, kept in, inactive' condition cannot fire. Rice fallback retired."
-    },
-    {
-      "id": "ipade-w14-rodriguez-jacobs-cover-2026-12-10",
-      "at": "2026-12-10T22:25:00Z",
-      "kind": "ADD",
-      "playerName": "Chris Rodriguez Jr.",
-      "closedAt": "2026-12-12T22:45:00Z",
-      "outcome": "EXPIRED",
-      "summary": "Never tested: its trigger was Saturday's Jaguars report ruling Tuten out; the report listed him questionable (Steelers Depot 20:52Z). Replaced by the Monday Abdullah card."
-    },
-    {
-      "id": "ipade-w14-pickens-bye-2026-12-06",
-      "closedAt": "2026-12-13T22:19:40Z",
-      "week": 14,
-      "kind": "LINEUP",
-      "playerName": "George Pickens",
-      "outcome": "RIGHT",
-      "summary": "Pickens benched for the bye; Wilson held the FLEX and scored 9.6 (archive). The seat scored."
-    },
-    {
-      "id": "ipade-claim-mendoza-drop-rodriguez-2026-12-08",
-      "closedAt": "2026-12-13T22:19:40Z",
-      "week": 14,
-      "kind": "CLAIM",
-      "playerName": "Fernando Mendoza",
-      "outcome": "EXPIRED",
-      "summary": "Untested by its own terms: Daniels was active and started (13.2); Mendoza sat (1.8 in progress at 22:07Z)."
-    },
-    {
-      "id": "ipade-w14-abdullah-monday-2026-12-12",
-      "closedAt": "2026-12-13T22:19:40Z",
-      "week": 14,
-      "kind": "ADD",
-      "playerName": "Ameer Abdullah",
-      "outcome": "EXPIRED",
-      "summary": "Superseded before it could fire: ESPN restored Tuten to 12.4 and cut Abdullah to 2.4, so the card's own rule keeps Tuten. Replaced by the Dowdle/Dobbins cover in the Jacobs contingency."
-    },
-    {
-      "id": "ipade-w14-add-vaki-drop-gordon-2026-12-13",
-      "closedAt": "2026-12-13T22:19:40Z",
-      "week": 14,
-      "kind": "ADD",
-      "playerName": "Sione Vaki",
-      "outcome": "WRONG",
-      "summary": "Not executed — Metcalf Gala added Vaki at 15:57Z. The falsifier fired: Wilson 9.6, Vaki 6.4 (archive; Pacheco took 15 carries to Vaki's 7). Cost nothing because it was not made."
-    },
-    {
-      "id": "ipade-owner-claim-seahawks-dst-drop-bills-dst-2026-12-09",
-      "closedAt": "2026-12-14T13:30:00Z",
-      "outcome": "RIGHT",
-      "playerName": "Seahawks D/ST",
-      "summary": "Seahawks D/ST 15 vs Bills D/ST -3 in Week 14 (archive). The falsifier did not fire.",
-      "week": 14,
-      "kind": "CLAIM"
-    },
-    {
-      "id": "ipade-w14-jacobs-contingency-2026-12-10",
-      "closedAt": "2026-12-14T13:30:00Z",
-      "outcome": "EXPIRED",
-      "playerName": "Josh Jacobs",
-      "summary": "Untested by its own terms: Jacobs was active and scored 18.1 (archive), so the Tuten fallback never fired.",
-      "week": 14,
-      "kind": "LINEUP"
-    },
-    {
-      "id": "ipade-owner-add-rodriguez-drop-jones-2026-11-29",
-      "at": "2026-11-29T22:40:00Z",
-      "week": 12,
-      "kind": "ADD",
-      "playerName": "Chris Rodriguez Jr.",
-      "closedAt": "2026-12-15T13:25:00Z",
-      "outcome": "WRONG",
-      "summary": "Jones outscored Rodriguez in two of Weeks 12-14: Wk13 16.8 v 3.2, Wk14 9.7 v 0.0 (archive; Rodriguez had no touch behind Tuten and Dobbins). The falsifier fired."
-    },
-    {
-      "id": "ipade-w14-taylor-over-rodriguez-2026-12-07",
-      "at": "2026-12-07T22:45:00Z",
-      "week": 14,
-      "kind": "LINEUP",
-      "playerName": "Jonathan Taylor",
-      "closedAt": "2026-12-15T13:25:00Z",
-      "outcome": "RIGHT",
-      "summary": "Taylor 23.5 (31 carries), Rodriguez 0.0 (archive)."
-    },
-    {
-      "id": "ipade-w14-wilson-for-tuten-2026-12-09",
-      "at": "2026-12-09T22:20:00Z",
-      "week": 14,
-      "kind": "LINEUP",
-      "playerName": "Garrett Wilson",
-      "closedAt": "2026-12-15T13:25:00Z",
-      "outcome": "WRONG",
-      "summary": "The falsifier fired: Tuten played and scored 13.9 to Wilson's 9.6 (archive). An override of a 0.3 coin flip on practice news cost 4.3 points in a game won by 35.9."
-    },
-    {
-      "id": "ipade-w15-claim-richardson-fallback-2026-12-15",
-      "closedAt": "2026-12-16T13:15:00Z",
-      "outcome": "EXPIRED",
-      "summary": "Never tested: no claim executed and Richardson cleared to FREEAGENT. Replaced by ipade-w15-add-richardson-2026-12-16, a free-agent add at no priority cost.",
-      "playerName": "Anthony Richardson Sr.",
-      "kind": "CLAIM",
-      "week": 15
-    },
-    {
-      "id": "ipade-w15-claim-love-2026-12-15",
-      "closedAt": "2026-12-20T22:40:00Z",
-      "outcome": "RIGHT",
-      "summary": "Love 26.3, Daniels 12.8 in Week 15 (archive). Not executed (Maye-day took Love); the falsifier did not fire.",
-      "playerName": "Jordan Love",
-      "kind": "CLAIM",
-      "week": 15
-    },
-    {
-      "id": "ipade-w15-add-stevens-drop-boswell-2026-12-17",
-      "closedAt": "2026-12-20T22:40:00Z",
-      "outcome": "RIGHT",
-      "summary": "Boswell ruled inactive (back; Steelers Depot 20 Dec 16:35Z) and scored 0; Stevens 2 (archive). Right, worth two points, never executed.",
-      "playerName": "Drew Stevens",
-      "kind": "ADD",
-      "week": 15
-    },
-    {
-      "id": "ipade-w15-tuten-over-wilson-2026-12-15",
-      "at": "2026-12-15T13:25:00Z",
-      "week": 15,
-      "kind": "LINEUP",
-      "playerName": "Bhayshul Tuten",
-      "closedAt": "2026-12-21T13:08:00Z",
-      "outcome": "WRONG",
-      "summary": "The falsifier fired: Wilson 17.7, Tuten 13.9 in Week 15 (archive). Not executed by the owner, which saved 3.8 points. A 1.4 to 2.0 gap: a coin flip that should not have had a thesis."
-    },
-    {
-      "id": "ipade-w15-claim-sanders-k-2026-12-15",
-      "at": "2026-12-15T13:25:00Z",
-      "week": 15,
-      "kind": "CLAIM",
-      "playerName": "Jason Sanders",
-      "closedAt": "2026-12-21T13:08:00Z",
-      "outcome": "RIGHT",
-      "summary": "Sanders 9, Boswell 0 (inactive) in Week 15 (archive). Not executed (Maye-day took him); in a 2.16 loss it would have won the week."
-    },
-    {
-      "id": "ipade-w15-add-richardson-2026-12-16",
-      "at": "2026-12-16T13:15:00Z",
-      "week": 15,
-      "kind": "ADD",
-      "playerName": "Anthony Richardson Sr.",
-      "closedAt": "2026-12-21T13:08:00Z",
-      "outcome": "WRONG",
-      "summary": "The falsifier fired: Mendoza 25.5, Richardson 15.4 in Week 15 (archive). Not executed (JuiceJam added him)."
-    },
-    {
-      "id": "ipade-w15-add-nix-2026-12-16",
-      "at": "2026-12-16T22:25:53Z",
-      "week": 15,
-      "kind": "ADD",
-      "playerName": "Bo Nix",
-      "closedAt": "2026-12-21T13:08:00Z",
-      "outcome": "WRONG",
-      "summary": "The falsifier fired: Mendoza 25.5, Nix 21.0 in Week 15 (archive). Not executed (Furia Regia added him). Mendoza's score included a 56-yard TD run."
-    }
-  ],
-  "note": "2026-12-21T13:08:00Z (Monday 07:00 CDMX run, 12:54Z snapshot): Week 15 graded final. IPADE lost 93.18-95.34 with Boswell inactive (0). Sanders claim RIGHT; Tuten over Wilson, Richardson and Nix adds WRONG (all unexecuted). New: Braelon Allen for Gordon, free agent only, conditional on a Week 16."
+ "leagueId": "1325565673",
+ "updatedAt": "2026-12-25T13:30:00Z",
+ "open": [
+  {
+   "id": "ipade-runbook-seasonproj-stale-2026-09-23",
+   "at": "2026-09-23T13:05:00Z",
+   "week": 3,
+   "kind": "HOLD",
+   "source": "assistant",
+   "playerName": "Process - RUNBOOK KNOWN LIMITATIONS is stale on seasonProj",
+   "thesis": "Split out of the validator-drift thesis, which was closed today on its validator half. RUNBOOK.md KNOWN LIMITATIONS still reads 'seasonProj is assumed live, not proven ... if two snapshots days apart show identical numbers, it is a preseason artifact.' That is settled and settled the other way: chem-seasonproj-live-2026-09-21 proved the field recomputes after each slate by diffing two commits, 245 of 250 season projections changed. A run that follows the runbook literally here will under-trust a live field. The REAL limitation, observed again today, is different and narrower: seasonProj does not price AVAILABILITY. Josh Jacobs reads 167.6 on the commissioner's exempt list; Jaxson Dart reads 238.5 in IPADE and 256.2 in Chem with a possibly season-ending knee; meanwhile Pacheco, Tank Dell and Stribling are correctly zeroed, so the behaviour is inconsistent rather than frozen. || [earlier review notes folded 2026-12-20; folds also noted 2026-11-15, 2026-11-21, 2026-11-28, 2026-12-03, 2026-12-10 and 2026-12-13; every review 12-20 Dec was UNRESOLVED, outcomes preserved in the closed list] || REVIEWED 2026-12-20T22:40:00Z (Sunday 16:00 CDMX run, 22:09Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj not re-diffed (one snapshot). Boswell's weekly field went 9.9 -> 0.0 after the Badgley elevation, so it priced that availability news. || REVIEWED 2026-12-21T13:08:00Z (Monday 07:00 CDMX run, 12:54Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj re-diffed in the Chem file, 18 Dec 12:52Z against 21 Dec 12:54Z: 137 of 138 rostered players changed, so the field is live again. || REVIEWED 2026-12-21T22:30:00Z (Monday 16:00 CDMX run, 22:09Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj re-diffed in the Chem file, 21 Dec 12:54Z against 22:09Z: 128 of 140 rostered players changed while weekly proj changed for 0, so the field is live. || REVIEWED 2026-12-22T13:40:00Z (Tuesday 07:00 CDMX run, 12:54Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj re-diffed in the Chem file, 21 Dec 21:09Z against 22 Dec 12:54Z: 14 of 140 rostered players changed while weekly proj changed for 133 as the week rolled to 16, so the field still moves, but slowly. || REVIEWED 2026-12-22T22:27:45Z (Tuesday 16:00 CDMX run, 22:09Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj re-diffed in the Chem file, 22 Dec 12:54Z against 22:09Z: 46 of 140 rostered players changed while weekly proj changed for 31 (Chase Brown 15.1 -> 0 and Samaje Perine 7.0 -> 15.2 priced intraday), so the field is live. || REVIEWED 2026-12-23T13:14:36Z (Wednesday 07:00 CDMX run, 12:54Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj not re-diffed (depth-1 clone, one snapshot). || REVIEWED 2026-12-23T22:45:00Z (Wednesday 16:00 CDMX run, 22:09Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj not re-diffed (depth-1 clone, one snapshot). || REVIEWED 2026-12-24T13:15:46Z (Thursday 07:00 CDMX run, 12:54Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj re-diffed in the Chem file, 23 Dec 22:09Z against 24 Dec 12:54Z: 10 of 139 rostered players changed while weekly proj changed for 10 (Emanuel Wilson 7.3 -> 13.3 and Charbonnet 15.7 -> 0 priced overnight), so the field is live. || REVIEWED 2026-12-24T22:40:00Z (Thursday 16:00 CDMX run, 22:09Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj re-diffed in the IPADE file, 24 Dec 12:39Z against 22:09Z: 9 of 139 rostered players changed, so the field is live. || REVIEWED 2026-12-25T13:30:00Z (Friday 07:00 CDMX run, 12:54Z snapshot): UNRESOLVED. RUNBOOK.md 54,043 bytes (clone, 2 markers); KNOWN LIMITATIONS unchanged. seasonProj not re-diffed (one snapshot).",
+   "falsifiedIf": "RUNBOOK.md KNOWN LIMITATIONS being rewritten to say seasonProj is live but does not reflect availability. Or a future two-snapshot diff showing season projections identical across days, which would reinstate the runbook's original claim and close this WRONG.",
+   "reviewAfterWeek": 5
+  },
+  {
+   "id": "ipade-w16-replace-boswell-2026-12-20",
+   "at": "2026-12-20T22:40:00Z",
+   "week": 15,
+   "kind": "DROP",
+   "source": "assistant",
+   "playerId": 17372,
+   "playerName": "Chris Boswell",
+   "thesis": "WHEN_UNLOCKED, conditional: if Bloodsports have a Week 16 and Pittsburgh's midweek report still shows Boswell limited or out (back; inactive Week 15, his first miss this season, Steelers Depot 20 Dec), drop him for the best-projected free-agent kicker after waivers clear Wed 02:00 CDMX. No claim: IPADE priority never resets and a kicker is a streamer. No kicker on the bench. || REVIEWED 2026-12-21T13:08:00Z (Monday 07:00 CDMX run, 12:54Z snapshot): HELD. No timeline published after the inactive (FantasyPros 20 Dec 11:46 EST); Badgley made both field goals (Steelers.com 20 Dec). Boswell's 0 decided a 2.16 loss. Still conditional on a Week 16 and Pittsburgh's Wednesday report. || REVIEWED 2026-12-21T22:30:00Z (Monday 16:00 CDMX run): HELD. Crossman: they'll see how he feels Wednesday before deciding Week 16 (PennLive via RotoBaller, 21 Dec 20:55Z). Still conditional on a Week 16 and that Wednesday check. || REVIEWED 2026-12-22T13:40:00Z (Tuesday 07:00 CDMX run): HELD. Bloodsports do have a Week 16 (vs Los Cachanillas, league schedule). ESPN fantasy restored him to QUESTIONABLE at 9.8; ESPN's team page still shows Out with no new comment (22 Dec 04:52Z copy). No practice yet; Wednesday's report is still the trigger. Named replacement: Matt Gay (10.7, LV vs TEN), on waivers until Wed 08:00Z, free agent after. || REVIEWED 2026-12-22T22:27:45Z (Tuesday 16:00 CDMX run, 22:09Z snapshot): HELD. No Tuesday Steelers update found; ESPN team page still Out with no comment; ESPN fantasy QUESTIONABLE 9.8. Wednesday's report is still the trigger. Card now names Matt Gay (10.7, WAIVERS until 23 Dec 08:00Z) with Slye/Szmyt as next options, and its deadline is Boswell's real kickoff (27 Dec 18:00Z) instead of WHEN_UNLOCKED. || REVIEWED 2026-12-23T13:14:36Z (Wednesday 07:00 CDMX run, 12:54Z snapshot): HELD. No Wednesday report at 13:00Z (Pittsburgh practise later today). Gay cleared waivers and is FREEAGENT at 10.7 (Boswell 9.8). Card stays a ghost until the report; deadline Boswell's kickoff 27 Dec 18:00Z. || REVIEWED 2026-12-23T22:45:00Z (Wednesday 16:00 CDMX run, 22:09Z snapshot): HELD. No Wednesday ruling found; steelers.com Week 16 report page failed to load. Badgley returned to the practice squad Monday and 'could be promoted again' if Boswell isn't cleared (Rotowire 23 Dec 07:30 ET). Gay still FREEAGENT at 10.7 (Boswell 9.8). Card stays a ghost; trigger is now Friday's report or a Badgley promotion; deadline Boswell's kickoff 27 Dec 18:00Z. || REVIEWED 2026-12-24T13:15:46Z (Thursday 07:00 CDMX run, 12:54Z snapshot): HELD, now less likely to fire. Boswell limited Wednesday (back), his first practice since sitting out Week 15 (Steelers.com 23 Dec). Trigger: Out on Friday's report, a Badgley promotion, or inactive Sun 10:30 CDMX. Gay still FREEAGENT at 10.7 (Boswell 9.8). Card stays a ghost; deadline Boswell's kickoff 27 Dec 18:00Z. || REVIEWED 2026-12-24T22:40:00Z (Thursday 16:00 CDMX run, 22:09Z snapshot): HELD, now unlikely to fire. Boswell full participant Thursday (back; Steelers Depot 24 Dec 20:12Z) and ESPN lists him ACTIVE at 9.8. Trigger is only an Out on Pittsburgh's Christmas Day final report, a Badgley promotion, or inactive Sun 10:30 CDMX. Gay FREEAGENT 10.7. Card stays a ghost. || REVIEWED 2026-12-25T13:30:00Z (Friday 07:00 CDMX run, 12:54Z snapshot): HELD, unlikely to fire. Boswell LP Wednesday, FP Thursday, back (Steelers.com 24 Dec); ESPN ACTIVE 9.8. Christmas Day final report not out at the snapshot. Gay still FREEAGENT 10.7. Card stays a ghost.",
+   "falsifiedIf": "Boswell kicks in Week 16 and outscores the kicker who replaced him (archive).",
+   "reviewAfterWeek": 16
+  },
+  {
+   "id": "ipade-w16-add-allen-drop-gordon-2026-12-21",
+   "at": "2026-12-21T13:08:00Z",
+   "week": 16,
+   "kind": "ADD",
+   "source": "assistant",
+   "playerId": 4685247,
+   "playerName": "Braelon Allen",
+   "gaveUpName": "Ollie Gordon II",
+   "thesis": "WHEN_UNLOCKED, conditional: if Bloodsports have a Week 16 and Allen clears waivers Wed 23 Dec 02:00 CDMX, add him as a free agent for Gordon. No claim, no priority spent. Allen took the Jets' lead role (27 touches to Hall's 15 in Week 15; Draft Sharks 21 Dec); Gordon has been inactive two straight weeks (ankle) with no return date. Cover for Golden's and Jacobs' ankles on a Friday short week. || REVIEWED 2026-12-21T22:30:00Z (Monday 16:00 CDMX run): HELD, with a new condition. SI/Yahoo (21 Dec 17:38Z) has Gordon 'trending towards' a Week 16 return on the writer's read alone, no team quote. If Gordon practises fully Wednesday, the card is skipped rather than switched to another drop. No Allen news after Draft Sharks 21 Dec. || REVIEWED 2026-12-22T13:40:00Z (Tuesday 07:00 CDMX run): HELD. Week 16 confirmed. Allen still WAIVERS (clearsAt 23 Dec 08:00Z), 11.6 projected; Gordon QUESTIONABLE at 13.4, but ESPN's team page lists him Out with no comment (22 Dec). No Miami practice yet. Same skip rule: if Gordon practises fully Wednesday, skip it. || REVIEWED 2026-12-22T22:27:45Z (Tuesday 16:00 CDMX run, 22:09Z snapshot): HELD, value downgraded. Gordon still Out on Miami's page, inactive two straight (DK Network 22 Dec). Allen 58-39 touch edge over Hall in three games (ESPN usage 21 Dec). With Odunze as the Jacobs fallback, Allen only matters if two backs are out. waiver_analysis.py no longer prints him (every rostered RB is inside the expert top 24), so he left waiverAnalysis; the case lives on the Do-first card. || REVIEWED 2026-12-23T13:14:36Z (Wednesday 07:00 CDMX run, 12:54Z snapshot): HELD. Allen cleared to FREEAGENT (11.6). Winks (22 Dec): took the job from Hall, 27 touches, RB2 usage; Fantasy Life (22 Dec): 24 carries, 7 red-zone chances. Gordon: no practice yet (Miami practise Wednesday). Same skip rule. || REVIEWED 2026-12-23T22:45:00Z (Wednesday 16:00 CDMX run, 22:09Z snapshot): HELD for grading only, no longer actionable: Maye-day added Braelon Allen at 16:42Z today (activity log), so the card is gone. Gordon limited Wednesday and expected back (NBC 23 Dec 18:12Z). Graded on outcome after Week 16, as the Sanders and Love claims were. || REVIEWED 2026-12-24T13:15:46Z (Thursday 07:00 CDMX run, 12:54Z snapshot): HELD for grading only (Maye-day hold Allen). Gordon limited Wednesday and 'could be active' against the Chargers (NBC 23 Dec item); Jaylen Wright limited too (shoulder). || REVIEWED 2026-12-24T22:40:00Z (Thursday 16:00 CDMX run, 22:09Z snapshot): HELD for grading only (Maye-day hold Allen). Gordon limited again Thursday and 'hopeful' for the Chargers (Athlon via Yahoo 24 Dec). || REVIEWED 2026-12-25T13:30:00Z (Friday 07:00 CDMX run, 12:54Z snapshot): HELD for grading only (Maye-day hold Allen). Gordon limited Thursday (Yahoo 24 Dec); no Friday report yet.",
+   "falsifiedIf": "Gordon outscores Allen in Week 16 (archive).",
+   "reviewAfterWeek": 16
+  },
+  {
+   "id": "ipade-w16-mendoza-over-daniels-2026-12-22",
+   "at": "2026-12-22T13:40:00Z",
+   "week": 16,
+   "kind": "LINEUP",
+   "source": "assistant",
+   "playerId": 4837248,
+   "playerName": "Fernando Mendoza",
+   "gaveUpName": "Jayden Daniels",
+   "thesis": "Projection lineup: Mendoza 20.3 (vs TEN) over Daniels 12.3 (at MIN), an 8.0 gap labelled PROJECTION. Neither has unpriced news: Mendoza healthy (Rotowire via CBS, Dec), Daniels off Washington's report, with Burks doubtful and Brown and McLaurin on IR (ESPN 21 Dec). Not based on Week 15 points. || REVIEWED 2026-12-22T22:27:45Z (Tuesday 16:00 CDMX run, 22:09Z snapshot): HELD. 20.3 vs 12.3 unchanged. CBS Heath (21 Dec): Mendoza a riser with Bowers back to 82.5% of snaps and a 27-point implied total; Daniels a faller at Minnesota. Not yet executed. || REVIEWED 2026-12-23T13:14:36Z (Wednesday 07:00 CDMX run, 12:54Z snapshot): HELD. 20.3 vs 12.3 unchanged. Big Lead via Yahoo (22 Dec): Tennessee allow the most passing yards and a QB rushing TD five straight. Daniels full Tuesday but Diggs and Burks DNP (SI 22 Dec). Not executed. || REVIEWED 2026-12-23T22:45:00Z (Wednesday 16:00 CDMX run, 22:09Z snapshot): HELD. 20.3 vs 12.3 unchanged. PFN: Tennessee allow the most PPR points to QBs, Minnesota the fewest. Daniels full Tuesday; Diggs and Burks DNP Tuesday (Commanders.com 22 Dec). Not executed. || REVIEWED 2026-12-24T13:15:46Z (Thursday 07:00 CDMX run, 12:54Z snapshot): HELD. 20.3 vs 12.3 unchanged. Daniels full Tuesday and Wednesday; Diggs limited Wednesday, Burks DNP both days (Vikings.com 23 Dec). Mendoza not on the Raiders' injury page (ESPN). Not executed; Daniels locks Sat 19:00 CDMX. || REVIEWED 2026-12-24T22:40:00Z (Thursday 16:00 CDMX run, 22:09Z snapshot): HELD. 20.3 vs 12.3 unchanged. Daniels full all week, no designation; Burks ruled OUT, Diggs limited (Commanders.com 24 Dec). Mendoza not on any Raiders report found. Not executed; Daniels locks Sat 19:00 CDMX. || REVIEWED 2026-12-25T13:30:00Z (Friday 07:00 CDMX run, 12:54Z snapshot): HELD. 20.3 vs 12.3 unchanged. Mendoza off the Raiders' Wednesday and Thursday report, Bowers full Thursday, Tate DNP both days (Raiders.com 24 Dec); Burks ruled out for Washington (Yahoo 24 Dec). Not executed; Daniels locks Sat 19:00 CDMX.",
+   "falsifiedIf": "Daniels outscores Mendoza in Week 16 (archive).",
+   "reviewAfterWeek": 16
+  },
+  {
+   "id": "ipade-w16-tuten-over-odunze-2026-12-22",
+   "at": "2026-12-22T13:40:00Z",
+   "week": 16,
+   "kind": "LINEUP",
+   "source": "assistant",
+   "playerId": 4882093,
+   "playerName": "Bhayshul Tuten",
+   "gaveUpName": "Rome Odunze",
+   "thesis": "Projection lineup: Tuten 18.3 to RB, Jacobs to FLEX, Odunze 13.2 benched, a 5.1 gap labelled PROJECTION. Ewers starting for Lawrence (concussion protocol, ESPN 21 Dec) is priced. Pickens over Wilson (1.8) is a COIN FLIP and gets no entry. || REVIEWED 2026-12-22T22:27:45Z (Tuesday 16:00 CDMX run, 22:09Z snapshot): HELD. Gap now 5.0 (Odunze 13.2 -> 13.3). Coen expects Lawrence to clear protocol and practise Wednesday (AP via TSN 22 Dec 16:59Z): upside for Tuten, maybe unpriced. Odunze healthy, not on Chicago's 22 Dec report. Jacobs contingency fallback changed from Gordon to Odunze because Miami list Gordon out. || REVIEWED 2026-12-23T13:14:36Z (Wednesday 07:00 CDMX run, 12:54Z snapshot): HELD. Gap 5.0. Lawrence still in protocol, questionable (SI 23 Dec 12:30Z), Coen expects him to practise Wednesday (Florida Press 22 Dec). Odunze not on Chicago's Tuesday report. Must be made before Fri 25 Dec 18:00Z when Odunze locks. Not executed. || REVIEWED 2026-12-23T22:45:00Z (Wednesday 16:00 CDMX run, 22:09Z snapshot): HELD, with a new risk. The lineup as set now has Odunze at WR and Wilson in FLEX; the projection lineup starts Tuten (RB, Jacobs to FLEX) and Pickens and benches both Wilson and Odunze, so this pairing still describes it and is graded as written. Tuten limited Wednesday, ankle/foot (Black and Teal 23 Dec 21:35Z), now QUESTIONABLE; Lawrence a full participant. Contingency: Gordon if Friday's report rules Tuten out (Gordon locks Sun 12:00, before Tuten's inactives). Not executed. || REVIEWED 2026-12-24T13:15:46Z (Thursday 07:00 CDMX run, 12:54Z snapshot): HELD. Tuten 18.3 vs Odunze 12.5. The brief now puts Tuten in the FLEX for Wilson and leaves Jacobs at RB, the same projection lineup in a different slot, so a Friday Tuten ruling can go to Gordon or Wilson and a Jacobs inactive Fri 10:30 is covered by sliding Tuten to RB. Tuten limited Wednesday, ankle/foot (Black and Teal 23 Dec); Lawrence full but in protocol. Odunze healthy and off Chicago's report; ABC7's 'Odunze ruled out' is Dec 2025. Not executed. || REVIEWED 2026-12-24T22:40:00Z (Thursday 16:00 CDMX run, 22:09Z snapshot): HELD. Tuten 18.3 vs Odunze 12.5. Tuten limited Thursday, 'firmly on track to play' (NBC 24 Dec 21:25Z); Lawrence cleared protocol and starts (NBC 24 Dec 19:40Z), after the projection: upside, not priced. Jacobs has no designation (Packers.com 24 Dec), so his contingency is gone. Not executed. || REVIEWED 2026-12-25T13:30:00Z (Friday 07:00 CDMX run, 12:54Z snapshot): HELD. Tuten 18.3 vs Odunze 12.5. Tuten limited Wednesday and Thursday, 'firmly on track' (NBC 24 Dec); Friday's report not out at the snapshot. Lawrence full Wednesday and starting (Yahoo 23 Dec, NBC 24 Dec): upside, not priced. Not executed.",
+   "falsifiedIf": "Odunze outscores Tuten in Week 16 (archive).",
+   "reviewAfterWeek": 16
+  },
+  {
+   "id": "ipade-w16-pickens-over-odunze-2026-12-23",
+   "at": "2026-12-23T22:45:00Z",
+   "week": 16,
+   "kind": "LINEUP",
+   "source": "assistant",
+   "playerId": 4426354,
+   "playerName": "George Pickens",
+   "gaveUpName": "Rome Odunze",
+   "thesis": "Projection lineup: Pickens 14.6 (vs JAX) over Odunze 12.5 (vs GB), a 2.1 gap labelled PROJECTION by lineup_check.py — just outside the coin-flip line (this morning Pickens vs Wilson was 1.9, a coin flip with no entry; Odunze's projection fell 13.3 -> 12.5 since). Jacksonville 7th-most PPR to WRs (PFN); Ferguson to IR (SI 23 Dec); Loveland back to full practice for Chicago (Packers.com 23 Dec). Not based on Week 15 points. || REVIEWED 2026-12-24T13:15:46Z (Thursday 07:00 CDMX run, 12:54Z snapshot): HELD. 14.6 vs 12.5 (2.1). Odunze healthy; Loveland full Wednesday (Packers.com 23 Dec). No 2026 Dallas report retrievable (every Cowboys result was 2023-2025). Not executed; must be made before Fri 25 Dec 12:00 CDMX when Odunze locks. || REVIEWED 2026-12-24T22:40:00Z (Thursday 16:00 CDMX run, 22:09Z snapshot): HELD. 14.6 vs 12.5 (2.1). Odunze and Loveland available (Packers.com 24 Dec). Pickens' Week 15 opening-series benching was disciplinary and before this projection (Athlon 24 Dec). Not executed; must be made before Fri 25 Dec 12:00 CDMX. || REVIEWED 2026-12-25T13:30:00Z (Friday 07:00 CDMX run, 12:54Z snapshot): HELD. 14.6 vs 12.5 (2.1). Odunze no designation; Loveland activated (ESPN 24 Dec). Pickens not on anything Dallas posted 23–24 Dec (DallasCowboys.com). Not executed; Odunze locks today Fri 25 Dec 12:00 CDMX, the most urgent item in either brief.",
+   "falsifiedIf": "Odunze outscores Pickens in Week 16 (archive).",
+   "reviewAfterWeek": 16
+  }
+ ],
+ "closed": [
+  {
+   "id": "ipade-hold-rodriguez-churn-2026-11-28",
+   "closedAt": "2026-11-29T22:40:00Z",
+   "outcome": "RIGHT",
+   "playerName": "Chris Rodriguez Jr.",
+   "summary": "Overridden by the owner at 16:35Z, so graded on its falsifier and outcome: Rodriguez 21.8 beat the lower of Taylor/Gordon (Gordon 18.3) by 3.5, inside the 5-point line; and the held lineup (Taylor 32.9 + Gordon 18.3) would have outscored the one played (Rodriguez + Gordon) by 11.1 (archive)."
+  },
+  {
+   "id": "ipade-lineup-w13-tuten-conditional-2026-12-01",
+   "at": "2026-12-02T22:23:19Z",
+   "kind": "LINEUP",
+   "playerName": "Bhayshul Tuten",
+   "outcome": "EXPIRED",
+   "summary": "Superseded before kickoff, never tested: Tuten DNP Wednesday and Coen says he won't practise much (NBC 21:21Z 2 Dec), so the 16:00 run replaced the Rodriguez fallback with 'bench Tuten, start Gordon now' (ipade-lineup-w13-bench-tuten-start-gordon-2026-12-02)."
+  },
+  {
+   "id": "ipade-lineup-w13-gordon-noon-2026-12-03",
+   "at": "2026-12-03T22:24:27Z",
+   "kind": "LINEUP",
+   "playerName": "Ollie Gordon II",
+   "outcome": "EXPIRED",
+   "summary": "Superseded before kickoff, never tested: the owner left Gordon on the bench at 16:51Z (Rodriguez into Tuten's seat), so the 'decide Gordon by noon' rule has nothing to act on. Replaced by ipade-w13-jacobs-gtd-gordon-cover-2026-12-03."
+  },
+  {
+   "id": "ipade-w13-jacobs-gtd-gordon-cover-2026-12-03",
+   "at": "2026-12-03T22:24:27Z",
+   "kind": "LINEUP",
+   "playerName": "Ollie Gordon II",
+   "outcome": "EXPIRED",
+   "closedAt": "2026-12-04T13:10:00Z",
+   "summary": "Superseded before kickoff, never tested: Gordon practised in full Thursday (Rotowire 3 Dec), so the brief now starts him on the projection and makes Odunze the 10:30 cover for Jacobs and Golden (ipade-w13-packers-odunze-cover-2026-12-04)."
+  },
+  {
+   "id": "ipade-owner-drop-loveland-add-odunze-2026-11-13",
+   "at": "2026-11-13T22:50:00Z",
+   "kind": "ADD",
+   "playerName": "Rome Odunze",
+   "closedAt": "2026-12-06T22:30:00Z",
+   "outcome": "RIGHT",
+   "summary": "Week 13: Odunze 29.9, Loveland 0.0 (out) (archive). Loveland outscored Odunze once in Weeks 11-13, not twice; Likely played every week. Not falsified."
+  },
+  {
+   "id": "ipade-w13-wilson-bye-2026-11-30",
+   "at": "2026-11-30T13:15:00Z",
+   "kind": "LINEUP",
+   "playerName": "Garrett Wilson",
+   "closedAt": "2026-12-06T22:30:00Z",
+   "outcome": "RIGHT",
+   "summary": "Wilson benched for the bye; Golden active (25.6), no WR/FLEX seat scored 0.0 (archive)."
+  },
+  {
+   "id": "ipade-w13-packers-odunze-cover-2026-12-04",
+   "at": "2026-12-04T13:10:00Z",
+   "kind": "LINEUP",
+   "playerName": "Rome Odunze",
+   "closedAt": "2026-12-06T22:30:00Z",
+   "outcome": "EXPIRED",
+   "summary": "Never triggered: Jacobs (10.7) and Golden (25.6) both active (archive)."
+  },
+  {
+   "id": "ipade-owner-add-boswell-drop-zvada-2026-11-18",
+   "at": "2026-11-18T13:40:00Z",
+   "kind": "ADD",
+   "playerName": "Chris Boswell",
+   "closedAt": "2026-12-07T13:15:49Z",
+   "outcome": "RIGHT",
+   "summary": "Archive: Week 11 Zvada 15, Boswell 13; Week 12 10-10 (tie); Week 13 Boswell 7, Zvada 4. Zvada outscored Boswell in one of Weeks 11-13, not two — not falsified."
+  },
+  {
+   "id": "ipade-owner-claim-bills-dst-drop-rams-dst-2026-12-02",
+   "at": "2026-12-02T13:14:00Z",
+   "kind": "CLAIM",
+   "playerName": "Bills D/ST",
+   "closedAt": "2026-12-07T13:15:49Z",
+   "outcome": "WRONG",
+   "summary": "Re-graded 2026-12-07T22:45Z after an ESPN stat correction: archive Week 13 Bills D/ST 6 (was 5), Rams D/ST 6 — a tie. The written falsifier (Rams outscoring Bills) no longer fires, but graded on outcome (STRATEGY §9) the Bills did not outscore the Rams, so it stays WRONG: zero gain for a never-resetting priority spent on a streamer."
+  },
+  {
+   "id": "ipade-lineup-w13-bench-tuten-start-gordon-2026-12-02",
+   "at": "2026-12-02T22:23:19Z",
+   "kind": "LINEUP",
+   "playerName": "Ollie Gordon II",
+   "closedAt": "2026-12-07T13:15:49Z",
+   "outcome": "WRONG",
+   "summary": "Graded on the outcome, as STRATEGY §9 requires: the brief's lineup benched Odunze for Gordon; Odunze 29.9, Gordon 5.6 (archive). Gordon left at halftime with an ankle injury (NBC 01:59Z 7 Dec), but a 24.3-point gap is beyond what a full game would have closed. The written falsifier (Tuten active) could not fire and was badly written; the owner did not make the swap, so it cost nothing."
+  },
+  {
+   "id": "ipade-w14-daniels-qb-fallback-2026-12-06",
+   "at": "2026-12-06T22:30:00Z",
+   "kind": "ADD",
+   "playerName": "Jordan Love",
+   "closedAt": "2026-12-08T13:45:00Z",
+   "outcome": "EXPIRED",
+   "summary": "Superseded before it fired, never tested: no Daniels setback by Tuesday 07:00 (DraftSharks 20:35Z 7 Dec: on track to play). Replaced by a free-agent cover — Mendoza 16.9, Young 16.6, Nix 16.3 all clear waivers Wednesday, so a claim only buys first pick. Love was not claimed."
+  },
+  {
+   "id": "ipade-w14-daniels-fa-cover-2026-12-08",
+   "at": "2026-12-08T13:45:00Z",
+   "kind": "ADD",
+   "playerName": "Fernando Mendoza",
+   "closedAt": "2026-12-08T22:22:34Z",
+   "outcome": "EXPIRED",
+   "summary": "Superseded before it fired, never tested: Daniels has not been ruled out. The 16:00 run replaced the conditional free-agent add with a claim tonight (ipade-claim-mendoza-drop-rodriguez-2026-12-08), because at 4-9 the never-resetting priority has no use after Week 14."
+  },
+  {
+   "id": "ipade-w14-golden-friday-contingency-2026-12-09",
+   "at": "2026-12-09T22:20:00Z",
+   "kind": "LINEUP",
+   "playerName": "Matthew Golden",
+   "closedAt": "2026-12-11T22:20:39Z",
+   "outcome": "EXPIRED",
+   "summary": "Never tested: Golden came off Green Bay's final report Friday and will play (NBC 21:32Z), so the 'questionable, kept in, inactive' condition cannot fire. Rice fallback retired."
+  },
+  {
+   "id": "ipade-w14-rodriguez-jacobs-cover-2026-12-10",
+   "at": "2026-12-10T22:25:00Z",
+   "kind": "ADD",
+   "playerName": "Chris Rodriguez Jr.",
+   "closedAt": "2026-12-12T22:45:00Z",
+   "outcome": "EXPIRED",
+   "summary": "Never tested: its trigger was Saturday's Jaguars report ruling Tuten out; the report listed him questionable (Steelers Depot 20:52Z). Replaced by the Monday Abdullah card."
+  },
+  {
+   "id": "ipade-w14-pickens-bye-2026-12-06",
+   "closedAt": "2026-12-13T22:19:40Z",
+   "week": 14,
+   "kind": "LINEUP",
+   "playerName": "George Pickens",
+   "outcome": "RIGHT",
+   "summary": "Pickens benched for the bye; Wilson held the FLEX and scored 9.6 (archive). The seat scored."
+  },
+  {
+   "id": "ipade-claim-mendoza-drop-rodriguez-2026-12-08",
+   "closedAt": "2026-12-13T22:19:40Z",
+   "week": 14,
+   "kind": "CLAIM",
+   "playerName": "Fernando Mendoza",
+   "outcome": "EXPIRED",
+   "summary": "Untested by its own terms: Daniels was active and started (13.2); Mendoza sat (1.8 in progress at 22:07Z)."
+  },
+  {
+   "id": "ipade-w14-abdullah-monday-2026-12-12",
+   "closedAt": "2026-12-13T22:19:40Z",
+   "week": 14,
+   "kind": "ADD",
+   "playerName": "Ameer Abdullah",
+   "outcome": "EXPIRED",
+   "summary": "Superseded before it could fire: ESPN restored Tuten to 12.4 and cut Abdullah to 2.4, so the card's own rule keeps Tuten. Replaced by the Dowdle/Dobbins cover in the Jacobs contingency."
+  },
+  {
+   "id": "ipade-w14-add-vaki-drop-gordon-2026-12-13",
+   "closedAt": "2026-12-13T22:19:40Z",
+   "week": 14,
+   "kind": "ADD",
+   "playerName": "Sione Vaki",
+   "outcome": "WRONG",
+   "summary": "Not executed — Metcalf Gala added Vaki at 15:57Z. The falsifier fired: Wilson 9.6, Vaki 6.4 (archive; Pacheco took 15 carries to Vaki's 7). Cost nothing because it was not made."
+  },
+  {
+   "id": "ipade-owner-claim-seahawks-dst-drop-bills-dst-2026-12-09",
+   "closedAt": "2026-12-14T13:30:00Z",
+   "outcome": "RIGHT",
+   "playerName": "Seahawks D/ST",
+   "summary": "Seahawks D/ST 15 vs Bills D/ST -3 in Week 14 (archive). The falsifier did not fire.",
+   "week": 14,
+   "kind": "CLAIM"
+  },
+  {
+   "id": "ipade-w14-jacobs-contingency-2026-12-10",
+   "closedAt": "2026-12-14T13:30:00Z",
+   "outcome": "EXPIRED",
+   "playerName": "Josh Jacobs",
+   "summary": "Untested by its own terms: Jacobs was active and scored 18.1 (archive), so the Tuten fallback never fired.",
+   "week": 14,
+   "kind": "LINEUP"
+  },
+  {
+   "id": "ipade-owner-add-rodriguez-drop-jones-2026-11-29",
+   "at": "2026-11-29T22:40:00Z",
+   "week": 12,
+   "kind": "ADD",
+   "playerName": "Chris Rodriguez Jr.",
+   "closedAt": "2026-12-15T13:25:00Z",
+   "outcome": "WRONG",
+   "summary": "Jones outscored Rodriguez in two of Weeks 12-14: Wk13 16.8 v 3.2, Wk14 9.7 v 0.0 (archive; Rodriguez had no touch behind Tuten and Dobbins). The falsifier fired."
+  },
+  {
+   "id": "ipade-w14-taylor-over-rodriguez-2026-12-07",
+   "at": "2026-12-07T22:45:00Z",
+   "week": 14,
+   "kind": "LINEUP",
+   "playerName": "Jonathan Taylor",
+   "closedAt": "2026-12-15T13:25:00Z",
+   "outcome": "RIGHT",
+   "summary": "Taylor 23.5 (31 carries), Rodriguez 0.0 (archive)."
+  },
+  {
+   "id": "ipade-w14-wilson-for-tuten-2026-12-09",
+   "at": "2026-12-09T22:20:00Z",
+   "week": 14,
+   "kind": "LINEUP",
+   "playerName": "Garrett Wilson",
+   "closedAt": "2026-12-15T13:25:00Z",
+   "outcome": "WRONG",
+   "summary": "The falsifier fired: Tuten played and scored 13.9 to Wilson's 9.6 (archive). An override of a 0.3 coin flip on practice news cost 4.3 points in a game won by 35.9."
+  },
+  {
+   "id": "ipade-w15-claim-richardson-fallback-2026-12-15",
+   "closedAt": "2026-12-16T13:15:00Z",
+   "outcome": "EXPIRED",
+   "summary": "Never tested: no claim executed and Richardson cleared to FREEAGENT. Replaced by ipade-w15-add-richardson-2026-12-16, a free-agent add at no priority cost.",
+   "playerName": "Anthony Richardson Sr.",
+   "kind": "CLAIM",
+   "week": 15
+  },
+  {
+   "id": "ipade-w15-claim-love-2026-12-15",
+   "closedAt": "2026-12-20T22:40:00Z",
+   "outcome": "RIGHT",
+   "summary": "Love 26.3, Daniels 12.8 in Week 15 (archive). Not executed (Maye-day took Love); the falsifier did not fire.",
+   "playerName": "Jordan Love",
+   "kind": "CLAIM",
+   "week": 15
+  },
+  {
+   "id": "ipade-w15-add-stevens-drop-boswell-2026-12-17",
+   "closedAt": "2026-12-20T22:40:00Z",
+   "outcome": "RIGHT",
+   "summary": "Boswell ruled inactive (back; Steelers Depot 20 Dec 16:35Z) and scored 0; Stevens 2 (archive). Right, worth two points, never executed.",
+   "playerName": "Drew Stevens",
+   "kind": "ADD",
+   "week": 15
+  },
+  {
+   "id": "ipade-w15-tuten-over-wilson-2026-12-15",
+   "at": "2026-12-15T13:25:00Z",
+   "week": 15,
+   "kind": "LINEUP",
+   "playerName": "Bhayshul Tuten",
+   "closedAt": "2026-12-21T13:08:00Z",
+   "outcome": "WRONG",
+   "summary": "The falsifier fired: Wilson 17.7, Tuten 13.9 in Week 15 (archive). Not executed by the owner, which saved 3.8 points. A 1.4 to 2.0 gap: a coin flip that should not have had a thesis."
+  },
+  {
+   "id": "ipade-w15-claim-sanders-k-2026-12-15",
+   "at": "2026-12-15T13:25:00Z",
+   "week": 15,
+   "kind": "CLAIM",
+   "playerName": "Jason Sanders",
+   "closedAt": "2026-12-21T13:08:00Z",
+   "outcome": "RIGHT",
+   "summary": "Sanders 9, Boswell 0 (inactive) in Week 15 (archive). Not executed (Maye-day took him); in a 2.16 loss it would have won the week."
+  },
+  {
+   "id": "ipade-w15-add-richardson-2026-12-16",
+   "at": "2026-12-16T13:15:00Z",
+   "week": 15,
+   "kind": "ADD",
+   "playerName": "Anthony Richardson Sr.",
+   "closedAt": "2026-12-21T13:08:00Z",
+   "outcome": "WRONG",
+   "summary": "The falsifier fired: Mendoza 25.5, Richardson 15.4 in Week 15 (archive). Not executed (JuiceJam added him)."
+  },
+  {
+   "id": "ipade-w15-add-nix-2026-12-16",
+   "at": "2026-12-16T22:25:53Z",
+   "week": 15,
+   "kind": "ADD",
+   "playerName": "Bo Nix",
+   "closedAt": "2026-12-21T13:08:00Z",
+   "outcome": "WRONG",
+   "summary": "The falsifier fired: Mendoza 25.5, Nix 21.0 in Week 15 (archive). Not executed (Furia Regia added him). Mendoza's score included a 56-yard TD run."
+  }
+ ],
+ "note": "2026-12-25T13:30:00Z (Friday 07:00 CDMX run, 12:54Z snapshot): No new recommendation. All four Week 16 lineup theses HELD and unexecuted; Pickens over Odunze locks today at 12:00 CDMX. Edition text held back: edition.py/validate_edition.py fail 'chart.slots is smaller than the current week' (regularSeasonWeeks 14, week 16)."
 }
